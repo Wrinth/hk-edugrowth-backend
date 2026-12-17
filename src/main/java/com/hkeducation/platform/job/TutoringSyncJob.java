@@ -9,10 +9,20 @@ import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.boot.context.event.ApplicationReadyEvent;
 import org.springframework.context.event.EventListener;
-import org.springframework.http.client.SimpleClientHttpRequestFactory;
 import org.springframework.scheduling.annotation.Scheduled;
 import org.springframework.stereotype.Component;
-import org.springframework.web.client.RestClient;
+
+import java.net.CookieManager;
+import java.net.URI;
+import java.net.URLEncoder;
+import java.net.http.HttpClient;
+import java.net.http.HttpRequest;
+import java.net.http.HttpResponse;
+import java.nio.charset.StandardCharsets;
+import java.util.LinkedHashMap;
+import java.util.Map;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
 
 import java.time.Duration;
 import java.time.Instant;
@@ -39,6 +49,31 @@ public class TutoringSyncJob {
 
     /** 啟動同步重試間隔（毫秒）。 */
     private static final long STARTUP_RETRY_DELAY_MILLIS = 60000L;
+
+    /** 抓取 User-Agent（標示用途）。 */
+    private static final String USER_AGENT =
+            "Mozilla/5.0 (compatible; hk-education-platform/0.1; public open data sync)";
+
+    /** ASP.NET 表單隱藏欄位。 */
+    private static final String[] HIDDEN_FIELDS =
+            {"__VIEWSTATE", "__VIEWSTATEGENERATOR", "__EVENTVALIDATION"};
+
+    /** 搜尋表單下拉欄位（留空全選）。 */
+    private static final String[] DROPDOWNS =
+            {"ddlDistrict", "ddlRegion", "ddlFinanceType", "ddlGender", "ddlSchlType", "ddlSession"};
+
+    /** 搜尋表單文字欄位（留空）。 */
+    private static final String[] TEXTBOXES =
+            {"txtChineseName", "txtEnglishName", "txtSchoolAddress", "txtSchoolNumber", "txtSchoolRegNo"};
+
+    /** HTTP 成功狀態碼。 */
+    private static final int HTTP_OK = 200;
+
+    /** HTTP 重定向狀態碼下限。 */
+    private static final int HTTP_REDIRECT_MIN = 300;
+
+    /** HTTP 錯誤狀態碼下限。 */
+    private static final int HTTP_ERROR_MIN = 400;
 
     /** 名單頁抓取逾時（秒，名單頁約 15MB）。 */
     private static final int FETCH_TIMEOUT_SECONDS = 120;
@@ -133,17 +168,83 @@ public class TutoringSyncJob {
         }
     }
 
-    private String fetch(String sourceUrl) {
-        SimpleClientHttpRequestFactory requestFactory = new SimpleClientHttpRequestFactory();
-        Duration timeout = Duration.ofSeconds(FETCH_TIMEOUT_SECONDS);
-        requestFactory.setConnectTimeout(timeout);
-        requestFactory.setReadTimeout(timeout);
-        return RestClient.builder().requestFactory(requestFactory).build().get()
-                .uri(sourceUrl)
-                .header("User-Agent",
-                        "Mozilla/5.0 (compatible; hk-education-platform/0.1; public open data sync)")
-                .retrieve()
-                .body(String.class);
+    /**
+     * 抓取教育局名單頁。該站為 ASP.NET 表單：須先 GET 取得 session 與
+     * __VIEWSTATE 等隱藏欄位，再 POST 搜尋條件（level=9 其他），
+     * 跟隨重定向後才得到完整名單頁。
+     */
+    private String fetch(String sourceUrl) throws Exception {
+        HttpClient client = HttpClient.newBuilder()
+                .cookieHandler(new CookieManager())
+                .connectTimeout(Duration.ofSeconds(FETCH_TIMEOUT_SECONDS))
+                .build();
+        String formPage = send(client, HttpRequest.newBuilder(URI.create(sourceUrl))
+                .timeout(Duration.ofSeconds(FETCH_TIMEOUT_SECONDS))
+                .header("User-Agent", USER_AGENT).GET().build());
+        Map<String, String> fields = new LinkedHashMap<>();
+        for (String hidden : HIDDEN_FIELDS) {
+            fields.put(hidden, hiddenFieldValue(formPage, hidden));
+        }
+        fields.put("__EVENTTARGET", "");
+        fields.put("__EVENTARGUMENT", "");
+        fields.put("__LASTFOCUS", "");
+        fields.put("ctl00$currentSection", "");
+        String prefix = "ctl00$MainContentPlaceHolder$";
+        fields.put(prefix + "ddlLevel", "9");
+        for (String dropdown : DROPDOWNS) {
+            fields.put(prefix + dropdown, "");
+        }
+        for (String textbox : TEXTBOXES) {
+            fields.put(prefix + textbox, "");
+        }
+        fields.put(prefix + "btnSearch", "Search");
+        StringBuilder body = new StringBuilder();
+        fields.forEach((key, value) -> {
+            if (body.length() > 0) {
+                body.append('&');
+            }
+            body.append(URLEncoder.encode(key, StandardCharsets.UTF_8))
+                    .append('=')
+                    .append(URLEncoder.encode(value, StandardCharsets.UTF_8));
+        });
+        HttpResponse<String> response = client.send(
+                HttpRequest.newBuilder(URI.create(sourceUrl))
+                        .timeout(Duration.ofSeconds(FETCH_TIMEOUT_SECONDS))
+                        .header("User-Agent", USER_AGENT)
+                        .header("Content-Type", "application/x-www-form-urlencoded")
+                        .header("Referer", sourceUrl)
+                        .POST(HttpRequest.BodyPublishers.ofString(body.toString()))
+                        .build(),
+                HttpResponse.BodyHandlers.ofString(StandardCharsets.UTF_8));
+        if (response.statusCode() >= HTTP_REDIRECT_MIN && response.statusCode() < HTTP_ERROR_MIN) {
+            String location = response.headers().firstValue("Location")
+                    .orElseThrow(() -> new IllegalStateException("missing redirect"));
+            URI target = URI.create(sourceUrl).resolve(location);
+            return send(client, HttpRequest.newBuilder(target)
+                    .timeout(Duration.ofSeconds(FETCH_TIMEOUT_SECONDS))
+                    .header("User-Agent", USER_AGENT)
+                    .header("Referer", sourceUrl).GET().build());
+        }
+        if (response.statusCode() != HTTP_OK) {
+            throw new IllegalStateException("tutoring source HTTP " + response.statusCode());
+        }
+        return response.body();
+    }
+
+    private String send(HttpClient client, HttpRequest request) throws Exception {
+        HttpResponse<String> response = client.send(request,
+                HttpResponse.BodyHandlers.ofString(StandardCharsets.UTF_8));
+        if (response.statusCode() != HTTP_OK) {
+            throw new IllegalStateException("tutoring source HTTP " + response.statusCode());
+        }
+        return response.body();
+    }
+
+    private String hiddenFieldValue(String html, String name) {
+        Matcher matcher = Pattern.compile(
+                "name=\"" + Pattern.quote(name) + "\"[^>]*value=\"([^\"]*)\"")
+                .matcher(html);
+        return matcher.find() ? matcher.group(1) : "";
     }
 
     private void handleFailure(Exception exception) {
