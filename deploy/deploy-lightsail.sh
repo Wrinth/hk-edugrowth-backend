@@ -3,7 +3,7 @@
 # 並完成 aws configure 的機器上執行）。
 # 用法：./deploy/deploy-lightsail.sh [region]
 # 預設區域 ap-southeast-1（新加坡）。
-# GEMINI_API_KEY：可先 export GEMINI_API_KEY=... 再跑腳本注入；
+# GROK_API_KEY：可先 export GROK_API_KEY=... 再跑腳本注入；
 # 若之前已在主控台加入，重新部署時腳本會自動保留，不會被覆蓋清走。
 set -euo pipefail
 
@@ -48,7 +48,7 @@ aws lightsail push-container-image \
   --label backend \
   --image "$SERVICE:latest"
 
-# 組裝部署用的 containers JSON：保留既有 GEMINI_API_KEY（主控台加入的
+# 組裝部署用的 containers JSON：保留既有 GROK_API_KEY（主控台加入的
 # key 唔會被重新部署清走），本地有 export 則以本地為準。含 key 的暫存檔
 # 權限 600、用完即刪，key 永不打印、永不寫入版本庫檔案。
 CONTAINERS_JSON=$(mktemp)
@@ -56,19 +56,19 @@ chmod 600 "$CONTAINERS_JSON"
 trap 'rm -f "$CONTAINERS_JSON"' EXIT
 EXISTING_KEY=$(aws lightsail get-container-service-deployments \
   --region "$REGION" --service-name "$SERVICE" \
-  --query "deployments[0].containers.backend.environment.GEMINI_API_KEY" \
+  --query "deployments[0].containers.backend.environment.GROK_API_KEY" \
   --output text 2>/dev/null || echo "")
 [ "$EXISTING_KEY" = "None" ] && EXISTING_KEY=""
-GEMINI_API_KEY="${GEMINI_API_KEY:-$EXISTING_KEY}" python3 - "$CONTAINERS_JSON" <<'PY'
+GROK_API_KEY="${GROK_API_KEY:-$EXISTING_KEY}" python3 - "$CONTAINERS_JSON" <<'PY'
 import json, os, sys
 with open("deploy/lightsail-containers.json", encoding="utf-8") as f:
     containers = json.load(f)
-key = os.environ.get("GEMINI_API_KEY", "")
+key = os.environ.get("GROK_API_KEY", "")
 if key:
-    containers["backend"]["environment"]["GEMINI_API_KEY"] = key
-    print("    GEMINI_API_KEY 已注入部署（不打印內容）")
+    containers["backend"]["environment"]["GROK_API_KEY"] = key
+    print("    GROK_API_KEY 已注入部署（不打印內容）")
 else:
-    print("    未設 GEMINI_API_KEY：AI 網關將自動降級，之後可在主控台或 export 後重跑腳本加入")
+    print("    未設 GROK_API_KEY：AI 網關將自動降級，之後可在主控台或 export 後重跑腳本加入")
 with open(sys.argv[1], "w", encoding="utf-8") as f:
     json.dump(containers, f)
 PY

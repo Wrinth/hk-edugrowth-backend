@@ -3,7 +3,7 @@
 Spring Boot 3.3 / Java 17。後端只做兩件事：
 
 1. **公開數據定時同步**：從教育局／資料一線通（DATA.GOV.HK）等官方開放數據抓取清洗，輸出標準化 JSON（REST 讀取 + 靜態檔案導出）。
-2. **無狀態 AI 網關**：接收前端去識別化匿名檔案，調用 Gemini 2.5 Flash 生成中英雙語升學履歷；用完即銷毀、不落庫、不記錄請求內容。
+2. **無狀態 AI 網關**：接收前端去識別化匿名檔案，調用 Grok（xAI） 生成中英雙語升學履歷；用完即銷毀、不落庫、不記錄請求內容。
 
 私人成長數據永遠只存用戶瀏覽器本地；後端不設用戶註冊與資料庫。
 代碼遵循《阿里巴巴 Java 開發手冊》：controller/service/job/model/common 分層、DTO/VO/Entity 嚴格區分、完整 Javadoc、P3C 檢查（`mvn verify`）。
@@ -13,7 +13,7 @@ Spring Boot 3.3 / Java 17。後端只做兩件事：
 ```
 src/main/java/com/hkeducation/platform/
 ├── controller/          # AiAdvisorController、PublicDataController
-├── service/             # AiPortfolioService、GeminiClient（impl 在 service/impl）
+├── service/             # AiPortfolioService、GrokClient（impl 在 service/impl）
 ├── job/                 # SchoolDataSyncJob（冪等 + 熔斷）
 │   ├── parser/          # DataParserStrategy 策略 + EdbSchoolDataParser
 │   └── store/           # PublicDataStore（原子發布、雜湊冪等）
@@ -32,19 +32,19 @@ src/main/java/com/hkeducation/platform/
 ## 本地運行
 
 ```bash
-export GEMINI_API_KEY="你的 Gemini API Key"   # 只經環境變數，勿寫入代碼
+export GROK_API_KEY="你的 Grok API Key"   # 只經環境變數，勿寫入代碼
 mvn spring-boot:run
 # 或打包後運行
 mvn clean package && java -jar target/hk-education-platform-0.1.0.jar
 ```
 
-未設定 `GEMINI_API_KEY` 時 AI 接口自動降級返回安全提示，前端退回本地模板引擎。
+未設定 `GROK_API_KEY` 時 AI 接口自動降級返回安全提示，前端退回本地模板引擎。
 
 ## Docker 部署（Zeabur / Railway / AWS Lightsail 等）
 
 ```bash
 docker build -t hk-education-platform .
-docker run -p 8080:8080 -e GEMINI_API_KEY="..." hk-education-platform
+docker run -p 8080:8080 -e GROK_API_KEY="..." hk-education-platform
 ```
 
 平台注入的 `PORT` 環境變數會自動生效。前端部署於 Cloudflare Pages，與後端分開。
@@ -53,8 +53,8 @@ docker run -p 8080:8080 -e GEMINI_API_KEY="..." hk-education-platform
 
 | 變數 | 預設 | 說明 |
 |---|---|---|
-| `GEMINI_API_KEY` | （空） | Gemini API Key，必填才啟用 AI |
-| `GEMINI_MODEL` | `gemini-2.5-flash` | 模型名稱 |
+| `GROK_API_KEY` | （空） | Grok API Key，必填才啟用 AI |
+| `GROK_MODEL` | `grok-3-mini-fast` | 模型名稱 |
 | `AI_RATE_LIMIT_PER_MINUTE` | `5` | 單 IP 每分鐘請求上限 |
 | `AI_MAX_INPUT_CHARS` | `4000` | 輸入總字數上限 |
 | `DATA_SYNC_ENABLED` | `false` | 是否啟用官方數據同步（啟動即同步，之後每日 03:30 香港時間） |

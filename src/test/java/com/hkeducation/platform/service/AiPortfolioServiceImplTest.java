@@ -49,8 +49,8 @@ class AiPortfolioServiceImplTest {
     }
 
     @Test
-    void shouldReturnStructuredResultWhenGeminiSucceeds() {
-        GeminiClient stubClient = prompt -> """
+    void shouldReturnStructuredResultWhenGrokSucceeds() {
+        GrokClient stubClient = prompt -> """
                 {"zh":"中文文案","en":"English copy","diagnosisZh":"加強社會服務",
                  "recommendationTags":["社會服務","沙田區"]}
                 """;
@@ -61,14 +61,14 @@ class AiPortfolioServiceImplTest {
 
         assertFalse(result.isDegraded());
         assertEquals("中文文案", result.getZh());
-        assertEquals("gemini-2.5-flash", result.getEngine());
+        assertEquals("grok-3-mini-fast", result.getEngine());
         assertEquals(2, result.getRecommendationTags().size());
     }
 
     @Test
-    void shouldDegradeSafelyWhenGeminiFails() {
-        GeminiClient failingClient = prompt -> {
-            throw new IllegalStateException("Gemini call failed");
+    void shouldDegradeSafelyWhenGrokFails() {
+        GrokClient failingClient = prompt -> {
+            throw new IllegalStateException("Grok call failed");
         };
         AiPortfolioService service = new AiPortfolioServiceImpl(
                 new AppProperties(), failingClient, objectMapper);

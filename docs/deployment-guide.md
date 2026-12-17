@@ -17,7 +17,7 @@ cd backend && ./deploy/deploy-lightsail.sh ap-southeast-1
 腳本會檢查前置工具與憑證、建立服務（已存在則跳過，建立失敗即時報錯）、
 強制以 linux/amd64 構建鏡像（Lightsail 為 x86_64，Apple Silicon 預設 arm64
 會部署失敗）、推送並部署，之後等待部署 ACTIVE 並自動驗證 `/health`。
-GEMINI_API_KEY 可先 `export` 再跑腳本注入，或在 Lightsail 主控台部署環境
+GROK_API_KEY 可先 `export` 再跑腳本注入，或在 Lightsail 主控台部署環境
 變數中加入；重新部署時腳本會自動保留既有 key，不會被覆蓋清走，key 永不
 寫入任何檔案。自有域名之後在主控台綁定憑證與 DNS。
 
@@ -26,7 +26,7 @@ GEMINI_API_KEY 可先 `export` 再跑腳本注入，或在 Lightsail 主控台�
 | 變數 | 值 | 說明 |
 |---|---|---|
 | `DATA_SYNC_ENABLED` | `true` | 啟動即同步官方數據，之後每日 03:30（香港時間） |
-| `GEMINI_API_KEY` | 平台密鑰管理填入 | 未填時 AI 接口自動降級，前端用本地模板 |
+| `GROK_API_KEY` | 平台密鑰管理填入 | 未填時 AI 接口自動降級，前端用本地模板 |
 | `AI_TRUST_FORWARDED_FOR` | `true` | 平台反向代理之後，限流按真實用戶 IP 計算 |
 | `CORS_ALLOWED_ORIGINS` | 前端域名 | 聯調期可用 `https://*.pages.dev`，正式上線收窄至自有域名 |
 | `PORT` | 平台自動注入 | 無需手動設定 |
@@ -52,7 +52,7 @@ GEMINI_API_KEY 可先 `export` 再跑腳本注入，或在 Lightsail 主控台�
 ## 四、成本與安全備忘
 
 - 後端規格：1 vCPU／512MB–1GB 記憶體足夠（JVM 已設 MaxRAMPercentage=75%）。
-- Gemini 成本：IP 限流每分鐘 5 次＋輸入上限 4,000 字；另建議在 Google AI Studio 設用量警報。
+- Grok 成本：IP 限流每分鐘 5 次＋輸入上限 4,000 字；另建議在 Google AI Studio 設用量警報。
 - API Key 只放平台環境變數／密鑰管理，永不進前端、永不提交版本庫。
 - 官方數據地址學年檔名每年更新（KGP／PSP／SSP），每年九月核對一次
   `application.yml` 預設值或以環境變數覆寫。

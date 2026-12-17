@@ -33,5 +33,5 @@ jobs:
           chmod +x /usr/local/bin/lightsailctl
       - name: Build and deploy to AWS Lightsail (Singapore)
         env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROK_API_KEY: ${{ secrets.GROK_API_KEY }}
         run: ./deploy/deploy-lightsail.sh "${{ secrets.AWS_REGION }}"

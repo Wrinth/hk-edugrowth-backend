@@ -1,11 +1,11 @@
 package com.hkeducation.platform.service;
 
 /**
- * Gemini API 客戶端抽象，便於單元測試以 Mock 替代真實調用。
+ * Grok API 客戶端抽象，便於單元測試以 Mock 替代真實調用。
  *
  * @author hk-education-platform team
  */
-public interface GeminiClient {
+public interface GrokClient {
 
     /**
      * 發送提示詞並取得模型回覆文本。

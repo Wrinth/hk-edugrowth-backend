@@ -6,7 +6,7 @@ import org.springframework.stereotype.Component;
 /**
  * 應用自定義配置（application.yml 的 app 前綴）。
  *
- * <p>Gemini API Key 只經環境變數注入，禁止寫入代碼、配置檔或版本庫。</p>
+ * <p>Grok API Key 只經環境變數注入，禁止寫入代碼、配置檔或版本庫。</p>
  *
  * @author hk-education-platform team
  */
@@ -61,14 +61,14 @@ public class AppProperties {
      */
     public static class Ai {
 
-        /** Gemini API Key（環境變數 GEMINI_API_KEY）。 */
-        private String geminiApiKey = "";
+        /** Grok API Key（環境變數 GROK_API_KEY）。 */
+        private String grokApiKey = "";
 
-        /** Gemini 模型名稱。 */
-        private String geminiModel = "gemini-2.5-flash";
+        /** Grok 模型名稱。 */
+        private String grokModel = "grok-3-mini-fast";
 
-        /** Gemini API 基礎地址。 */
-        private String geminiBaseUrl = "https://generativelanguage.googleapis.com";
+        /** Grok API 基礎地址。 */
+        private String grokBaseUrl = "https://api.x.ai";
 
         /** AI 調用逾時秒數。 */
         private int timeoutSeconds = 30;
@@ -82,34 +82,34 @@ public class AppProperties {
         /** 是否信任 X-Forwarded-For（只在可信反向代理後開啟）。 */
         private boolean trustForwardedFor = false;
 
-        /** @return Gemini API Key */
-        public String getGeminiApiKey() {
-            return geminiApiKey;
+        /** @return Grok API Key */
+        public String getGrokApiKey() {
+            return grokApiKey;
         }
 
-        /** @param geminiApiKey Gemini API Key */
-        public void setGeminiApiKey(String geminiApiKey) {
-            this.geminiApiKey = geminiApiKey;
+        /** @param grokApiKey Grok API Key */
+        public void setGrokApiKey(String grokApiKey) {
+            this.grokApiKey = grokApiKey;
         }
 
-        /** @return Gemini 模型名稱 */
-        public String getGeminiModel() {
-            return geminiModel;
+        /** @return Grok 模型名稱 */
+        public String getGrokModel() {
+            return grokModel;
         }
 
-        /** @param geminiModel Gemini 模型名稱 */
-        public void setGeminiModel(String geminiModel) {
-            this.geminiModel = geminiModel;
+        /** @param grokModel Grok 模型名稱 */
+        public void setGrokModel(String grokModel) {
+            this.grokModel = grokModel;
         }
 
-        /** @return Gemini API 基礎地址 */
-        public String getGeminiBaseUrl() {
-            return geminiBaseUrl;
+        /** @return Grok API 基礎地址 */
+        public String getGrokBaseUrl() {
+            return grokBaseUrl;
         }
 
-        /** @param geminiBaseUrl Gemini API 基礎地址 */
-        public void setGeminiBaseUrl(String geminiBaseUrl) {
-            this.geminiBaseUrl = geminiBaseUrl;
+        /** @param grokBaseUrl Grok API 基礎地址 */
+        public void setGrokBaseUrl(String grokBaseUrl) {
+            this.grokBaseUrl = grokBaseUrl;
         }
 
         /** @return AI 調用逾時秒數 */
