@@ -1,0 +1,45 @@
+server:
+  port: ${PORT:8080}
+
+spring:
+  application:
+    name: hk-education-platform
+  jackson:
+    deserialization:
+      # 嚴格模式：請求含未定義字段（例如姓名、電話、照片）一律拒絕
+      fail-on-unknown-properties: true
+
+# 自定義配置
+app:
+  cors:
+    allowed-origin-patterns: ${CORS_ALLOWED_ORIGINS:http://localhost:*,https://*.pages.dev}
+  ai:
+    # API Key 只經環境變數注入，絕不寫入代碼或版本庫
+    gemini-api-key: ${GEMINI_API_KEY:}
+    gemini-model: ${GEMINI_MODEL:gemini-2.5-flash}
+    gemini-base-url: ${GEMINI_BASE_URL:https://generativelanguage.googleapis.com}
+    timeout-seconds: ${AI_TIMEOUT_SECONDS:30}
+    # 成本控制：單 IP 每分鐘請求上限 + 輸入總字數上限
+    rate-limit-per-minute: ${AI_RATE_LIMIT_PER_MINUTE:5}
+    max-input-chars: ${AI_MAX_INPUT_CHARS:4000}
+    trust-forwarded-for: ${AI_TRUST_FORWARDED_FOR:false}
+  data-sync:
+    enabled: ${DATA_SYNC_ENABLED:false}
+    # 官方公開數據地址（資料一線通 DATA.GOV.HK 數據集；學年檔名每年更新，部署時核對）
+    # 主數據：教育局「學校位置及資料」每月更新
+    edb-source-url: ${EDB_SOURCE_URL:https://www.edb.gov.hk/attachment/en/student-parents/sch-info/sch-search/sch-location-info/SCH_LOC_EDB.csv}
+    # 幼稚園概覽 2026/27（教育局）
+    kindergarten-profile-url: ${KGP_SOURCE_URL:https://www.edb.gov.hk/attachment/tc/edu-system/preprimary-kindergarten/free-quality-kg-edu/KGP_2026_tc.csv}
+    # 小學概覽 2025（家校會）
+    primary-profile-url: ${PSP_SOURCE_URL:https://www.chsc.hk/datagovhk/psp_2025_tc.csv}
+    # 中學概覽 2025/2026（家校會）
+    secondary-profile-url: ${SSP_SOURCE_URL:https://www.chsc.hk/datagovhk/ssp_2025_2026_tc.csv}
+    run-on-startup: ${DATA_SYNC_RUN_ON_STARTUP:true}
+    cron: ${DATA_SYNC_CRON:0 30 3 * * *}
+    output-path: ${DATA_OUTPUT_PATH:./data/public/schools.json}
+    max-consecutive-failures: ${DATA_SYNC_MAX_FAILURES:3}
+    circuit-open-minutes: ${DATA_SYNC_CIRCUIT_MINUTES:60}
+
+logging:
+  level:
+    com.hkeducation: INFO

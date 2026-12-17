@@ -1,0 +1,1 @@
+{"containerName":"backend","containerPort":8080,"healthCheck":{"healthyThreshold":2,"intervalSeconds":30,"path":"/health","successCodes":"200","timeoutSeconds":5,"unhealthyThreshold":2}}
