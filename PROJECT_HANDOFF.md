@@ -128,3 +128,10 @@ hk-education-platform/
 5. 任務模板日期為通用提醒，正式版應接教育局／JUPAS 官方時間表並標示來源年份。
 
 - **AI 網關切換 Grok（2026-12-17）**：因香港申請 Gemini API 較麻煩，Lai 拍板改用現成 xAI Grok 帳號。後端改呼叫 https://api.x.ai/v1/chat/completions（OpenAI 相容 Bearer Token），預設模型 grok-3-mini-fast（GROK_MODEL 可覆寫），環境變數 GROK_API_KEY；無狀態、不記 DTO 日誌、失敗降級與 IP 限流不變，mvn verify 全過。Lai 已填好 AWS／Cloudflare GitHub Secrets，合併 develop→main 觸發首次全自動上線。
+
+- **MVP 正式上線與線上驗證完成（2026-12-17）**：
+  - 前端正式網址：https://hk-edugrowth-web.pages.dev（Cloudflare Pages）
+  - 後端正式網址：https://hk-education-backend.a1yh3wkcz9kb6.ap-southeast-1.cs.amazonlightsail.com（AWS Lightsail 新加坡 ap-southeast-1）
+  - Grok 實測通過：POST /api/v1/ai/portfolio 回 engine=grok-3-mini-fast、degraded=false，成功生成中英雙語履歷。
+  - 學校同步修復：根因為教育局 SCHOOL NO. 跨學校類型重複導致發布驗證拒絕（publish-rejected:3468）；已改級別前綴唯一 id＋發布去重、抓取逾時、啟動重試、/health 顯示 lastSync。修復後 schools=3,462（幼稚園 2,133／小學 696／中學 633；幼稚園計劃狀態已知 880 間、小學有校網 481 間）。
+  - 待辦：GitHub main 分支保護設定；推送未自動觸發 Actions 的原因待查（目前以手動觸發同一管線部署）；撤銷臨時 PAT。
