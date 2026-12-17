@@ -52,7 +52,25 @@ public class EdbTutoringParser {
             Map.entry("屯門", "屯門區"), Map.entry("元朗", "元朗區"),
             Map.entry("大埔", "大埔區"), Map.entry("西貢", "西貢區"),
             Map.entry("沙田", "沙田區"), Map.entry("葵青", "葵青區"),
-            Map.entry("離島", "離島區"));
+            Map.entry("離島", "離島區"),
+            Map.entry("中環", "中西區"), Map.entry("上環", "中西區"),
+            Map.entry("西營盤", "中西區"), Map.entry("堅尼地城", "中西區"),
+            Map.entry("半山", "中西區"), Map.entry("銅鑼灣", "灣仔區"),
+            Map.entry("跑馬地", "灣仔區"), Map.entry("北角", "東區"),
+            Map.entry("鰂魚涌", "東區"), Map.entry("太古", "東區"),
+            Map.entry("筲箕灣", "東區"), Map.entry("柴灣", "東區"),
+            Map.entry("香港仔", "南區"), Map.entry("鴨脷洲", "南區"),
+            Map.entry("黃竹坑", "南區"), Map.entry("旺角", "油尖旺區"),
+            Map.entry("油麻地", "油尖旺區"), Map.entry("尖沙咀", "油尖旺區"),
+            Map.entry("佐敦", "油尖旺區"), Map.entry("大角咀", "油尖旺區"),
+            Map.entry("長沙灣", "深水埗區"), Map.entry("荔枝角", "深水埗區"),
+            Map.entry("何文田", "九龍城區"), Map.entry("紅磡", "九龍城區"),
+            Map.entry("土瓜灣", "九龍城區"), Map.entry("九龍灣", "觀塘區"),
+            Map.entry("牛頭角", "觀塘區"), Map.entry("藍田", "觀塘區"),
+            Map.entry("上水", "北區"), Map.entry("粉嶺", "北區"),
+            Map.entry("將軍澳", "西貢區"), Map.entry("馬鞍山", "沙田區"),
+            Map.entry("葵涌", "葵青區"), Map.entry("青衣", "葵青區"),
+            Map.entry("東涌", "離島區"), Map.entry("長洲", "離島區"));
 
     /** 課程類別關鍵字映射。 */
     private static final Map<String, String> CATEGORY_KEYWORDS = Map.of(
