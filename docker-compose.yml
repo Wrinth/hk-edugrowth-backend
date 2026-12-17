@@ -10,7 +10,7 @@ services:
     environment:
       PORT: 8080
       DATA_SYNC_ENABLED: "${DATA_SYNC_ENABLED:-true}"
-      GEMINI_API_KEY: "${GEMINI_API_KEY:-}"
+      GROK_API_KEY: "${GROK_API_KEY:-}"
       AI_TRUST_FORWARDED_FOR: "${AI_TRUST_FORWARDED_FOR:-false}"
       CORS_ALLOWED_ORIGINS: "${CORS_ALLOWED_ORIGINS:-http://localhost:*,https://*.pages.dev}"
       DATA_OUTPUT_PATH: /app/data/public/schools.json

@@ -5,7 +5,7 @@ import com.fasterxml.jackson.databind.ObjectMapper;
 import com.fasterxml.jackson.databind.node.ArrayNode;
 import com.fasterxml.jackson.databind.node.ObjectNode;
 import com.hkeducation.platform.common.config.AppProperties;
-import com.hkeducation.platform.service.GeminiClient;
+import com.hkeducation.platform.service.GrokClient;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.http.MediaType;
@@ -16,7 +16,7 @@ import org.springframework.web.client.RestClient;
 import java.time.Duration;
 
 /**
- * Gemini 2.5 Flash API 客戶端實現。
+ * Grok 2.5 Flash API 客戶端實現。
  *
  * <p>API Key 只經環境變數注入並以請求頭傳送；日誌只記狀態與耗時，
  * 嚴禁列印提示詞、回覆內容或 API Key。</p>
@@ -24,12 +24,12 @@ import java.time.Duration;
  * @author hk-education-platform team
  */
 @Service
-public class GeminiClientImpl implements GeminiClient {
+public class GrokClientImpl implements GrokClient {
 
-    private static final Logger LOGGER = LoggerFactory.getLogger(GeminiClientImpl.class);
+    private static final Logger LOGGER = LoggerFactory.getLogger(GrokClientImpl.class);
 
-    /** 生成內容接口路徑模板。 */
-    private static final String GENERATE_PATH = "/v1beta/models/{model}:generateContent";
+    /** xAI Chat Completions 接口路徑（OpenAI 相容格式）。 */
+    private static final String CHAT_COMPLETIONS_PATH = "/v1/chat/completions";
 
     /** 應用配置。 */
     private final AppProperties properties;
@@ -41,12 +41,12 @@ public class GeminiClientImpl implements GeminiClient {
     private final RestClient restClient;
 
     /**
-     * 建立 Gemini 客戶端。
+     * 建立 Grok 客戶端。
      *
      * @param properties   應用配置
      * @param objectMapper JSON 處理器
      */
-    public GeminiClientImpl(AppProperties properties, ObjectMapper objectMapper) {
+    public GrokClientImpl(AppProperties properties, ObjectMapper objectMapper) {
         this.properties = properties;
         this.objectMapper = objectMapper;
         SimpleClientHttpRequestFactory requestFactory = new SimpleClientHttpRequestFactory();
@@ -54,67 +54,67 @@ public class GeminiClientImpl implements GeminiClient {
         requestFactory.setConnectTimeout(timeout);
         requestFactory.setReadTimeout(timeout);
         this.restClient = RestClient.builder()
-                .baseUrl(properties.getAi().getGeminiBaseUrl())
+                .baseUrl(properties.getAi().getGrokBaseUrl())
                 .requestFactory(requestFactory)
                 .build();
     }
 
     @Override
     public String generateText(String prompt) {
-        String apiKey = properties.getAi().getGeminiApiKey();
+        String apiKey = properties.getAi().getGrokApiKey();
         if (apiKey == null || apiKey.isBlank()) {
-            throw new IllegalStateException("GEMINI_API_KEY is not configured");
+            throw new IllegalStateException("GROK_API_KEY is not configured");
         }
         long startMillis = System.currentTimeMillis();
         try {
             String responseBody = restClient.post()
-                    .uri(GENERATE_PATH, properties.getAi().getGeminiModel())
-                    .header("x-goog-api-key", apiKey)
+                    .uri(CHAT_COMPLETIONS_PATH)
+                    .header("Authorization", "Bearer " + apiKey)
                     .contentType(MediaType.APPLICATION_JSON)
                     .body(buildRequestBody(prompt))
                     .retrieve()
                     .body(String.class);
             String text = extractText(responseBody);
-            LOGGER.info("Gemini call succeeded, elapsedMs={}",
+            LOGGER.info("Grok call succeeded, elapsedMs={}",
                     System.currentTimeMillis() - startMillis);
             return text;
         } catch (Exception exception) {
-            LOGGER.warn("Gemini call failed, type={}, elapsedMs={}",
+            LOGGER.warn("Grok call failed, type={}, elapsedMs={}",
                     exception.getClass().getSimpleName(),
                     System.currentTimeMillis() - startMillis);
-            throw new IllegalStateException("Gemini call failed", exception);
+            throw new IllegalStateException("Grok call failed", exception);
         }
     }
 
     private String buildRequestBody(String prompt) {
         ObjectNode root = objectMapper.createObjectNode();
-        ArrayNode contents = root.putArray("contents");
-        ObjectNode content = contents.addObject();
-        ArrayNode parts = content.putArray("parts");
-        parts.addObject().put("text", prompt);
-        ObjectNode generationConfig = root.putObject("generationConfig");
-        generationConfig.put("responseMimeType", "application/json");
-        generationConfig.put("temperature", 0.4);
+        root.put("model", properties.getAi().getGrokModel());
+        ArrayNode messages = root.putArray("messages");
+        ObjectNode message = messages.addObject();
+        message.put("role", "user");
+        message.put("content", prompt);
+        root.put("temperature", 0.4);
+        root.putObject("response_format").put("type", "json_object");
         try {
             return objectMapper.writeValueAsString(root);
         } catch (Exception exception) {
-            throw new IllegalStateException("Failed to build Gemini request", exception);
+            throw new IllegalStateException("Failed to build Grok request", exception);
         }
     }
 
     private String extractText(String responseBody) {
         try {
             JsonNode root = objectMapper.readTree(responseBody);
-            JsonNode textNode = root.path("candidates").path(0)
-                    .path("content").path("parts").path(0).path("text");
+            JsonNode textNode = root.path("choices").path(0)
+                    .path("message").path("content");
             if (textNode.isMissingNode() || textNode.asText().isBlank()) {
-                throw new IllegalStateException("Gemini response has no text");
+                throw new IllegalStateException("Grok response has no text");
             }
             return textNode.asText();
         } catch (IllegalStateException exception) {
             throw exception;
         } catch (Exception exception) {
-            throw new IllegalStateException("Failed to parse Gemini response", exception);
+            throw new IllegalStateException("Failed to parse Grok response", exception);
         }
     }
 }

@@ -103,7 +103,7 @@ hk-education-platform/
 - 測試：Service 與 Job 核心邏輯單元測試覆蓋，外部來源以錄製樣本做契約測試，避免測試依賴真實網站。
 
 ### 6.4 技術、成本與託管拍板（2026-12-17）
-- **AI 模型與成本上限**：對接 **Gemini 2.5 Flash API**；`AiAdvisorController` 實作基於 IP 的限流（Caffeine 滑動視窗，預設單 IP 每分鐘最多 5 次，`AI_RATE_LIMIT_PER_MINUTE` 可調）及輸入總字數上限（預設 4,000 字，`AI_MAX_INPUT_CHARS` 可調），嚴控成本。API Key 統一由 Spring Boot 後端環境變數 `GEMINI_API_KEY` 託管，絕不進前端。
+- **AI 模型與成本上限**：對接 **Grok（xAI） API**；`AiAdvisorController` 實作基於 IP 的限流（Caffeine 滑動視窗，預設單 IP 每分鐘最多 5 次，`AI_RATE_LIMIT_PER_MINUTE` 可調）及輸入總字數上限（預設 4,000 字，`AI_MAX_INPUT_CHARS` 可調），嚴控成本。API Key 統一由 Spring Boot 後端環境變數 `GROK_API_KEY` 託管，絕不進前端。
 - **託管與部署**：前端部署於 **Cloudflare Pages**；後端打包標準 **Docker Image**（多階段構建、非 root 運行、支援平台注入 `PORT`），可部署至 Zeabur／Railway／AWS Lightsail 等任何支援 Docker 的雲端。定時任務產出的公共 JSON 同時支援 REST API 讀取（`GET /api/v1/public/schools`）與靜態檔案導出（`GET /api/v1/public/schools/export` 及檔案原子發布）。
 - **數據合規清單**：優先對接香港政府「資料一線通（DATA.GOV.HK）」及教育局（EDB）官方公開學校概覽數據；補習社數據先保留合法公開資訊與用戶回報結構，嚴格遵守 robots.txt 與使用條款，不繞過登入或付費牆。
 - 仍待拍板：域名、後端 Docker 託管平台三選一、EDB 官方數據下載地址的最終字段映射。
@@ -111,12 +111,12 @@ hk-education-platform/
 ### 6.5 後端骨架進度（2026-12-17 完成第一版，位於 `backend/`）
 - 標準分層：`controller/service/job/model/common`；`pom.xml`（Spring Boot 3.3.5、Java 17、Web、Validation、Jackson、Caffeine、阿里巴巴 P3C 檢查綁定 `mvn verify`）。
 - 基礎設施：統一返回體 `Result<T>` + `ResultCode`、全局異常處理（不回傳堆疊、不記錄請求內容）、強類型枚舉（Stage/Ability/DataSource）、自定義執行緒池 `TaskSchedulerConfig`（顯式參數、有界佇列、具名執行緒，禁止 Executors）。
-- 模組 1 無狀態 AI 網關：`AiAdvisorController`（IP 限流、嚴格校驗）+ `AiPortfolioService`（香港升學中英雙語提示詞、Gemini 調用、失敗降級安全提示）+ `AnonymousProfileDTO`（Jackson 嚴格模式拒絕姓名／電話／照片等未定義字段）→ `PortfolioResultVO`。紅線：嚴禁列印 DTO／提示詞日誌。
+- 模組 1 無狀態 AI 網關：`AiAdvisorController`（IP 限流、嚴格校驗）+ `AiPortfolioService`（香港升學中英雙語提示詞、Grok 調用、失敗降級安全提示）+ `AnonymousProfileDTO`（Jackson 嚴格模式拒絕姓名／電話／照片等未定義字段）→ `PortfolioResultVO`。紅線：嚴禁列印 DTO／提示詞日誌。
 - 模組 2 定時任務：`SchoolDataSyncJob`（Cron、連續失敗熔斷、失敗保留上一版）+ 策略模式 `DataParserStrategy` + `EdbSchoolDataParser`（CSV 示範、未知數值 null）+ `PublicDataStore`（驗證、SHA-256 雜湊冪等、暫存檔原子切換發布）。
 - 單元測試：解析器（有效／無效行、引號逗號、未知學費 null）、AI 服務（成功解析、失敗降級、超限拒絕）、IP 限流（上限與 IP 隔離）。
 - **驗證完成（2026-12-17）**：`mvn test` 7/7 通過；`mvn verify` BUILD SUCCESS（含阿里巴巴 P3C 檢查，18 項違規已逐項修正：POJO 包裝類型、無默認值、安全 toString 不輸出敏感內容、equals 避空、魔法值常量化；P3C 以 maven-pmd-plugin 載入 p3c-pmd 規則集）。打包 jar 約 22MB。冒煙測試：公共數據接口正常、無 API Key 時 AI 接口降級返回、含 `realName` 敏感字段請求被 400 拒絕、單 IP 第 6 次請求起返回 429。
 - **官方數據對接完成（2026-12-17）**：主數據教育局「學校位置及資料」SCH_LOC_EDB.csv（每月更新，3,468 間：幼稚園 2,136／小學 696／中學 636，含地區、資助類別、座標、授課時間、宗教、網頁）；補充數據按正規化校名合併（只填缺失、不覆蓋）：幼稚園概覽 KGP_2026（^ 分隔，934 行，配對 893，補參加幼稚園教育計劃／半日全日學費／師生比，866 間幼稚園有計劃狀況）、小學概覽 PSP 2025（507 行，配對 492，補小一校網 481 間／學費）、中學概覽 SSP 2025/2026（441 行，配對 439，補中一學費）。學費 "-" 視為未公開 null。`application.yml` 已預設四個官方地址（環境變數可覆寫，學年檔名每年核對），`DATA_SYNC_ENABLED=true` 時啟動即同步、之後每日 03:30；概覽來源失敗不阻斷主數據發布。家校會網站對非瀏覽器 UA 回 403，抓取 UA 已標示用途並保持瀏覽器相容。驗證：`mvn verify` 12 項測試全過（含 P3C 與官方數據全量整合測試 OFFICIAL_DATA_DIR）；本執行環境禁止 Java 直連外網，部署環境首次同步需確認抓取成功。前端仍凍結，待解凍後改讀公共 JSON 並移除虛構樣本。
-- **Docker 部署聯調準備完成（2026-12-17）**：Dockerfile 加 HEALTHCHECK 與 JVM 記憶體比例、新增 docker-compose.yml／.env.example／.dockerignore、`GET /health`（含已發布學校數，部署後驗證首次同步）、CORS 配置（環境變數 CORS_ALLOWED_ORIGINS，預設 localhost 與 *.pages.dev，正式上線收窄至自有域名）、部署指南 docs/deployment-guide.md（平台步驟、環境變數、驗證清單、成本安全備忘）。mvn verify 全過，健康檢查與 CORS 預檢冒煙通過（允許來源 200、未允許來源 403）。本環境無 Docker，鏡像構建待部署平台驗證。Lai 已拍板後端託管 AWS Lightsail 容器服務（建議 Micro 1GB x1 約 US$10/月、區域 ap-east-1 香港），部署腳本與 JSON 已備於 backend/deploy/；待 Lai 提供 AWS 帳戶操作（或在本機執行部署腳本），域名與 Gemini API Key 之後填入。
+- **Docker 部署聯調準備完成（2026-12-17）**：Dockerfile 加 HEALTHCHECK 與 JVM 記憶體比例、新增 docker-compose.yml／.env.example／.dockerignore、`GET /health`（含已發布學校數，部署後驗證首次同步）、CORS 配置（環境變數 CORS_ALLOWED_ORIGINS，預設 localhost 與 *.pages.dev，正式上線收窄至自有域名）、部署指南 docs/deployment-guide.md（平台步驟、環境變數、驗證清單、成本安全備忘）。mvn verify 全過，健康檢查與 CORS 預檢冒煙通過（允許來源 200、未允許來源 403）。本環境無 Docker，鏡像構建待部署平台驗證。Lai 已拍板後端託管 AWS Lightsail 容器服務（建議 Micro 1GB x1 約 US$10/月、區域 ap-east-1 香港），部署腳本與 JSON 已備於 backend/deploy/；待 Lai 提供 AWS 帳戶操作（或在本機執行部署腳本），域名與 Grok API Key 之後填入。
 - 前端整合備註：接口返回統一響應體，前端讀取 `data.zh`／`data.en`，`data.degraded=true` 時退回本地模板引擎；前端凍結期間不改動，整合時改 `AI_GATEWAY_ENDPOINT` 與響應解包即可。
 
 ## 7. 已知限制與下一步
@@ -126,3 +126,5 @@ hk-education-platform/
 3. **發布**：未上線。前端 Cloudflare Pages + Spring Boot Docker 後端（第 6 節）；域名與後端託管平台待拍板。前端已凍結，後端骨架完成，下一步是對接 EDB 官方數據字段、部署聯調與前端網關端點切換。
 4. **多孩檔案**：已支援最多 5 個；如需更多或跨裝置同步，須重新評估 Local-First 原則，不可默默改為雲端儲存。
 5. 任務模板日期為通用提醒，正式版應接教育局／JUPAS 官方時間表並標示來源年份。
+
+- **AI 網關切換 Grok（2026-12-17）**：因香港申請 Gemini API 較麻煩，Lai 拍板改用現成 xAI Grok 帳號。後端改呼叫 https://api.x.ai/v1/chat/completions（OpenAI 相容 Bearer Token），預設模型 grok-3-mini-fast（GROK_MODEL 可覆寫），環境變數 GROK_API_KEY；無狀態、不記 DTO 日誌、失敗降級與 IP 限流不變，mvn verify 全過。Lai 已填好 AWS／Cloudflare GitHub Secrets，合併 develop→main 觸發首次全自動上線。

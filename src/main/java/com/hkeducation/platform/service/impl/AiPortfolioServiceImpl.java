@@ -10,7 +10,7 @@ import com.hkeducation.platform.common.result.ResultCode;
 import com.hkeducation.platform.model.dto.AnonymousProfileDTO;
 import com.hkeducation.platform.model.vo.PortfolioResultVO;
 import com.hkeducation.platform.service.AiPortfolioService;
-import com.hkeducation.platform.service.GeminiClient;
+import com.hkeducation.platform.service.GrokClient;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.stereotype.Service;
@@ -20,7 +20,7 @@ import java.util.List;
 import java.util.stream.Collectors;
 
 /**
- * 無狀態 AI 履歷服務實現：組裝香港升學專用中英雙語提示詞，調用 Gemini 2.5 Flash。
+ * 無狀態 AI 履歷服務實現：組裝香港升學專用中英雙語提示詞，調用 Grok 2.5 Flash。
  *
  * <p>紅線：嚴禁列印 AnonymousProfileDTO 或提示詞內容到日誌；
  * 請求數據只在記憶體短暫存在，方法返回後即銷毀，不落庫。</p>
@@ -44,8 +44,8 @@ public class AiPortfolioServiceImpl implements AiPortfolioService {
     /** 應用配置。 */
     private final AppProperties properties;
 
-    /** Gemini 客戶端。 */
-    private final GeminiClient geminiClient;
+    /** Grok 客戶端。 */
+    private final GrokClient grokClient;
 
     /** JSON 處理器。 */
     private final ObjectMapper objectMapper;
@@ -54,13 +54,13 @@ public class AiPortfolioServiceImpl implements AiPortfolioService {
      * 建立 AI 履歷服務。
      *
      * @param properties   應用配置
-     * @param geminiClient Gemini 客戶端
+     * @param grokClient Grok 客戶端
      * @param objectMapper JSON 處理器
      */
-    public AiPortfolioServiceImpl(AppProperties properties, GeminiClient geminiClient,
+    public AiPortfolioServiceImpl(AppProperties properties, GrokClient grokClient,
                                   ObjectMapper objectMapper) {
         this.properties = properties;
-        this.geminiClient = geminiClient;
+        this.grokClient = grokClient;
         this.objectMapper = objectMapper;
     }
 
@@ -71,7 +71,7 @@ public class AiPortfolioServiceImpl implements AiPortfolioService {
             throw new BusinessException(ResultCode.INPUT_TOO_LARGE);
         }
         try {
-            String modelText = geminiClient.generateText(buildPrompt(profile, profileJson));
+            String modelText = grokClient.generateText(buildPrompt(profile, profileJson));
             return parseModelResult(modelText);
         } catch (Exception exception) {
             LOGGER.warn("AI portfolio generation degraded, type={}",
@@ -122,7 +122,7 @@ public class AiPortfolioServiceImpl implements AiPortfolioService {
             vo.setEn(en);
             vo.setDiagnosisZh(root.path("diagnosisZh").asText(""));
             vo.setRecommendationTags(parseTags(root.path("recommendationTags")));
-            vo.setEngine(properties.getAi().getGeminiModel());
+            vo.setEngine(properties.getAi().getGrokModel());
             vo.setDegraded(false);
             return vo;
         } catch (IllegalStateException exception) {

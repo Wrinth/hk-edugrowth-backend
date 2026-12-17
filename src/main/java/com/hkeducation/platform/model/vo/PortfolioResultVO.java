@@ -26,7 +26,7 @@ public class PortfolioResultVO implements Serializable {
     /** 推薦標籤。 */
     private List<String> recommendationTags;
 
-    /** 生成引擎：gemini-2.5-flash 或 fallback。 */
+    /** 生成引擎：grok-2.5-flash 或 fallback。 */
     private String engine;
 
     /** 是否已降級（AI 不可用時返回安全提示）。 */

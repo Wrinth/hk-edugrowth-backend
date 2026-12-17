@@ -15,9 +15,9 @@ app:
     allowed-origin-patterns: ${CORS_ALLOWED_ORIGINS:http://localhost:*,https://*.pages.dev}
   ai:
     # API Key 只經環境變數注入，絕不寫入代碼或版本庫
-    gemini-api-key: ${GEMINI_API_KEY:}
-    gemini-model: ${GEMINI_MODEL:gemini-2.5-flash}
-    gemini-base-url: ${GEMINI_BASE_URL:https://generativelanguage.googleapis.com}
+    grok-api-key: ${GROK_API_KEY:}
+    grok-model: ${GROK_MODEL:grok-3-mini-fast}
+    grok-base-url: ${GROK_BASE_URL:https://api.x.ai}
     timeout-seconds: ${AI_TIMEOUT_SECONDS:30}
     # 成本控制：單 IP 每分鐘請求上限 + 輸入總字數上限
     rate-limit-per-minute: ${AI_RATE_LIMIT_PER_MINUTE:5}
