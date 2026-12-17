@@ -1,0 +1,139 @@
+package com.hkeducation.platform.job.parser;
+
+import com.hkeducation.platform.model.entity.TutoringEntity;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+import org.springframework.stereotype.Component;
+
+import java.time.LocalDate;
+import java.util.ArrayList;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
+
+/**
+ * 教育局「提供非正規課程私立學校」名單解析器。
+ *
+ * <p>來源為教育局學校搜尋（級別「其他」）公開名單頁，一次請求取得全部
+ * 持牌機構；上午／下午／夜校分行以「校名 + 地址」合併去重，授課時間合併顯示。
+ * 地區由地址中的十八區名稱解析，課程類別按校名關鍵字保守歸類。</p>
+ *
+ * @author hk-education-platform team
+ */
+@Component
+public class EdbTutoringParser {
+
+    private static final Logger LOGGER = LoggerFactory.getLogger(EdbTutoringParser.class);
+
+    /** 名單行模式：詳情連結（含 scrn）+ 中英文名 + 地址。 */
+    private static final Pattern ROW_PATTERN = Pattern.compile(
+            "schoolinfo\\.aspx\\?langno=2&scrn=(\\d+)[^>]*>\\s*([^<]+)<br />([^<]+)</a>"
+                    + ".*?<div class=\"table_text_mobile_app\">([^<]+)</div>",
+            Pattern.DOTALL);
+
+    /** 授課時間後綴模式（如 [下午]、[PM]）。 */
+    private static final Pattern SESSION_SUFFIX = Pattern.compile(
+            "\\s*\\[(上午|下午|夜校|全日|AM|PM|EVENING|WHOLE DAY)\\]\\s*$");
+
+    /** 十八區名稱（地址解析用，長名優先）。 */
+    private static final List<String> DISTRICTS = List.of(
+            "中西區", "灣仔區", "東區", "南區", "油尖旺區", "深水埗區", "九龍城區",
+            "黃大仙區", "觀塘區", "荃灣區", "屯門區", "元朗區", "北區", "大埔區",
+            "西貢區", "沙田區", "葵青區", "離島區");
+
+    /** 課程類別關鍵字映射。 */
+    private static final Map<String, String> CATEGORY_KEYWORDS = Map.of(
+            "補習", "補習", "教育中心", "補習", "語文", "語文", "英文", "語文",
+            "音樂", "音樂", "琴", "音樂", "電腦", "電腦", "商科", "商科",
+            "藝術", "藝術", "畫", "藝術");
+
+    /**
+     * 解析名單頁 HTML。
+     *
+     * @param html     名單頁 HTML
+     * @param sourceUrl 來源網址
+     * @return 合併去重後的持牌補習社清單
+     */
+    public List<TutoringEntity> parse(String html, String sourceUrl) {
+        Map<String, TutoringEntity> merged = new LinkedHashMap<>(4096);
+        Matcher matcher = ROW_PATTERN.matcher(html);
+        int rows = 0;
+        while (matcher.find()) {
+            rows++;
+            TutoringEntity entity = toEntity(matcher, sourceUrl);
+            String key = entity.getNameZh() + "|" + entity.getAddressZh();
+            TutoringEntity existing = merged.get(key);
+            if (existing == null) {
+                merged.put(key, entity);
+            } else {
+                mergeSession(existing, entity);
+            }
+        }
+        LOGGER.info("EDB tutoring list parsed, rows={}, merged={}", rows, merged.size());
+        return List.copyOf(merged.values());
+    }
+
+    private TutoringEntity toEntity(Matcher matcher, String sourceUrl) {
+        String scrn = matcher.group(1);
+        String nameZhRaw = matcher.group(2).trim();
+        String nameEnRaw = matcher.group(3).trim();
+        String address = matcher.group(4).trim();
+        TutoringEntity entity = new TutoringEntity();
+        entity.setId("tutoring-" + scrn);
+        entity.setNameZh(stripSession(nameZhRaw));
+        entity.setNameEn(stripSession(nameEnRaw));
+        entity.setSession(extractSession(nameZhRaw));
+        entity.setAddressZh(address);
+        entity.setDistrict(extractDistrict(address));
+        entity.setRegistrationNo(scrn.length() > 6 ? scrn.substring(0, 6) : scrn);
+        entity.setCourseCategories(categorize(entity.getNameZh()));
+        entity.setSource("edb-psnfc");
+        entity.setSourceUrl(sourceUrl);
+        entity.setUpdatedAt(LocalDate.now().toString());
+        return entity;
+    }
+
+    private void mergeSession(TutoringEntity existing, TutoringEntity duplicate) {
+        String session = duplicate.getSession();
+        boolean missing = session != null && existing.getSession() == null;
+        boolean isNew = session != null && existing.getSession() != null
+                && !existing.getSession().contains(session);
+        if (missing || isNew) {
+            existing.setSession(existing.getSession() == null
+                    ? session : existing.getSession() + "、" + session);
+        }
+    }
+
+    private String stripSession(String name) {
+        return SESSION_SUFFIX.matcher(name).replaceAll("").trim();
+    }
+
+    private String extractSession(String name) {
+        Matcher matcher = SESSION_SUFFIX.matcher(name);
+        return matcher.find() ? matcher.group(1) : null;
+    }
+
+    private String extractDistrict(String address) {
+        for (String district : DISTRICTS) {
+            if (address.contains(district)) {
+                return district;
+            }
+        }
+        return null;
+    }
+
+    private List<String> categorize(String nameZh) {
+        List<String> categories = new ArrayList<>();
+        for (Map.Entry<String, String> entry : CATEGORY_KEYWORDS.entrySet()) {
+            if (nameZh.contains(entry.getKey()) && !categories.contains(entry.getValue())) {
+                categories.add(entry.getValue());
+            }
+        }
+        if (categories.isEmpty()) {
+            categories.add("其他課程");
+        }
+        return categories;
+    }
+}

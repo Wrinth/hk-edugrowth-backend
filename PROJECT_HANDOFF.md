@@ -135,3 +135,5 @@ hk-education-platform/
   - Grok 實測通過：POST /api/v1/ai/portfolio 回 engine=grok-3-mini-fast、degraded=false，成功生成中英雙語履歷。
   - 學校同步修復：根因為教育局 SCHOOL NO. 跨學校類型重複導致發布驗證拒絕（publish-rejected:3468）；已改級別前綴唯一 id＋發布去重、抓取逾時、啟動重試、/health 顯示 lastSync。修復後 schools=3,462（幼稚園 2,133／小學 696／中學 633；幼稚園計劃狀態已知 880 間、小學有校網 481 間）。
   - 待辦：GitHub main 分支保護設定；推送未自動觸發 Actions 的原因待查（目前以手動觸發同一管線部署）；撤銷臨時 PAT。
+
+- **方向 1：全港真實補習社資料庫（2026-12-17，v1.1）**：後端新增 TutoringSyncJob 對接教育局「提供非正規課程私立學校」公開名單（學校搜尋級別「其他」，約 8,723 行，上下午／夜校以校名+地址合併去重，地區由地址解析、課程類別按校名關鍵字歸類），每週同步、SHA-256 冪等、熔斷、啟動重試；GET /api/v1/public/tutoring 支援地區／關鍵字分頁。匿名結構化回報 POST /api/v1/public/tutoring/{id}/feedback 只接受 feeRange 學費區間與 tags 中性標籤枚舉（嚴禁自由文字防誹謗），Caffeine IP 限流，只累加計數器持久化 JSON、不存個資。前端補習分頁改讀真實持牌名單（✅ 教育局持牌註冊、地區、地址、註冊編號、課程類別、回報學費區間與熱門標籤），新增「+ 報料學費/風格」彈窗（LocalStorage 防重複），徽章更新為官方公開數據版 v1.1。main 已開啟分支保護，經 develop + PR 審核合併。

@@ -182,6 +182,13 @@ public class AppProperties {
         /** 公共 JSON 導出路徑。 */
         private String outputPath = "./data/public/schools.json";
 
+        /** 教育局非正規課程私立學校名單地址。 */
+        private String tutoringSourceUrl = "https://applications.edb.gov.hk/schoolsearch/"
+                + "schoolsearch.aspx?langno=2&level=9";
+
+        /** 補習社回報計數器持久化路徑。 */
+        private String tutoringFeedbackPath = "./data/public/tutoring-feedback.json";
+
         /** 連續失敗熔斷閾值。 */
         private int maxConsecutiveFailures = 3;
 
@@ -266,6 +273,26 @@ public class AppProperties {
         /** @param outputPath 公共 JSON 導出路徑 */
         public void setOutputPath(String outputPath) {
             this.outputPath = outputPath;
+        }
+
+        /** @return 教育局非正規課程私立學校名單地址 */
+        public String getTutoringSourceUrl() {
+            return tutoringSourceUrl;
+        }
+
+        /** @param tutoringSourceUrl 名單地址 */
+        public void setTutoringSourceUrl(String tutoringSourceUrl) {
+            this.tutoringSourceUrl = tutoringSourceUrl;
+        }
+
+        /** @return 補習社回報計數器持久化路徑 */
+        public String getTutoringFeedbackPath() {
+            return tutoringFeedbackPath;
+        }
+
+        /** @param tutoringFeedbackPath 計數器持久化路徑 */
+        public void setTutoringFeedbackPath(String tutoringFeedbackPath) {
+            this.tutoringFeedbackPath = tutoringFeedbackPath;
         }
 
         /** @return 連續失敗熔斷閾值 */
