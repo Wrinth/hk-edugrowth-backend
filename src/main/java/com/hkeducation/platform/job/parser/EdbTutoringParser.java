@@ -43,6 +43,17 @@ public class EdbTutoringParser {
             "黃大仙區", "觀塘區", "荃灣區", "屯門區", "元朗區", "北區", "大埔區",
             "西貢區", "沙田區", "葵青區", "離島區");
 
+    /** 區名簡稱映射（地址多數只寫簡稱，如「荃灣」而非「荃灣區」）。 */
+    private static final Map<String, String> DISTRICT_ALIASES = Map.ofEntries(
+            Map.entry("中西", "中西區"), Map.entry("灣仔", "灣仔區"),
+            Map.entry("油尖旺", "油尖旺區"), Map.entry("深水埗", "深水埗區"),
+            Map.entry("九龍城", "九龍城區"), Map.entry("黃大仙", "黃大仙區"),
+            Map.entry("觀塘", "觀塘區"), Map.entry("荃灣", "荃灣區"),
+            Map.entry("屯門", "屯門區"), Map.entry("元朗", "元朗區"),
+            Map.entry("大埔", "大埔區"), Map.entry("西貢", "西貢區"),
+            Map.entry("沙田", "沙田區"), Map.entry("葵青", "葵青區"),
+            Map.entry("離島", "離島區"));
+
     /** 課程類別關鍵字映射。 */
     private static final Map<String, String> CATEGORY_KEYWORDS = Map.of(
             "補習", "補習", "教育中心", "補習", "語文", "語文", "英文", "語文",
@@ -119,6 +130,11 @@ public class EdbTutoringParser {
         for (String district : DISTRICTS) {
             if (address.contains(district)) {
                 return district;
+            }
+        }
+        for (Map.Entry<String, String> alias : DISTRICT_ALIASES.entrySet()) {
+            if (address.contains(alias.getKey())) {
+                return alias.getValue();
             }
         }
         return null;
