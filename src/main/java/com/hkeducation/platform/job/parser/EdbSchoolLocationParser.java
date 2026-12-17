@@ -10,7 +10,7 @@ import org.springframework.stereotype.Component;
 import java.io.IOException;
 import java.io.InputStream;
 import java.time.LocalDate;
-import java.util.ArrayList;
+import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 
@@ -52,19 +52,65 @@ public class EdbSchoolLocationParser implements DataParserStrategy {
     @Override
     public List<SchoolEntity> parse(InputStream inputStream) throws IOException {
         List<Map<String, String>> rows = CsvSupport.readRows(inputStream, ',');
-        List<SchoolEntity> schools = new ArrayList<>();
+        // 教育局 CSV 將上午校／下午校分行列示，以「地區 + 校名 + 級別」合併去重，
+        // 授課時間合併顯示，其餘欄位以先到者為準、缺失時由後行補上。
+        Map<String, SchoolEntity> merged = new LinkedHashMap<>(rows.size());
         int skippedRows = 0;
         for (Map<String, String> row : rows) {
             SchoolEntity school = parseRow(row);
             if (school == null) {
                 skippedRows++;
+                continue;
+            }
+            String key = school.getDistrict() + "|" + school.getNameZh() + "|" + school.getLevel();
+            SchoolEntity existing = merged.get(key);
+            if (existing == null) {
+                merged.put(key, school);
             } else {
-                schools.add(school);
+                mergeDuplicate(existing, school);
             }
         }
-        LOGGER.info("EDB school location parsed, valid={}, skipped={}",
-                schools.size(), skippedRows);
+        List<SchoolEntity> schools = List.copyOf(merged.values());
+        LOGGER.info("EDB school location parsed, valid={}, skipped={}, mergedDuplicates={}",
+                schools.size(), skippedRows, rows.size() - skippedRows - schools.size());
         return schools;
+    }
+
+    private void mergeDuplicate(SchoolEntity existing, SchoolEntity duplicate) {
+        boolean sessionMissing = duplicate.getSession() != null
+                && existing.getSession() == null;
+        boolean sessionNew = duplicate.getSession() != null
+                && existing.getSession() != null
+                && !existing.getSession().contains(duplicate.getSession());
+        if (sessionMissing || sessionNew) {
+            existing.setSession(existing.getSession() == null
+                    ? duplicate.getSession()
+                    : existing.getSession() + "、" + duplicate.getSession());
+        }
+        if (existing.getNameEn() == null) {
+            existing.setNameEn(duplicate.getNameEn());
+        }
+        if (existing.getAddressZh() == null) {
+            existing.setAddressZh(duplicate.getAddressZh());
+        }
+        if (existing.getLongitude() == null) {
+            existing.setLongitude(duplicate.getLongitude());
+        }
+        if (existing.getLatitude() == null) {
+            existing.setLatitude(duplicate.getLatitude());
+        }
+        if (existing.getGender() == null) {
+            existing.setGender(duplicate.getGender());
+        }
+        if (existing.getReligion() == null) {
+            existing.setReligion(duplicate.getReligion());
+        }
+        if (existing.getWebsite() == null) {
+            existing.setWebsite(duplicate.getWebsite());
+        }
+        if (existing.getFundingType() == null) {
+            existing.setFundingType(duplicate.getFundingType());
+        }
     }
 
     private SchoolEntity parseRow(Map<String, String> row) {
