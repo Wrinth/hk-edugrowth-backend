@@ -37,6 +37,9 @@ app:
     run-on-startup: ${DATA_SYNC_RUN_ON_STARTUP:true}
     cron: ${DATA_SYNC_CRON:0 30 3 * * *}
     output-path: ${DATA_OUTPUT_PATH:./data/public/schools.json}
+    # 教育局提供非正規課程私立學校（持牌補習社）名單
+    tutoring-source-url: ${TUTORING_SOURCE_URL:https://applications.edb.gov.hk/schoolsearch/schoolsearch.aspx?langno=2&level=9}
+    tutoring-feedback-path: ${TUTORING_FEEDBACK_PATH:./data/public/tutoring-feedback.json}
     max-consecutive-failures: ${DATA_SYNC_MAX_FAILURES:3}
     circuit-open-minutes: ${DATA_SYNC_CIRCUIT_MINUTES:60}
 
