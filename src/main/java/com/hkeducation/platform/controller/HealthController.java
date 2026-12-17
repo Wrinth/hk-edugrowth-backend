@@ -36,6 +36,7 @@ public class HealthController {
     public Result<Map<String, Object>> health() {
         return Result.success(Map.of(
                 "status", "UP",
-                "schools", publicDataStore.currentSchools().size()));
+                "schools", publicDataStore.currentSchools().size(),
+                "lastSync", publicDataStore.lastSyncStatus()));
     }
 }

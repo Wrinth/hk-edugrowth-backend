@@ -41,6 +41,10 @@ public class PublicDataStore {
     /** 上一版發布內容的 SHA-256 雜湊（冪等判斷）。 */
     private final AtomicReference<String> publishedHash = new AtomicReference<>("");
 
+    /** 最近一次同步狀態（供 /health 診斷，不含敏感資料）。 */
+    private final AtomicReference<String> lastSyncStatus =
+            new AtomicReference<>("not-started");
+
     /** 應用配置。 */
     private final AppProperties properties;
 
@@ -68,6 +72,24 @@ public class PublicDataStore {
     }
 
     /**
+     * 記錄最近一次同步狀態。
+     *
+     * @param status 狀態描述（只含結果與例外類型，不含請求內容）
+     */
+    public void recordSyncStatus(String status) {
+        lastSyncStatus.set(status);
+    }
+
+    /**
+     * 取得最近一次同步狀態。
+     *
+     * @return 狀態描述
+     */
+    public String lastSyncStatus() {
+        return lastSyncStatus.get();
+    }
+
+    /**
      * 驗證並發布新一版學校數據。
      *
      * @param schools 待發布學校清單
@@ -91,13 +113,13 @@ public class PublicDataStore {
             LOGGER.info("Public data unchanged, skip publish (idempotent)");
             return false;
         }
+        snapshot.set(List.copyOf(schools));
         try {
             writeAtomically(json);
         } catch (IOException exception) {
-            LOGGER.error("Failed to write public data file, keeping previous version", exception);
-            return false;
+            // 檔案導出失敗不阻斷記憶體快照發布，REST 讀取照常服務。
+            LOGGER.warn("Failed to write public data file, snapshot still published");
         }
-        snapshot.set(List.copyOf(schools));
         publishedHash.set(hash);
         LOGGER.info("Public data published, schools={}", schools.size());
         return true;

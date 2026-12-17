@@ -13,7 +13,9 @@ import com.hkeducation.platform.model.entity.SchoolEntity;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.scheduling.annotation.Scheduled;
+import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.stereotype.Component;
+import org.springframework.http.client.SimpleClientHttpRequestFactory;
 import org.springframework.web.client.RestClient;
 
 import java.io.ByteArrayInputStream;
@@ -21,6 +23,7 @@ import java.io.InputStream;
 import java.time.Duration;
 import java.time.Instant;
 import java.util.List;
+import java.util.concurrent.ThreadPoolExecutor;
 import java.util.concurrent.atomic.AtomicInteger;
 import java.util.concurrent.atomic.AtomicReference;
 
@@ -62,6 +65,18 @@ public class SchoolDataSyncJob {
     /** 公共數據發布存儲。 */
     private final PublicDataStore publicDataStore;
 
+    /** 數據同步專用執行緒池。 */
+    private final ThreadPoolExecutor dataSyncExecutor;
+
+    /** 啟動同步最大嘗試次數。 */
+    private static final int STARTUP_MAX_ATTEMPTS = 5;
+
+    /** 啟動同步重試間隔（毫秒）。 */
+    private static final long STARTUP_RETRY_DELAY_MILLIS = 60000L;
+
+    /** 單一來源抓取逾時（秒）。 */
+    private static final int FETCH_TIMEOUT_SECONDS = 60;
+
     /** 連續失敗次數（熔斷計數）。 */
     private final AtomicInteger consecutiveFailures = new AtomicInteger(0);
 
@@ -78,6 +93,7 @@ public class SchoolDataSyncJob {
      * @param secondaryParser    中學概覽解析器
      * @param mergeService       合併服務
      * @param publicDataStore    公共數據發布存儲
+     * @param dataSyncExecutor   數據同步專用執行緒池
      */
     public SchoolDataSyncJob(AppProperties properties,
                              EdbSchoolLocationParser locationParser,
@@ -85,7 +101,8 @@ public class SchoolDataSyncJob {
                              PrimaryProfileParser primaryParser,
                              SecondaryProfileParser secondaryParser,
                              SchoolDataMergeService mergeService,
-                             PublicDataStore publicDataStore) {
+                             PublicDataStore publicDataStore,
+                             @Qualifier("dataSyncExecutor") ThreadPoolExecutor dataSyncExecutor) {
         this.properties = properties;
         this.locationParser = locationParser;
         this.kindergartenParser = kindergartenParser;
@@ -93,6 +110,7 @@ public class SchoolDataSyncJob {
         this.secondaryParser = secondaryParser;
         this.mergeService = mergeService;
         this.publicDataStore = publicDataStore;
+        this.dataSyncExecutor = dataSyncExecutor;
     }
 
     /**
@@ -102,7 +120,24 @@ public class SchoolDataSyncJob {
     public void syncOnStartup() {
         if (properties.getDataSync().isEnabled()
                 && properties.getDataSync().isRunOnStartup()) {
+            dataSyncExecutor.execute(this::syncWithStartupRetry);
+        }
+    }
+
+    private void syncWithStartupRetry() {
+        for (int attempt = 1; attempt <= STARTUP_MAX_ATTEMPTS; attempt++) {
             syncSchoolData();
+            if (!publicDataStore.currentSchools().isEmpty()) {
+                return;
+            }
+            if (attempt < STARTUP_MAX_ATTEMPTS) {
+                try {
+                    Thread.sleep(STARTUP_RETRY_DELAY_MILLIS);
+                } catch (InterruptedException exception) {
+                    Thread.currentThread().interrupt();
+                    return;
+                }
+            }
         }
     }
 
@@ -135,7 +170,10 @@ public class SchoolDataSyncJob {
                     primaryParser);
             mergeOptional(schools, properties.getDataSync().getSecondaryProfileUrl(),
                     secondaryParser);
-            publicDataStore.publish(schools);
+            boolean published = publicDataStore.publish(schools);
+            publicDataStore.recordSyncStatus(published
+                    ? "published:" + schools.size()
+                    : "publish-rejected:" + schools.size());
             consecutiveFailures.set(0);
             LOGGER.info("School data sync published, schools={}", schools.size());
         } catch (Exception exception) {
@@ -167,7 +205,11 @@ public class SchoolDataSyncJob {
     }
 
     private byte[] fetch(String sourceUrl) {
-        return RestClient.create().get()
+        SimpleClientHttpRequestFactory requestFactory = new SimpleClientHttpRequestFactory();
+        Duration timeout = Duration.ofSeconds(FETCH_TIMEOUT_SECONDS);
+        requestFactory.setConnectTimeout(timeout);
+        requestFactory.setReadTimeout(timeout);
+        return RestClient.builder().requestFactory(requestFactory).build().get()
                 .uri(sourceUrl)
                 .header("User-Agent", "Mozilla/5.0 (compatible; hk-education-platform/0.1; public open data sync)")
                 .retrieve()
@@ -180,6 +222,9 @@ public class SchoolDataSyncJob {
     }
 
     private void handleFailure(Exception exception) {
+        publicDataStore.recordSyncStatus("failed:" + exception.getClass().getSimpleName()
+                + (exception.getCause() == null ? ""
+                        : "/" + exception.getCause().getClass().getSimpleName()));
         int failures = consecutiveFailures.incrementAndGet();
         LOGGER.error("School data sync failed, consecutiveFailures={}, type={}, cause={}",
                 failures, exception.getClass().getSimpleName(),
