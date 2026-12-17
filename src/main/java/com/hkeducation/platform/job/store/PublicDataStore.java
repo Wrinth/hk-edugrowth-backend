@@ -96,6 +96,7 @@ public class PublicDataStore {
      * @return true 表示已發布新版，false 表示內容未變或驗證失敗而保留舊版
      */
     public synchronized boolean publish(List<SchoolEntity> schools) {
+        schools = deduplicate(schools);
         if (!validate(schools)) {
             LOGGER.warn("Public data validation failed, keeping previous version, size={}",
                     snapshot.get().size());
@@ -123,6 +124,23 @@ public class PublicDataStore {
         publishedHash.set(hash);
         LOGGER.info("Public data published, schools={}", schools.size());
         return true;
+    }
+
+    private List<SchoolEntity> deduplicate(List<SchoolEntity> schools) {
+        if (schools == null) {
+            return null;
+        }
+        java.util.Map<String, SchoolEntity> byId = new java.util.LinkedHashMap<>(schools.size());
+        for (SchoolEntity school : schools) {
+            if (school.getId() != null) {
+                byId.putIfAbsent(school.getId(), school);
+            }
+        }
+        if (byId.size() < schools.size()) {
+            LOGGER.warn("Duplicate school ids removed, before={}, after={}",
+                    schools.size(), byId.size());
+        }
+        return List.copyOf(byId.values());
     }
 
     private boolean validate(List<SchoolEntity> schools) {
