@@ -76,7 +76,8 @@ public class EdbSchoolLocationParser implements DataParserStrategy {
             return null;
         }
         SchoolEntity school = new SchoolEntity();
-        school.setId(id);
+        // SCHOOL NO. 在不同學校類型間可重複，以級別前綴保證全域唯一。
+        school.setId(level + "-" + id);
         school.setNameZh(nameZh);
         school.setNameEn(CsvSupport.blankToNull(row.get("ENGLISH NAME")));
         school.setLevel(level);
