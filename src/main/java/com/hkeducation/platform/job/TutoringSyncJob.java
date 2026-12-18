@@ -2,6 +2,7 @@ package com.hkeducation.platform.job;
 
 import com.hkeducation.platform.common.config.AppProperties;
 import com.hkeducation.platform.job.parser.EdbTutoringParser;
+import com.hkeducation.platform.job.store.PublishResult;
 import com.hkeducation.platform.job.store.TutoringStore;
 import com.hkeducation.platform.model.entity.TutoringEntity;
 import org.slf4j.Logger;
@@ -141,10 +142,8 @@ public class TutoringSyncJob {
         try {
             String html = fetch(sourceUrl);
             List<TutoringEntity> tutoring = parser.parse(html, sourceUrl);
-            boolean published = store.publish(tutoring);
-            store.recordSyncStatus(published
-                    ? "published:" + tutoring.size()
-                    : "publish-rejected:" + tutoring.size());
+            PublishResult result = store.publish(tutoring);
+            store.recordSyncStatus(result.label() + ":" + tutoring.size());
             consecutiveFailures.set(0);
         } catch (Exception exception) {
             handleFailure(exception);
