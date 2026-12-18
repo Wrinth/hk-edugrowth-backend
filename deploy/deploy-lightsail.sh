@@ -67,7 +67,8 @@ EXISTING_ENRICHMENT_KEY=$(aws lightsail get-container-service-deployments \
   --output text 2>/dev/null || echo "")
 [ "$EXISTING_ENRICHMENT_KEY" = "None" ] && EXISTING_ENRICHMENT_KEY=""
 ENRICHMENT_API_KEY="${ENRICHMENT_API_KEY:-$EXISTING_ENRICHMENT_KEY}"
-export ENRICHMENT_API_KEY
+export ENRICHMENT_API_KEY GROK_API_KEY
+python3 - "$CONTAINERS_JSON" <<'PY'
 import json, os, sys
 with open("deploy/lightsail-containers.json", encoding="utf-8") as f:
     containers = json.load(f)
