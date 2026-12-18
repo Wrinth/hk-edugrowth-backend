@@ -23,5 +23,7 @@ public record TutoringEnrichmentVO(
         String tutorBackgroundSummary,
         String referenceFeeRange,
         String studentReviewSummary,
-        List<String> studentReviewTags) {
+        List<String> studentReviewTags,
+        String minedAt,
+        String status) {
 }

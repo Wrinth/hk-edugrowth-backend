@@ -13,7 +13,9 @@
       "探究式學習",
       "PN直升K1",
       "半日制"
-    ]
+    ],
+    "minedAt": "2026-12-18",
+    "status": "active"
   },
   "kindergarten-565938000212": {
     "officialWebsite": "http://www.braemarhillnurseryschool.edu.hk",
@@ -28,7 +30,9 @@
       "半日制",
       "中英文並行",
       "不參加幼稚園教育計劃"
-    ]
+    ],
+    "minedAt": "2026-12-18",
+    "status": "active"
   },
   "kindergarten-215120000111": {
     "officialWebsite": "http://www.stcatherines.edu.hk",
@@ -43,7 +47,9 @@
       "中英普課程",
       "九龍塘校舍",
       "半日制"
-    ]
+    ],
+    "minedAt": "2026-12-18",
+    "status": "active"
   },
   "kindergarten-210196000111": {
     "officialWebsite": "http://www.cckg.edu.hk/",
@@ -58,7 +64,9 @@
       "每日中文課",
       "只設K2至K3",
       "上午班"
-    ]
+    ],
+    "minedAt": "2026-12-18",
+    "status": "active"
   },
   "primary-512591000123": {
     "officialWebsite": "http://www.la-salle.edu.hk",
@@ -73,7 +81,9 @@
       "41校網",
       "直屬喇沙書院",
       "中英文教學"
-    ]
+    ],
+    "minedAt": "2026-12-18",
+    "status": "active"
   },
   "primary-514187000323": {
     "officialWebsite": "http://www.spccps.edu.hk",
@@ -88,7 +98,9 @@
       "一條龍銜接",
       "兩文三語",
       "STEAM課程"
-    ]
+    ],
+    "minedAt": "2026-12-18",
+    "status": "active"
   },
   "primary-512826000123": {
     "officialWebsite": "http://www.mcsps.edu.hk",
@@ -103,7 +115,9 @@
       "41校網",
       "英文授課",
       "直屬中學銜接"
-    ]
+    ],
+    "minedAt": "2026-12-18",
+    "status": "active"
   },
   "primary-513687000123": {
     "officialWebsite": "http://www.shcs.edu.hk",
@@ -118,7 +132,9 @@
       "11校網",
       "直屬聖心書院",
       "普教中安排"
-    ]
+    ],
+    "minedAt": "2026-12-18",
+    "status": "active"
   },
   "primary-512516000123": {
     "officialWebsite": "http://www.ktsps.edu.hk",
@@ -133,7 +149,9 @@
       "普教中",
       "英語教科學",
       "無直屬中學"
-    ]
+    ],
+    "minedAt": "2026-12-18",
+    "status": "active"
   },
   "secondary-510980000133": {
     "officialWebsite": "https://www.spcc.edu.hk",
@@ -148,7 +166,9 @@
       "英文教學",
       "IB課程",
       "兩文三語"
-    ]
+    ],
+    "minedAt": "2026-12-18",
+    "status": "active"
   },
   "secondary-510777000133": {
     "officialWebsite": "https://www.dbs.edu.hk/",
@@ -163,7 +183,9 @@
       "英文教學",
       "IB課程",
       "寄宿安排"
-    ]
+    ],
+    "minedAt": "2026-12-18",
+    "status": "active"
   },
   "secondary-511714000133": {
     "officialWebsite": "https://www.dgs.edu.hk/",
@@ -178,7 +200,9 @@
       "英文教學",
       "一條龍銜接",
       "兩文三語"
-    ]
+    ],
+    "minedAt": "2026-12-18",
+    "status": "active"
   },
   "secondary-512583000133": {
     "officialWebsite": "https://www.lasalle.edu.hk/",
@@ -193,7 +217,9 @@
       "英文教學",
       "免學費",
       "天主教辦學"
-    ]
+    ],
+    "minedAt": "2026-12-18",
+    "status": "active"
   },
   "secondary-510432000133": {
     "officialWebsite": "https://www.qc.edu.hk/",
@@ -208,7 +234,9 @@
       "英文教學",
       "免學費",
       "歷史悠久"
-    ]
+    ],
+    "minedAt": "2026-12-18",
+    "status": "active"
   },
   "secondary-510408000133": {
     "officialWebsite": "https://www.kings.edu.hk",
@@ -223,7 +251,9 @@
       "英文教學",
       "免學費",
       "中西區"
-    ]
+    ],
+    "minedAt": "2026-12-18",
+    "status": "active"
   },
   "secondary-511935000133": {
     "officialWebsite": "http://www.hys.edu.hk",
@@ -238,7 +268,9 @@
       "英文教學",
       "學費減免",
       "多元外語"
-    ]
+    ],
+    "minedAt": "2026-12-18",
+    "status": "active"
   },
   "secondary-514268000133": {
     "officialWebsite": "http://www.ssgc.edu.hk",
@@ -253,7 +285,9 @@
       "英文教學",
       "免學費",
       "兩文三語"
-    ]
+    ],
+    "minedAt": "2026-12-18",
+    "status": "active"
   },
   "secondary-514802000133": {
     "officialWebsite": "https://www.wahyan.edu.hk/",
@@ -268,7 +302,9 @@
       "英文教學",
       "免學費",
       "耶穌會辦學"
-    ]
+    ],
+    "minedAt": "2026-12-18",
+    "status": "active"
   },
   "secondary-512818000133": {
     "officialWebsite": "https://www.mcs.edu.hk/",
@@ -283,6 +319,8 @@
       "英文教學",
       "免學費",
       "天主教辦學"
-    ]
+    ],
+    "minedAt": "2026-12-18",
+    "status": "active"
   }
 }

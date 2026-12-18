@@ -109,7 +109,9 @@ public class EnrichmentStore {
                             old == null ? null : old.feederSchoolsOrAchievements()),
                     pick(item.parentReviewSummary(),
                             old == null ? null : old.parentReviewSummary()),
-                    pick(item.parentReviewTags(), old == null ? null : old.parentReviewTags())));
+                    pick(item.parentReviewTags(), old == null ? null : old.parentReviewTags()),
+                    pick(item.minedAt(), old == null ? null : old.minedAt()),
+                    pick(item.status(), old == null ? null : old.status())));
         }
         persist(Path.of(properties.getDataSync().getSchoolEnrichmentPath()), schools);
         return items.size();
@@ -136,7 +138,9 @@ public class EnrichmentStore {
                     pick(item.studentReviewSummary(),
                             old == null ? null : old.studentReviewSummary()),
                     pick(item.studentReviewTags(),
-                            old == null ? null : old.studentReviewTags())));
+                            old == null ? null : old.studentReviewTags()),
+                    pick(item.minedAt(), old == null ? null : old.minedAt()),
+                    pick(item.status(), old == null ? null : old.status())));
         }
         persist(Path.of(properties.getDataSync().getTutoringEnrichmentPath()), tutoring);
         return items.size();
