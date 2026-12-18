@@ -87,29 +87,29 @@ public class TutoringStore {
      * 驗證並發布新一版名單（冪等、失敗保留舊版）。
      *
      * @param tutoring 待發布名單
-     * @return true 表示已發布新版
+     * @return 發布結果三態
      */
-    public synchronized boolean publish(List<TutoringEntity> tutoring) {
+    public synchronized PublishResult publish(List<TutoringEntity> tutoring) {
         if (tutoring == null || tutoring.isEmpty()) {
             LOGGER.warn("Tutoring publish rejected, empty list");
-            return false;
+            return PublishResult.REJECTED;
         }
         String json;
         try {
             json = objectMapper.writeValueAsString(tutoring);
         } catch (IOException exception) {
             LOGGER.error("Failed to serialize tutoring data, keeping previous version");
-            return false;
+            return PublishResult.REJECTED;
         }
         String hash = sha256(json);
         if (hash.equals(publishedHash.get())) {
             LOGGER.info("Tutoring data unchanged, skip publish (idempotent)");
-            return false;
+            return PublishResult.UNCHANGED;
         }
         snapshot.set(List.copyOf(tutoring));
         publishedHash.set(hash);
         LOGGER.info("Tutoring data published, count={}", tutoring.size());
-        return true;
+        return PublishResult.PUBLISHED;
     }
 
     /**

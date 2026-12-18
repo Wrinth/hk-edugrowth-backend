@@ -93,26 +93,26 @@ public class PublicDataStore {
      * 驗證並發布新一版學校數據。
      *
      * @param schools 待發布學校清單
-     * @return true 表示已發布新版，false 表示內容未變或驗證失敗而保留舊版
+     * @return 發布結果三態
      */
-    public synchronized boolean publish(List<SchoolEntity> schools) {
+    public synchronized PublishResult publish(List<SchoolEntity> schools) {
         schools = deduplicate(schools);
         if (!validate(schools)) {
             LOGGER.warn("Public data validation failed, keeping previous version, size={}",
                     snapshot.get().size());
-            return false;
+            return PublishResult.REJECTED;
         }
         String json;
         try {
             json = objectMapper.writerWithDefaultPrettyPrinter().writeValueAsString(schools);
         } catch (IOException exception) {
             LOGGER.error("Failed to serialize public data, keeping previous version");
-            return false;
+            return PublishResult.REJECTED;
         }
         String hash = sha256(json);
         if (hash.equals(publishedHash.get())) {
             LOGGER.info("Public data unchanged, skip publish (idempotent)");
-            return false;
+            return PublishResult.UNCHANGED;
         }
         snapshot.set(List.copyOf(schools));
         try {
@@ -123,7 +123,7 @@ public class PublicDataStore {
         }
         publishedHash.set(hash);
         LOGGER.info("Public data published, schools={}", schools.size());
-        return true;
+        return PublishResult.PUBLISHED;
     }
 
     private List<SchoolEntity> deduplicate(List<SchoolEntity> schools) {

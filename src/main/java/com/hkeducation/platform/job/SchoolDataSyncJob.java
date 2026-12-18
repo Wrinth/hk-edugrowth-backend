@@ -8,6 +8,7 @@ import com.hkeducation.platform.job.parser.PrimaryProfileParser;
 import com.hkeducation.platform.job.parser.SecondaryProfileParser;
 import org.springframework.boot.context.event.ApplicationReadyEvent;
 import org.springframework.context.event.EventListener;
+import com.hkeducation.platform.job.store.PublishResult;
 import com.hkeducation.platform.job.store.PublicDataStore;
 import com.hkeducation.platform.model.entity.SchoolEntity;
 import org.slf4j.Logger;
@@ -170,10 +171,8 @@ public class SchoolDataSyncJob {
                     primaryParser);
             mergeOptional(schools, properties.getDataSync().getSecondaryProfileUrl(),
                     secondaryParser);
-            boolean published = publicDataStore.publish(schools);
-            publicDataStore.recordSyncStatus(published
-                    ? "published:" + schools.size()
-                    : "publish-rejected:" + schools.size());
+            PublishResult result = publicDataStore.publish(schools);
+            publicDataStore.recordSyncStatus(result.label() + ":" + schools.size());
             consecutiveFailures.set(0);
             LOGGER.info("School data sync published, schools={}", schools.size());
         } catch (Exception exception) {
