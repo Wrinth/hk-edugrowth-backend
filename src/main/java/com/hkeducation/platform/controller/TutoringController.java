@@ -81,6 +81,7 @@ public class TutoringController {
     public Result<Map<String, Object>> listTutoring(
             @RequestParam(required = false) String district,
             @RequestParam(required = false) String keyword,
+            @RequestParam(required = false) String category,
             @RequestParam(defaultValue = "0") int page,
             @RequestParam(defaultValue = "20") int size) {
         int safePage = Math.max(page, 0);
@@ -93,6 +94,9 @@ public class TutoringController {
                         || (entity.getNameEn() != null
                                 && entity.getNameEn().toLowerCase()
                                         .contains(keyword.toLowerCase())))
+                .filter(entity -> category == null || category.isBlank()
+                        || (entity.getCourseCategories() != null
+                                && entity.getCourseCategories().contains(category)))
                 .toList();
         int fromIndex = Math.min(safePage * safeSize, filtered.size());
         int toIndex = Math.min(fromIndex + safeSize, filtered.size());
