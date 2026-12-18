@@ -73,10 +73,24 @@ public class EdbTutoringParser {
             Map.entry("東涌", "離島區"), Map.entry("長洲", "離島區"));
 
     /** 課程類別關鍵字映射。 */
-    private static final Map<String, String> CATEGORY_KEYWORDS = Map.of(
-            "補習", "補習", "教育中心", "補習", "語文", "語文", "英文", "語文",
-            "音樂", "音樂", "琴", "音樂", "電腦", "電腦", "商科", "商科",
-            "藝術", "藝術", "畫", "藝術");
+    private static final Map<String, String> CATEGORY_KEYWORDS = Map.ofEntries(
+            Map.entry("補習", "補習"), Map.entry("功課", "補習"),
+            Map.entry("教育中心", "補習"),
+            Map.entry("專科", "補習"), Map.entry("數學", "補習"),
+            Map.entry("語文", "語文"), Map.entry("英文", "語文"),
+            Map.entry("英語", "語文"), Map.entry("中文", "語文"),
+            Map.entry("普通話", "語文"), Map.entry("日語", "語文"),
+            Map.entry("韓語", "語文"), Map.entry("法語", "語文"),
+            Map.entry("音樂", "音樂"), Map.entry("琴行", "音樂"),
+            Map.entry("鋼琴", "音樂"), Map.entry("小提琴", "音樂"),
+            Map.entry("樂器", "音樂"), Map.entry("歌唱", "音樂"),
+            Map.entry("電腦", "電腦"), Map.entry("編程", "電腦"),
+            Map.entry("程式", "電腦"), Map.entry("科技", "電腦"),
+            Map.entry("商科", "商科"), Map.entry("會計", "商科"),
+            Map.entry("商業", "商科"), Map.entry("管理", "商科"),
+            Map.entry("藝術", "藝術"), Map.entry("畫室", "藝術"),
+            Map.entry("繪畫", "藝術"), Map.entry("美術", "藝術"),
+            Map.entry("舞蹈", "藝術"), Map.entry("芭蕾", "藝術"));
 
     /**
      * 解析名單頁 HTML。
