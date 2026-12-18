@@ -40,6 +40,9 @@ app:
     # 教育局提供非正規課程私立學校（持牌補習社）名單
     tutoring-source-url: ${TUTORING_SOURCE_URL:https://applications.edb.gov.hk/schoolsearch/schoolsearch.aspx?langno=2&level=9}
     tutoring-feedback-path: ${TUTORING_FEEDBACK_PATH:./data/public/tutoring-feedback.json}
+    school-enrichment-path: ${SCHOOL_ENRICHMENT_PATH:./data/public/school-enrichment.json}
+    tutoring-enrichment-path: ${TUTORING_ENRICHMENT_PATH:./data/public/tutoring-enrichment.json}
+    enrichment-api-key: ${ENRICHMENT_API_KEY:}
     max-consecutive-failures: ${DATA_SYNC_MAX_FAILURES:3}
     circuit-open-minutes: ${DATA_SYNC_CIRCUIT_MINUTES:60}
 

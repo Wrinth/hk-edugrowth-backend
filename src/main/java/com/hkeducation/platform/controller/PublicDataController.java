@@ -3,6 +3,7 @@ package com.hkeducation.platform.controller;
 import com.fasterxml.jackson.core.JsonProcessingException;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.hkeducation.platform.common.result.Result;
+import com.hkeducation.platform.job.store.EnrichmentStore;
 import com.hkeducation.platform.job.store.PublicDataStore;
 import com.hkeducation.platform.model.vo.SchoolVO;
 import org.springframework.http.HttpHeaders;
@@ -30,15 +31,27 @@ public class PublicDataController {
     /** JSON 處理器。 */
     private final ObjectMapper objectMapper;
 
+    /** 深度補充數據儲存（雙層合併）。 */
+    private final EnrichmentStore enrichmentStore;
+
     /**
      * 建立公共數據控制器。
      *
      * @param publicDataStore 公共數據發布存儲
      * @param objectMapper    JSON 處理器
+     * @param enrichmentStore 深度補充數據儲存
      */
-    public PublicDataController(PublicDataStore publicDataStore, ObjectMapper objectMapper) {
+    public PublicDataController(PublicDataStore publicDataStore, ObjectMapper objectMapper,
+                                EnrichmentStore enrichmentStore) {
         this.publicDataStore = publicDataStore;
         this.objectMapper = objectMapper;
+        this.enrichmentStore = enrichmentStore;
+    }
+
+    private SchoolVO toVo(com.hkeducation.platform.model.entity.SchoolEntity entity) {
+        SchoolVO vo = SchoolVO.fromEntity(entity);
+        vo.setEnrichment(enrichmentStore.schoolEnrichment(entity.getId()));
+        return vo;
     }
 
     /**
@@ -49,7 +62,7 @@ public class PublicDataController {
     @GetMapping("/schools")
     public Result<List<SchoolVO>> listSchools() {
         List<SchoolVO> schools = publicDataStore.currentSchools().stream()
-                .map(SchoolVO::fromEntity)
+                .map(this::toVo)
                 .toList();
         return Result.success(schools);
     }
@@ -63,7 +76,7 @@ public class PublicDataController {
     @GetMapping("/schools/export")
     public ResponseEntity<byte[]> exportSchools() throws JsonProcessingException {
         List<SchoolVO> schools = publicDataStore.currentSchools().stream()
-                .map(SchoolVO::fromEntity)
+                .map(this::toVo)
                 .toList();
         byte[] body = objectMapper.writerWithDefaultPrettyPrinter()
                 .writeValueAsBytes(schools);

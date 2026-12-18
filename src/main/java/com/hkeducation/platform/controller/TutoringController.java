@@ -7,6 +7,7 @@ import com.hkeducation.platform.common.exception.BusinessException;
 import com.hkeducation.platform.common.ratelimit.IpRateLimiter;
 import com.hkeducation.platform.common.result.Result;
 import com.hkeducation.platform.common.result.ResultCode;
+import com.hkeducation.platform.job.store.EnrichmentStore;
 import com.hkeducation.platform.job.store.TutoringStore;
 import com.hkeducation.platform.model.dto.TutoringFeedbackDTO;
 import com.hkeducation.platform.model.entity.TutoringEntity;
@@ -48,18 +49,23 @@ public class TutoringController {
     /** 應用配置。 */
     private final AppProperties properties;
 
+    /** 深度補充數據儲存（雙層合併）。 */
+    private final EnrichmentStore enrichmentStore;
+
     /**
      * 建立接口。
      *
      * @param store         發布存儲
      * @param ipRateLimiter IP 限流器
      * @param properties    應用配置
+     * @param enrichmentStore 深度補充數據儲存
      */
     public TutoringController(TutoringStore store, IpRateLimiter ipRateLimiter,
-                              AppProperties properties) {
+                              AppProperties properties, EnrichmentStore enrichmentStore) {
         this.store = store;
         this.ipRateLimiter = ipRateLimiter;
         this.properties = properties;
+        this.enrichmentStore = enrichmentStore;
     }
 
     /**
@@ -150,6 +156,7 @@ public class TutoringController {
         vo.setFeeRangeVotes(store.feedbackVotes(entity.getId(), "fee:"));
         vo.setTagVotes(store.feedbackVotes(entity.getId(), "tag:"));
         vo.setFeedbackCount(store.feedbackCount(entity.getId()));
+        vo.setEnrichment(enrichmentStore.tutoringEnrichment(entity.getId()));
         return vo;
     }
 

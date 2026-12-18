@@ -152,3 +152,9 @@ hk-education-platform/
 - 呈分試：提分槓桿提示（最低分主科提升 5 分的加權拉動）。
 - 儀表板：按階段匹配升學關鍵日期倒數牌（參考月份，註明以教育局/考評局公布為準）+ 自訂倒數（IndexedDB，隨備份匯出入）；30 天內任務區高亮引導去履歷分頁生成 A4 Portfolio。
 - 徽章「全港官方公開數據 · v1.3」。
+
+## v1.6 深度補充數據雙層架構（2026-12-18）
+- enrichment 獨立存 school-enrichment.json / tutoring-enrichment.json，教育局定時同步永不覆蓋，讀取時記憶體合併入 SchoolVO/TutoringVO.enrichment。
+- POST /api/v1/internal/schools/enrichment/batch、/tutoring/enrichment/batch：X-Enrichment-Key 對比 ENRICHMENT_API_KEY（未配置拒絕寫入），冪等合併（null 不覆蓋），單批上限 200。
+- 欄位全可選；口碑只收中性標籤+客觀摘要，嚴禁主觀誹謗。前端 v1.6 有數據才展示。
+- 注意：Lightsail 容器檔案系統重部署可能不保留 enrichment JSON，批量填充前需確認持久化方案或保留填充批次檔可重放。

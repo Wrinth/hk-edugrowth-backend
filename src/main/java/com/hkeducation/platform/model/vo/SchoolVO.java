@@ -84,6 +84,9 @@ public class SchoolVO implements Serializable {
     /** 數據來源地址。 */
     private String sourceUrl;
 
+    /** 深度補充數據（可選，無則 null）。 */
+    private SchoolEnrichmentVO enrichment;
+
     /**
      * 由 Entity 轉換為 VO（轉換集中管理，禁止 Entity 直接出接口）。
      *
@@ -347,6 +350,16 @@ public class SchoolVO implements Serializable {
     /** @param sourceUrl 數據來源地址 */
     public void setSourceUrl(String sourceUrl) {
         this.sourceUrl = sourceUrl;
+    }
+
+    /** @return 深度補充數據 */
+    public SchoolEnrichmentVO getEnrichment() {
+        return enrichment;
+    }
+
+    /** @param enrichment 深度補充數據 */
+    public void setEnrichment(SchoolEnrichmentVO enrichment) {
+        this.enrichment = enrichment;
     }
 
     /**
