@@ -37,4 +37,5 @@ jobs:
       - name: Build and deploy to AWS Lightsail (Singapore)
         env:
           GROK_API_KEY: ${{ secrets.GROK_API_KEY }}
-        run: ./deploy/deploy-lightsail.sh "${{ secrets.AWS_REGION }}"
+          ENRICHMENT_API_KEY: ${{ secrets.ENRICHMENT_API_KEY }}
+        run: bash ./deploy/deploy-lightsail.sh "${{ secrets.AWS_REGION }}"
