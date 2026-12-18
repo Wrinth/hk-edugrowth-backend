@@ -4,13 +4,13 @@ WORKDIR /build
 COPY pom.xml .
 # Maven Central 偶有 429 限流（2026-12-18 部署實例），下載失敗自動退避重試
 RUN for i in 1 2 3 4 5; do \
-      mvn -B -q dependency:go-offline && break; \
+      mvn -B -q -U dependency:go-offline && break; \
       if [ "$i" = "5" ]; then echo "Maven dependency download failed after 5 attempts"; exit 1; fi; \
       echo "Maven download failed (attempt $i/5), retrying in $((i * 20))s..."; sleep $((i * 20)); \
     done
 COPY src ./src
 RUN for i in 1 2 3; do \
-      mvn -B -q clean package -DskipTests && break; \
+      mvn -B -q -U clean package -DskipTests && break; \
       if [ "$i" = "3" ]; then echo "Maven package failed after 3 attempts"; exit 1; fi; \
       echo "Maven package failed (attempt $i/3), retrying in $((i * 20))s..."; sleep $((i * 20)); \
     done
