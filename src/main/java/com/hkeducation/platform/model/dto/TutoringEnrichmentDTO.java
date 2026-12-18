@@ -25,5 +25,7 @@ public record TutoringEnrichmentDTO(
         String tutorBackgroundSummary,
         String referenceFeeRange,
         String studentReviewSummary,
-        List<String> studentReviewTags) {
+        List<String> studentReviewTags,
+        String minedAt,
+        String status) {
 }

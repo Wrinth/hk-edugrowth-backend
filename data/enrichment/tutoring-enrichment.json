@@ -15,7 +15,9 @@
       "功課輔導",
       "小班教學",
       "操卷訓練"
-    ]
+    ],
+    "minedAt": "2026-12-18",
+    "status": "active"
   },
   "tutoring-524867000191": {
     "officialWebsite": "https://www.beacon.com.hk",
@@ -40,7 +42,9 @@
       "DSE應試",
       "模擬考試",
       "多分校選擇"
-    ]
+    ],
+    "minedAt": "2026-12-18",
+    "status": "active"
   },
   "tutoring-624900000191": {
     "officialWebsite": "https://www.kge.hk",
@@ -65,7 +69,9 @@
       "DSE應試",
       "網上視像班",
       "多科目選擇"
-    ]
+    ],
+    "minedAt": "2026-12-18",
+    "status": "active"
   },
   "tutoring-623237000191": {
     "officialWebsite": "https://www.definingeducation.com.hk",
@@ -88,7 +94,9 @@
       "網上報名",
       "模擬考試",
       "多分校選擇"
-    ]
+    ],
+    "minedAt": "2026-12-18",
+    "status": "active"
   },
   "tutoring-622397000191": {
     "officialWebsite": "https://learnsmart.edu.hk",
@@ -113,7 +121,9 @@
       "IELTS",
       "收費列明",
       "精讀課程"
-    ]
+    ],
+    "minedAt": "2026-12-18",
+    "status": "active"
   },
   "tutoring-617938000191": {
     "officialWebsite": "https://hk.thethinkacademy.com",
@@ -135,7 +145,9 @@
       "奧數培訓",
       "分級評估",
       "幼小銜接"
-    ]
+    ],
+    "minedAt": "2026-12-18",
+    "status": "active"
   },
   "tutoring-560936000191": {
     "officialWebsite": "https://kumon.com.hk",
@@ -156,7 +168,9 @@
       "個別進度",
       "教材練習",
       "超越學年"
-    ]
+    ],
+    "minedAt": "2026-12-18",
+    "status": "active"
   },
   "tutoring-608831000191": {
     "officialWebsite": "https://www.chaice-education.com/",
@@ -179,7 +193,9 @@
       "小班教學",
       "應試訓練",
       "教材評改"
-    ]
+    ],
+    "minedAt": "2026-12-18",
+    "status": "active"
   },
   "tutoring-613940000191": {
     "officialWebsite": "https://www.joinin-education.com/",
@@ -199,7 +215,9 @@
       "程度評估",
       "呈分試",
       "DSE備試"
-    ]
+    ],
+    "minedAt": "2026-12-18",
+    "status": "active"
   },
   "tutoring-622206000191": {
     "officialWebsite": "https://sc-ko.com/",
@@ -219,6 +237,8 @@
       "功課輔導",
       "考試對策",
       "進度跟進"
-    ]
+    ],
+    "minedAt": "2026-12-18",
+    "status": "active"
   }
 }

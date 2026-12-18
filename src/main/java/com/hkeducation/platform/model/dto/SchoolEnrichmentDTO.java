@@ -25,5 +25,7 @@ public record SchoolEnrichmentDTO(
         String teacherQualificationSummary,
         String feederSchoolsOrAchievements,
         String parentReviewSummary,
-        List<String> parentReviewTags) {
+        List<String> parentReviewTags,
+        String minedAt,
+        String status) {
 }
