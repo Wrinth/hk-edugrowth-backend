@@ -60,7 +60,7 @@ EXISTING_KEY=$(aws lightsail get-container-service-deployments \
   --query "deployments[0].containers.backend.environment.GROK_API_KEY" \
   --output text 2>/dev/null || echo "")
 [ "$EXISTING_KEY" = "None" ] && EXISTING_KEY=""
-GROK_API_KEY="${GROK_API_KEY:-$EXISTING_KEY}" python3 - "$CONTAINERS_JSON" <<'PY'
+GROK_API_KEY="${GROK_API_KEY:-$EXISTING_KEY}"
 EXISTING_ENRICHMENT_KEY=$(aws lightsail get-container-service-deployments \
   --region "$REGION" --service-name "$SERVICE" \
   --query "deployments[0].containers.backend.environment.ENRICHMENT_API_KEY" \
