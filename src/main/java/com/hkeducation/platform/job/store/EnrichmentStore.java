@@ -1,0 +1,167 @@
+package com.hkeducation.platform.job.store;
+
+import com.fasterxml.jackson.core.type.TypeReference;
+import com.fasterxml.jackson.databind.ObjectMapper;
+import com.hkeducation.platform.common.config.AppProperties;
+import com.hkeducation.platform.model.dto.SchoolEnrichmentDTO;
+import com.hkeducation.platform.model.dto.TutoringEnrichmentDTO;
+import com.hkeducation.platform.model.vo.SchoolEnrichmentVO;
+import com.hkeducation.platform.model.vo.TutoringEnrichmentVO;
+import jakarta.annotation.PostConstruct;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+import org.springframework.stereotype.Component;
+
+import java.io.IOException;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.nio.file.StandardCopyOption;
+import java.util.List;
+import java.util.Map;
+import java.util.concurrent.ConcurrentHashMap;
+
+/**
+ * 深度補充數據雙層儲存：獨立 JSON 檔，與教育局基礎數據分離，
+ * 定時同步永不覆蓋；讀取時在記憶體合併。寫入冪等（null 不覆蓋）。
+ *
+ * @author hk-education-platform team
+ */
+@Component
+public class EnrichmentStore {
+
+    /** 日誌。 */
+    private static final Logger LOGGER = LoggerFactory.getLogger(EnrichmentStore.class);
+
+    /** 學校補充數據（schoolId 到補充欄位）。 */
+    private final Map<String, SchoolEnrichmentVO> schools = new ConcurrentHashMap<>();
+
+    /** 補習社補充數據（tutoringId 到補充欄位）。 */
+    private final Map<String, TutoringEnrichmentVO> tutoring = new ConcurrentHashMap<>();
+
+    /** JSON 處理器。 */
+    private final ObjectMapper objectMapper;
+
+    /** 應用配置。 */
+    private final AppProperties properties;
+
+    /**
+     * 建立儲存。
+     *
+     * @param objectMapper JSON 處理器
+     * @param properties   應用配置
+     */
+    public EnrichmentStore(ObjectMapper objectMapper, AppProperties properties) {
+        this.objectMapper = objectMapper;
+        this.properties = properties;
+    }
+
+    /** 啟動時載入既有補充數據檔（不存在則由空開始）。 */
+    @PostConstruct
+    public void load() {
+        loadFile(Path.of(properties.getDataSync().getSchoolEnrichmentPath()),
+                new TypeReference<Map<String, SchoolEnrichmentVO>>() { }, schools);
+        loadFile(Path.of(properties.getDataSync().getTutoringEnrichmentPath()),
+                new TypeReference<Map<String, TutoringEnrichmentVO>>() { }, tutoring);
+        LOGGER.info("Enrichment loaded, schools={}, tutoring={}", schools.size(), tutoring.size());
+    }
+
+    /**
+     * 取得學校補充數據。
+     *
+     * @param schoolId 學校編號
+     * @return 補充數據，無則 null
+     */
+    public SchoolEnrichmentVO schoolEnrichment(String schoolId) {
+        return schools.get(schoolId);
+    }
+
+    /**
+     * 取得補習社補充數據。
+     *
+     * @param tutoringId 補習社編號
+     * @return 補充數據，無則 null
+     */
+    public TutoringEnrichmentVO tutoringEnrichment(String tutoringId) {
+        return tutoring.get(tutoringId);
+    }
+
+    /**
+     * 批量冪等合併學校補充數據並持久化。
+     *
+     * @param items 更新項清單
+     * @return 處理項數
+     */
+    public synchronized int mergeSchools(List<SchoolEnrichmentDTO> items) {
+        for (SchoolEnrichmentDTO item : items) {
+            SchoolEnrichmentVO old = schools.get(item.schoolId());
+            schools.put(item.schoolId(), new SchoolEnrichmentVO(
+                    pick(item.officialWebsite(), old == null ? null : old.officialWebsite()),
+                    pick(item.socialLinks(), old == null ? null : old.socialLinks()),
+                    pick(item.annualTuitionFee(), old == null ? null : old.annualTuitionFee()),
+                    pick(item.teachingLanguage(), old == null ? null : old.teachingLanguage()),
+                    pick(item.teacherQualificationSummary(),
+                            old == null ? null : old.teacherQualificationSummary()),
+                    pick(item.feederSchoolsOrAchievements(),
+                            old == null ? null : old.feederSchoolsOrAchievements()),
+                    pick(item.parentReviewSummary(),
+                            old == null ? null : old.parentReviewSummary()),
+                    pick(item.parentReviewTags(), old == null ? null : old.parentReviewTags())));
+        }
+        persist(Path.of(properties.getDataSync().getSchoolEnrichmentPath()), schools);
+        return items.size();
+    }
+
+    /**
+     * 批量冪等合併補習社補充數據並持久化。
+     *
+     * @param items 更新項清單
+     * @return 處理項數
+     */
+    public synchronized int mergeTutoring(List<TutoringEnrichmentDTO> items) {
+        for (TutoringEnrichmentDTO item : items) {
+            TutoringEnrichmentVO old = tutoring.get(item.tutoringId());
+            tutoring.put(item.tutoringId(), new TutoringEnrichmentVO(
+                    pick(item.officialWebsite(), old == null ? null : old.officialWebsite()),
+                    pick(item.socialLinks(), old == null ? null : old.socialLinks()),
+                    pick(item.coreSubjects(), old == null ? null : old.coreSubjects()),
+                    pick(item.classFormat(), old == null ? null : old.classFormat()),
+                    pick(item.tutorBackgroundSummary(),
+                            old == null ? null : old.tutorBackgroundSummary()),
+                    pick(item.referenceFeeRange(),
+                            old == null ? null : old.referenceFeeRange()),
+                    pick(item.studentReviewSummary(),
+                            old == null ? null : old.studentReviewSummary()),
+                    pick(item.studentReviewTags(),
+                            old == null ? null : old.studentReviewTags())));
+        }
+        persist(Path.of(properties.getDataSync().getTutoringEnrichmentPath()), tutoring);
+        return items.size();
+    }
+
+    private <T> T pick(T incoming, T existing) {
+        return incoming != null ? incoming : existing;
+    }
+
+    private <T> void loadFile(Path path, TypeReference<Map<String, T>> type,
+                              Map<String, T> target) {
+        try {
+            if (Files.exists(path)) {
+                target.putAll(objectMapper.readValue(path.toFile(), type));
+            }
+        } catch (IOException e) {
+            LOGGER.warn("Enrichment load failed, path={}", path);
+        }
+    }
+
+    private void persist(Path path, Map<String, ?> data) {
+        try {
+            Files.createDirectories(path.toAbsolutePath().getParent());
+            Path tmp = path.resolveSibling(path.getFileName() + ".tmp");
+            objectMapper.writerWithDefaultPrettyPrinter().writeValue(tmp.toFile(), data);
+            Files.move(tmp, path, StandardCopyOption.REPLACE_EXISTING,
+                    StandardCopyOption.ATOMIC_MOVE);
+        } catch (IOException e) {
+            LOGGER.warn("Enrichment persist failed, path={}", path);
+        }
+    }
+}

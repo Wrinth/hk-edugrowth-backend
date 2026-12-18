@@ -43,6 +43,9 @@ public class TutoringVO {
     /** 回報總數。 */
     private Long feedbackCount;
 
+    /** 深度補充數據（可選，無則 null）。 */
+    private TutoringEnrichmentVO enrichment;
+
     /** @return 唯一編號 */
     public String getId() { return id; }
 
@@ -112,6 +115,14 @@ public class TutoringVO {
 
     /** @param feedbackCount 回報總數 */
     public void setFeedbackCount(Long feedbackCount) { this.feedbackCount = feedbackCount; }
+
+    /** @return 深度補充數據 */
+    public TutoringEnrichmentVO getEnrichment() { return enrichment; }
+
+    /** @param enrichment 深度補充數據 */
+    public void setEnrichment(TutoringEnrichmentVO enrichment) {
+        this.enrichment = enrichment;
+    }
 
     @Override
     public String toString() {

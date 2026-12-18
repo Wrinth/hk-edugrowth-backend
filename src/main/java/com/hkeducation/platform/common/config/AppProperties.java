@@ -189,6 +189,15 @@ public class AppProperties {
         /** 補習社回報計數器持久化路徑。 */
         private String tutoringFeedbackPath = "./data/public/tutoring-feedback.json";
 
+        /** 學校深度補充數據路徑（雙層儲存，定時同步不覆蓋）。 */
+        private String schoolEnrichmentPath = "./data/public/school-enrichment.json";
+
+        /** 補習社深度補充數據路徑（雙層儲存，定時同步不覆蓋）。 */
+        private String tutoringEnrichmentPath = "./data/public/tutoring-enrichment.json";
+
+        /** 補充數據寫入密鑰（環境變數 ENRICHMENT_API_KEY，未配置拒絕寫入）。 */
+        private String enrichmentApiKey = "";
+
         /** 連續失敗熔斷閾值。 */
         private int maxConsecutiveFailures = 3;
 
@@ -293,6 +302,36 @@ public class AppProperties {
         /** @param tutoringFeedbackPath 計數器持久化路徑 */
         public void setTutoringFeedbackPath(String tutoringFeedbackPath) {
             this.tutoringFeedbackPath = tutoringFeedbackPath;
+        }
+
+        /** @return 學校深度補充數據路徑 */
+        public String getSchoolEnrichmentPath() {
+            return schoolEnrichmentPath;
+        }
+
+        /** @param schoolEnrichmentPath 學校深度補充數據路徑 */
+        public void setSchoolEnrichmentPath(String schoolEnrichmentPath) {
+            this.schoolEnrichmentPath = schoolEnrichmentPath;
+        }
+
+        /** @return 補習社深度補充數據路徑 */
+        public String getTutoringEnrichmentPath() {
+            return tutoringEnrichmentPath;
+        }
+
+        /** @param tutoringEnrichmentPath 補習社深度補充數據路徑 */
+        public void setTutoringEnrichmentPath(String tutoringEnrichmentPath) {
+            this.tutoringEnrichmentPath = tutoringEnrichmentPath;
+        }
+
+        /** @return 補充數據寫入密鑰 */
+        public String getEnrichmentApiKey() {
+            return enrichmentApiKey;
+        }
+
+        /** @param enrichmentApiKey 補充數據寫入密鑰 */
+        public void setEnrichmentApiKey(String enrichmentApiKey) {
+            this.enrichmentApiKey = enrichmentApiKey;
         }
 
         /** @return 連續失敗熔斷閾值 */
