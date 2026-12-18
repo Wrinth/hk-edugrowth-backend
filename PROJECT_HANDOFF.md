@@ -158,3 +158,8 @@ hk-education-platform/
 - POST /api/v1/internal/schools/enrichment/batch、/tutoring/enrichment/batch：X-Enrichment-Key 對比 ENRICHMENT_API_KEY（未配置拒絕寫入），冪等合併（null 不覆蓋），單批上限 200。
 - 欄位全可選；口碑只收中性標籤+客觀摘要，嚴禁主觀誹謗。前端 v1.6 有數據才展示。
 - 注意：Lightsail 容器檔案系統重部署可能不保留 enrichment JSON，批量填充前需確認持久化方案或保留填充批次檔可重放。
+
+## 種子備份 + 每日挖掘工作流（2026-12-18）
+- deploy script 保留/注入 ENRICHMENT_API_KEY（與 GROK 同模式）。
+- 種子備份：data/enrichment/*.json（倉庫備份）同步至 src/main/resources/enrichment/ 打包入 JAR，容器啟動先載入種子再以運行期檔案覆蓋，防重置遺失。每日挖掘後將更新 JSON 提交回 develop（同步兩處）並調用線上 Batch API。
+- 每日挖掘：30 間熱門學校 + 20 間知名持牌補習社，官方/公開來源，口碑只收中性標籤+客觀摘要；密鑰經安全渠道提供，嚴禁聊天明文傳送。
