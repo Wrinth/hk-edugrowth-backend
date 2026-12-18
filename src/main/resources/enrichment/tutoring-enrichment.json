@@ -1,1 +1,224 @@
-{}
+{
+  "tutoring-612812000191": {
+    "officialWebsite": "http://www.modern.edu.hk/",
+    "socialLinks": [],
+    "coreSubjects": [
+      "中文",
+      "英文",
+      "數學"
+    ],
+    "classFormat": "小班全科功課輔導及操卷特訓，小學至初中",
+    "tutorBackgroundSummary": "中英數專科導師、小班教學及學習跟進",
+    "referenceFeeRange": "小學全科功課輔導約HK$2,000–3,000/月",
+    "studentReviewSummary": "以小學全科功課輔導及操卷訓練為主。",
+    "studentReviewTags": [
+      "功課輔導",
+      "小班教學",
+      "操卷訓練"
+    ]
+  },
+  "tutoring-524867000191": {
+    "officialWebsite": "https://www.beacon.com.hk",
+    "socialLinks": [
+      "https://www.instagram.com/beaconcollegehk"
+    ],
+    "coreSubjects": [
+      "中文",
+      "英文",
+      "數學",
+      "經濟",
+      "物理",
+      "化學",
+      "生物"
+    ],
+    "classFormat": "實體Live、直播及Video視像班，設全港DSE模擬試",
+    "tutorBackgroundSummary": "多科專科導師陣容，設免費試堂片段",
+    "referenceFeeRange": "常規課程約HK$980–1,320/4堂",
+    "studentReviewSummary": "大型連鎖，分校與科目選擇多，並設模擬試及試堂。",
+    "studentReviewTags": [
+      "大型連鎖",
+      "DSE應試",
+      "模擬考試",
+      "多分校選擇"
+    ]
+  },
+  "tutoring-624900000191": {
+    "officialWebsite": "https://www.kge.hk",
+    "socialLinks": [
+      "https://www.instagram.com/kgehk",
+      "https://www.facebook.com/kingsgloryeducation"
+    ],
+    "coreSubjects": [
+      "中文",
+      "英文",
+      "數學",
+      "經濟",
+      "生物",
+      "物理"
+    ],
+    "classFormat": "Live現場、Zoom直播及Online Video班",
+    "tutorBackgroundSummary": "1986年成立，多科專科導師團隊",
+    "referenceFeeRange": "常規課程約HK$920–1,030/4堂",
+    "studentReviewSummary": "老牌連鎖，初中至DSE科目覆蓋較廣。",
+    "studentReviewTags": [
+      "老牌連鎖",
+      "DSE應試",
+      "網上視像班",
+      "多科目選擇"
+    ]
+  },
+  "tutoring-623237000191": {
+    "officialWebsite": "https://www.definingeducation.com.hk",
+    "socialLinks": [],
+    "coreSubjects": [
+      "中文",
+      "英文",
+      "數學",
+      "經濟",
+      "化學",
+      "物理",
+      "生物"
+    ],
+    "classFormat": "Live實體、Online及Video班，網上報名",
+    "tutorBackgroundSummary": "2021年創立，官網列多科導師及課程資料",
+    "referenceFeeRange": "課程學費約HK$1,050–1,650",
+    "studentReviewSummary": "以DSE全科課程及網上報名系統為特色。",
+    "studentReviewTags": [
+      "DSE全科",
+      "網上報名",
+      "模擬考試",
+      "多分校選擇"
+    ]
+  },
+  "tutoring-622397000191": {
+    "officialWebsite": "https://learnsmart.edu.hk",
+    "socialLinks": [
+      "https://www.instagram.com/learnsmarteduhk"
+    ],
+    "coreSubjects": [
+      "中文",
+      "英文",
+      "數學",
+      "M1",
+      "M2",
+      "經濟",
+      "IELTS"
+    ],
+    "classFormat": "初中及高中常規、補底、奪星衝刺及精讀課程",
+    "tutorBackgroundSummary": "官網設導師陣容，涵蓋初中、高中及IELTS",
+    "referenceFeeRange": "常規課程約HK$1,120–1,300/4堂",
+    "studentReviewSummary": "初中至高中及IELTS課程選擇多，收費列明方便比較。",
+    "studentReviewTags": [
+      "初中至高中",
+      "IELTS",
+      "收費列明",
+      "精讀課程"
+    ]
+  },
+  "tutoring-617938000191": {
+    "officialWebsite": "https://hk.thethinkacademy.com",
+    "socialLinks": [
+      "https://www.instagram.com/thinkacademyhk",
+      "https://www.facebook.com/xeshongkong"
+    ],
+    "coreSubjects": [
+      "數學",
+      "數學思維／奧數",
+      "英文"
+    ],
+    "classFormat": "按能力評估分級小班，約8–20人一班",
+    "tutorBackgroundSummary": "官網列導師學歷及競賽培訓經驗",
+    "referenceFeeRange": "全年課程約HK$11,640–17,300",
+    "studentReviewSummary": "以數學思維、奧數及幼小銜接分級評估為特色。",
+    "studentReviewTags": [
+      "數學思維",
+      "奧數培訓",
+      "分級評估",
+      "幼小銜接"
+    ]
+  },
+  "tutoring-560936000191": {
+    "officialWebsite": "https://kumon.com.hk",
+    "socialLinks": [
+      "https://www.facebook.com/KumonHK"
+    ],
+    "coreSubjects": [
+      "數學",
+      "英文",
+      "中文"
+    ],
+    "classFormat": "個別進度學習，強調自學自習",
+    "tutorBackgroundSummary": "導師按學生能力安排學習起點及進度",
+    "referenceFeeRange": null,
+    "studentReviewSummary": "教材小步漸進，重視日常練習習慣。",
+    "studentReviewTags": [
+      "自學自習",
+      "個別進度",
+      "教材練習",
+      "超越學年"
+    ]
+  },
+  "tutoring-608831000191": {
+    "officialWebsite": "https://www.chaice-education.com/",
+    "socialLinks": [
+      "https://www.facebook.com/chinlangacademy"
+    ],
+    "coreSubjects": [
+      "中文",
+      "英文",
+      "數學",
+      "化學",
+      "會計"
+    ],
+    "classFormat": "小班教學，配合教材、評改及應試訓練",
+    "tutorBackgroundSummary": "以中文科教學、教材編寫及評改經驗為重點",
+    "referenceFeeRange": null,
+    "studentReviewSummary": "以中、小學中文專科及小班輔導較為人知。",
+    "studentReviewTags": [
+      "中文專科",
+      "小班教學",
+      "應試訓練",
+      "教材評改"
+    ]
+  },
+  "tutoring-613940000191": {
+    "officialWebsite": "https://www.joinin-education.com/",
+    "socialLinks": [],
+    "coreSubjects": [
+      "中文",
+      "英文",
+      "數學",
+      "IELTS"
+    ],
+    "classFormat": "中小學中英數專科，先作程度評估",
+    "tutorBackgroundSummary": "2004年成立，設課程總監及中英數首席導師",
+    "referenceFeeRange": null,
+    "studentReviewSummary": "以中小學中英數專科、呈分試及DSE備試為主。",
+    "studentReviewTags": [
+      "中英數專科",
+      "程度評估",
+      "呈分試",
+      "DSE備試"
+    ]
+  },
+  "tutoring-622206000191": {
+    "officialWebsite": "https://sc-ko.com/",
+    "socialLinks": [],
+    "coreSubjects": [
+      "中文",
+      "英文",
+      "數學",
+      "理科"
+    ],
+    "classFormat": "1對1／1對2個別指導，功課輔導及考試對策",
+    "tutorBackgroundSummary": "有經驗導師現場個別指導，定期與家長溝通進度",
+    "referenceFeeRange": "專科約HK$900–960/每月4堂（分校例子）",
+    "studentReviewSummary": "以個別指導、功課輔導及考試對策課程為主。",
+    "studentReviewTags": [
+      "個別指導",
+      "功課輔導",
+      "考試對策",
+      "進度跟進"
+    ]
+  }
+}
