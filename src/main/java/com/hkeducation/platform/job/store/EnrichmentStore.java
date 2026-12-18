@@ -55,9 +55,13 @@ public class EnrichmentStore {
         this.properties = properties;
     }
 
-    /** 啟動時載入既有補充數據檔（不存在則由空開始）。 */
+    /** 啟動時先載入倉庫種子備份，再以運行期檔案覆蓋（防容器重置遺失）。 */
     @PostConstruct
     public void load() {
+        loadSeed("enrichment/school-enrichment.json",
+                new TypeReference<Map<String, SchoolEnrichmentVO>>() { }, schools);
+        loadSeed("enrichment/tutoring-enrichment.json",
+                new TypeReference<Map<String, TutoringEnrichmentVO>>() { }, tutoring);
         loadFile(Path.of(properties.getDataSync().getSchoolEnrichmentPath()),
                 new TypeReference<Map<String, SchoolEnrichmentVO>>() { }, schools);
         loadFile(Path.of(properties.getDataSync().getTutoringEnrichmentPath()),
@@ -140,6 +144,17 @@ public class EnrichmentStore {
 
     private <T> T pick(T incoming, T existing) {
         return incoming != null ? incoming : existing;
+    }
+
+    private <T> void loadSeed(String resource, TypeReference<Map<String, T>> type,
+                              Map<String, T> target) {
+        try (var in = getClass().getClassLoader().getResourceAsStream(resource)) {
+            if (in != null) {
+                target.putAll(objectMapper.readValue(in, type));
+            }
+        } catch (IOException e) {
+            LOGGER.warn("Enrichment seed load failed, resource={}", resource);
+        }
     }
 
     private <T> void loadFile(Path path, TypeReference<Map<String, T>> type,
