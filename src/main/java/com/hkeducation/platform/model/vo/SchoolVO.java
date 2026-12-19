@@ -1,5 +1,6 @@
 package com.hkeducation.platform.model.vo;
 
+import com.fasterxml.jackson.annotation.JsonInclude;
 import com.hkeducation.platform.model.entity.SchoolEntity;
 
 import java.io.Serial;
@@ -89,6 +90,10 @@ public class SchoolVO implements Serializable {
 
     /** 是否已有人工挖掘深度資料（種子）。 */
     private Boolean deepData;
+
+    /** 詳情比較統計（v2.9.0 詳情接口專用，其他接口不輸出此欄位）。 */
+    @JsonInclude(JsonInclude.Include.NON_NULL)
+    private SchoolDetailStatsVO detailStats;
 
     /**
      * 由 Entity 轉換為 VO（轉換集中管理，禁止 Entity 直接出接口）。
@@ -383,5 +388,15 @@ public class SchoolVO implements Serializable {
     /** @param deepData 是否已有人工挖掘深度資料 */
     public void setDeepData(Boolean deepData) {
         this.deepData = deepData;
+    }
+
+    /** @return 詳情比較統計（非詳情接口為 null） */
+    public SchoolDetailStatsVO getDetailStats() {
+        return detailStats;
+    }
+
+    /** @param detailStats 詳情比較統計 */
+    public void setDetailStats(SchoolDetailStatsVO detailStats) {
+        this.detailStats = detailStats;
     }
 }
