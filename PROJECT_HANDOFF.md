@@ -183,3 +183,9 @@ hk-education-platform/
 ## v2.3 新手父母＋升小家長報名決策閉環（2026-12-19）
 - 後端 schema 新增 `openDayDate`（開放日／簡介會日期，含學年，可含 YYYY-MM-DD 供前端加入任務／倒數）、`preNurseryInfo`（N 班收生年齡／名額／學費）。每日挖掘必須盡量填：小一學額（admissionQuota）、開放日（openDayDate）、面試／收生要求（admissionRequirements）、直屬／一條龍中學（throughTrainInfo）、N 班資料（preNurseryInfo）。
 - 前端：出生日期時間軸（只存本地）、步驟式揀幼稚園引導、N 班獨立標示、選校準則教學頁、查校網、自行分配計分自評（甲類必收／乙類最高 35 分）、短名單分享、首頁 6–10 歲小一入口。
+
+## v2.5 DSE 真工具（2026-12-19）
+- 真實 JUPAS 課程數據 252 門（9 院校：HKU 30、CUHK 30、HKUST 29、CityU 34、PolyU 33、HKBU 22、LingU 23、EdUHK 25、HKMU 26），來源 JUPAS 官方刊載各院校 2025 收生分數 PDF；230 門有 LQ/Median、60 門有 UQ；HKBU 官方只公布 Mean 故 LQ/Median 留 null 標待更新；quota 未逐門核實全部 null。種子存前端 data/jupas-programmes.json（build.py 注入，靜態載入免後端依賴）及後端 data/programmes/ + src/main/resources/programmes/ 同步備份（未加 API，後續可接）。
+- PolyU 以加權總分（約 Best5×10）公布，formula.scoreFactor=10，科目比重未逐科核實，前端標估算。
+- 前端：選修科自定義（M1/M2/應用學習/其他語言等最多4科）、按課程公式計分（best4/5/6、3C+2X、4C+2X、chinese+english+best3、比重、第六科加分、8.5/7分制）、院校/範疇/科目/關鍵字篩選、達LQ/接近篩選、按差距排序、收藏目標課程存孩子檔案（targetProgrammes）連差距與提分槓桿、「我的」目標課程清單、非JUPAS/副學位/職專/海外四資料頁、中四至中六 DSE/JUPAS 任務模板。徽章 v2.5。
+- 後續挖掘：補 quota、HKBU LQ/Median（如官方公布）、PolyU/HKUST 逐科比重、課程專屬官方連結、擴充至各院校全部課程。
