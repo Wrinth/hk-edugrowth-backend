@@ -179,3 +179,7 @@ hk-education-platform/
 - 後端 SchoolEnrichment 新增可選欄位：admissionDeadline（報名／面試截止日期，須含學年）、admissionQuota（收生名額）、admissionRequirements（收生要求）、tuitionYear（學費所屬學年）。舊種子缺欄位兼容為 null，EnrichmentStore 冪等合併同步擴充。
 - 每日挖掘必須盡量填：電話、電郵、報名／面試／截止日期、名額、收生要求、學費＋學費年份；未核實留空，前端會標「待更新」＋最後核實日期（minedAt），唔好用估算填數。
 - 前端：hash 獨立網址（#/school/{id}、#/tutoring/{id}、主要視圖）、分享複製連結、返回鍵處理；學費異常顯示層清洗、特殊學校標示、刪除模板式口碑段；指南／關鍵日期附來源與官方連結；術語 ? 註釋；頁腳營運者／隱私／數據來源；篩選收合與 0 結果診斷。徽章 v2.2。
+
+## v2.3 新手父母＋升小家長報名決策閉環（2026-12-19）
+- 後端 schema 新增 `openDayDate`（開放日／簡介會日期，含學年，可含 YYYY-MM-DD 供前端加入任務／倒數）、`preNurseryInfo`（N 班收生年齡／名額／學費）。每日挖掘必須盡量填：小一學額（admissionQuota）、開放日（openDayDate）、面試／收生要求（admissionRequirements）、直屬／一條龍中學（throughTrainInfo）、N 班資料（preNurseryInfo）。
+- 前端：出生日期時間軸（只存本地）、步驟式揀幼稚園引導、N 班獨立標示、選校準則教學頁、查校網、自行分配計分自評（甲類必收／乙類最高 35 分）、短名單分享、首頁 6–10 歲小一入口。

@@ -45,6 +45,8 @@ import java.util.List;
  * @param admissionQuota 收生名額（如小一 150 個學額、中一自行分配約 40 個）
  * @param admissionRequirements 收生要求（年齡、文件、面試準則等公開資料）
  * @param tuitionYear 學費所屬學年（如 2025/26）
+ * @param openDayDate 開放日／簡介會日期（含學年，如 2026/27 學年 10 月 18 日；可含 YYYY-MM-DD 供前端加入任務）
+ * @param preNurseryInfo N 班資料（收生年齡、名額、學費，公開資料）
  * @author hk-education-platform team
  */
 public record SchoolEnrichmentVO(
@@ -87,5 +89,7 @@ public record SchoolEnrichmentVO(
         String admissionDeadline,
         String admissionQuota,
         String admissionRequirements,
-        String tuitionYear) {
+        String tuitionYear,
+        String openDayDate,
+        String preNurseryInfo) {
 }
