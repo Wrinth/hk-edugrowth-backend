@@ -4,7 +4,9 @@ import com.hkeducation.platform.model.vo.SchoolEnrichmentVO;
 
 import java.lang.reflect.Constructor;
 import java.lang.reflect.RecordComponent;
+import java.util.ArrayList;
 import java.util.LinkedHashMap;
+import java.util.List;
 import java.util.Map;
 
 /**
@@ -45,6 +47,27 @@ final class ProfileSupport {
         String cleaned = clean(value);
         if (cleaned != null) {
             collector.put(field, cleaned);
+        }
+    }
+
+    /**
+     * 放入通用數據欄位並標記 genericFields（教育局通用日程／容量班數，
+     * 非校本數據，前端須分開標示、覆蓋統計分開計）。
+     *
+     * @param collector 收集器
+     * @param field     欄位名
+     * @param value     原始值
+     */
+    @SuppressWarnings("unchecked")
+    static void putGeneric(Map<String, Object> collector, String field, String value) {
+        String cleaned = clean(value);
+        if (cleaned != null) {
+            collector.put(field, cleaned);
+            List<String> generic = (List<String>) collector.computeIfAbsent(
+                    "genericFields", key -> new ArrayList<String>());
+            if (!generic.contains(field)) {
+                generic.add(field);
+            }
         }
     }
 

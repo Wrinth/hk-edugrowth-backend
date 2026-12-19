@@ -97,7 +97,7 @@ public class KindergartenProfileParser implements DataParserStrategy {
         ProfileSupport.put(profile, "tuitionYear", "2026/27");
         String capacity = CsvSupport.blankToNull(row.get("已使用課室的總容額"));
         if (capacity != null) {
-            ProfileSupport.put(profile, "admissionQuota",
+            ProfileSupport.putGeneric(profile, "admissionQuota",
                     "註冊課室總容額 " + capacity + " 人（教育局幼稚園概覽 2026/27，非當屆招生名額）");
         }
         String teachers = CsvSupport.blankToNull(row.get("校長及教學人員_總人數"));
@@ -113,11 +113,11 @@ public class KindergartenProfileParser implements DataParserStrategy {
                         : "其他特別室：" + row.get("其他特別室")));
         boolean schemeJoined = "有參加".equals(scheme);
         if (schemeJoined) {
-            ProfileSupport.put(profile, "admissionDeadline",
+            ProfileSupport.putGeneric(profile, "admissionDeadline",
                     "2027/28 K1：註冊證申請 2026 年 9 至 11 月（最遲 11 月 30 日）；"
                             + "學校 12 月 11 日前通知結果；統一註冊日期 2027 年 1 月 7 至 9 日"
                             + "（教育局 K1 收生安排，校本報名日期以學校公布為準）");
-            ProfileSupport.put(profile, "admissionRequirements",
+            ProfileSupport.putGeneric(profile, "admissionRequirements",
                     "入讀參加計劃幼稚園 K1 須持有效幼稚園入學註冊證／入學許可書；"
                             + "校本收生程序、面見安排以學校公布為準（教育局）");
         }
@@ -127,10 +127,10 @@ public class KindergartenProfileParser implements DataParserStrategy {
                     "申請截止：" + applicationEnd + "（教育局幼稚園概覽 2026/27）");
         }
         if (YES.equals(CsvSupport.blankToNull(row.get(PN_SERVICE_FIELD)))) {
-            ProfileSupport.put(profile, "preNurseryAge", "2 至 3 歲（幼兒班 PN）");
+            ProfileSupport.putGeneric(profile, "preNurseryAge", "2 至 3 歲（幼兒班 PN）");
             String pnCount = CsvSupport.blankToNull(row.get("收錄2-3歲級別兒童人數"));
             if (pnCount != null) {
-                ProfileSupport.put(profile, "preNurseryQuota",
+                ProfileSupport.putGeneric(profile, "preNurseryQuota",
                         "收錄 2-3 歲級別兒童 " + pnCount + " 人（教育局幼稚園概覽 2026/27）");
             }
             ProfileSupport.put(profile, "preNurseryInfo",

@@ -85,7 +85,10 @@
     "preNurseryTuitionHalfDay": 135000,
     "preNurseryTuitionYear": "2025/26",
     "preNurseryQuota": "2-3歲學額84個（教育局概覽2026/27，第三方整理；非空缺）",
-    "preNurseryAdmissionDate": "全年接受申請（教育局幼稚園概覽2026/27，全校口徑）"
+    "preNurseryAdmissionDate": "全年接受申請（教育局幼稚園概覽2026/27，全校口徑）",
+    "genericFields": [
+      "admissionQuota"
+    ]
   },
   "kindergarten-215120000111": {
     "officialWebsite": "http://www.stcatherines.edu.hk",
@@ -199,15 +202,15 @@
     "classStructure": "全校36班，每級6班，按平均能力分班（2025/26學年）。",
     "mediumOfInstruction": "中文（包括普通話）及英文",
     "languagePolicy": "中文（包括普通話）及英文為教學語言，重視兩文三語發展。",
-    "admissionInfo": "資助小學，經教育局小一入學統籌辦法收生（41校網，自行分配及統一派位）。",
+    "admissionInfo": "小一候補學位申請於2026年6月3日至9日網上遞交申請表及文件；6月中旬獲邀面試者以電郵收到邀請，7月中旬取錄者以電郵收到錄取通知",
     "facilities": "課室36間、禮堂1間、操場1個、圖書館1間，設WOW Room、BIG BANG Room、TalentHub、音樂室、視覺藝術室、常識室、小教堂、室內游泳池、故事室及有蓋操場。",
     "extracurricularActivities": "體育（游泳、球類、田徑、劍擊等）、音樂（管弦樂團、中樂團、管樂團、合唱團等）、童軍、棋藝、奧數及STEM等。",
     "schoolBusInfo": "設校車服務（家校會小學概覽2025）。",
     "lunchInfo": "午膳由指定供應商提供或由家長安排，學生須留校午膳（12:00-12:50）。",
-    "throughTrainInfo": "直屬中學為喇沙書院（家校會小學概覽2025）。",
-    "admissionDeadline": "2027/28小一自行分配：電子平台2026年9月17-25日／紙本2026年9月21-25日（教育局小一入學統籌辦法）；統一派位選校電子平台2027年1月18-24日／紙本2027年1月23-24日，結果2027年6月2-3日公布",
-    "admissionQuota": "2027/28小一自行分配學額90個（教育局41校網名冊；不含統一派位學額）",
-    "admissionRequirements": "經教育局小一入學統籌辦法收生（41校網）；自行分配只可申請一間官立／資助小學、不受校網限制，學校不可筆試或面試，甲類（兄姊在校／家長任職）必取、乙類按教育局計分辦法準則分配；未獲自行學位者參加統一派位（甲部不受校網限制、乙部按校網）。"
+    "throughTrainInfo": "直屬學校：喇沙書院",
+    "admissionDeadline": "2026-2027年度小一學位（候補）網上申請截止：2026年6月9日",
+    "admissionQuota": "2027年度自行分配學額 90 個（教育局校網名冊）",
+    "admissionRequirements": "男校"
   },
   "primary-514187000323": {
     "officialWebsite": "http://www.spccps.edu.hk",
@@ -293,10 +296,14 @@
     "extracurricularActivities": "按學術、體育、藝術、興趣及服務五大類提供活動，包括辯論、田徑、體操、球類、中國舞、書畫、戲劇、歌詠團、弦樂團、中樂團及小女童軍等。",
     "schoolBusInfo": "設校車服務（家校會小學概覽2025）。",
     "lunchInfo": "午膳由指定供應商提供及由家長安排（12:50-13:50），獲健康午膳優質認證。",
-    "throughTrainInfo": "直屬中學為瑪利諾修院學校（中學部）（家校會小學概覽2025）。",
+    "throughTrainInfo": "直屬中學：瑪利諾修院學校（中學部）（《小學概覽2026》）",
     "admissionDeadline": "2027/28小一自行分配：電子平台2026年9月17-25日／紙本2026年9月21-25日（教育局小一入學統籌辦法）；統一派位選校電子平台2027年1月18-24日／紙本2027年1月23-24日，結果2027年6月2-3日公布",
-    "admissionQuota": "2027/28小一自行分配學額75個（教育局41校網名冊；不含統一派位學額）",
-    "admissionRequirements": "經教育局小一入學統籌辦法收生（41校網）；自行分配只可申請一間官立／資助小學、不受校網限制，學校不可筆試或面試，甲類（兄姊在校／家長任職）必取、乙類按教育局計分辦法準則分配；未獲自行學位者參加統一派位（甲部不受校網限制、乙部按校網）。"
+    "admissionQuota": "2027年度自行分配學額75個（教育局名冊）",
+    "admissionRequirements": "經教育局小一入學統籌辦法收生（41校網）；自行分配只可申請一間官立／資助小學、不受校網限制，學校不可筆試或面試，甲類（兄姊在校／家長任職）必取、乙類按教育局計分辦法準則分配；未獲自行學位者參加統一派位（甲部不受校網限制、乙部按校網）。",
+    "genericFields": [
+      "admissionDeadline",
+      "admissionRequirements"
+    ]
   },
   "primary-513687000123": {
     "officialWebsite": "http://www.shcs.edu.hk",
@@ -332,15 +339,15 @@
     "classStructure": "全校30班，每級5班，實施小班教學，小一至小六平均分班（2025/26學年）。",
     "mediumOfInstruction": "中文（包括普通話）及英文",
     "languagePolicy": "小一至小三以普通話教授中文，小四至小六以普通話或粵語教授中文；中文（包括普通話）及英文為教學語言。",
-    "admissionInfo": "資助小學，經教育局小一入學統籌辦法收生（11校網，自行分配及統一派位）。",
+    "admissionInfo": "插班申請郵寄至香港堅道26號，信封註明插班生入學申請；筆試於2026年6月20日舉行，面試日期待定",
     "facilities": "課室30間、禮堂1間、操場2個、圖書館1間，設視藝室、音樂室、電腦室、Innolab、輔導室及英語資源室等10間特別室。",
     "extracurricularActivities": "多元智能及課外活動約30多項，涵蓋音樂、體育、視藝、電腦、學術、興趣、服務及制服團隊。",
     "schoolBusInfo": "設校車服務（家校會小學概覽2025）。",
     "lunchInfo": "午膳由指定供應商提供及由家長安排（12:35-13:30）。",
-    "throughTrainInfo": "直屬中學為嘉諾撒聖心書院；無一條龍／聯繫中學（家校會小學概覽2026）。",
-    "admissionDeadline": "2027/28小一自行分配：電子平台2026年9月17-25日／紙本2026年9月21-25日（教育局小一入學統籌辦法）；統一派位選校電子平台2027年1月18-24日／紙本2027年1月23-24日，結果2027年6月2-3日公布",
-    "admissionQuota": "2027/28小一自行分配學額63個（教育局11校網名冊；不含統一派位學額）",
-    "admissionRequirements": "經教育局小一入學統籌辦法收生（11校網）；自行分配只可申請一間官立／資助小學、不受校網限制，學校不可筆試或面試，甲類（兄姊在校／家長任職）必取、乙類按教育局計分辦法準則分配；未獲自行學位者參加統一派位（甲部不受校網限制、乙部按校網）。"
+    "throughTrainInfo": "直屬中學：嘉諾撒聖心書院（《小學概覽2026》）",
+    "admissionDeadline": "2026-27年度小二至小五插班申請截止：2026年5月29日",
+    "admissionQuota": "2027年度自行分配學額 63 個（教育局校網名冊）",
+    "admissionRequirements": "女校"
   },
   "primary-512516000123": {
     "officialWebsite": "http://www.ktsps.edu.hk",
@@ -561,7 +568,10 @@
     "admissionDeadline": "2027/28中一自行分配：2027年1月4-18日（教育局中學學位分配辦法，每名學生最多申請兩所參加派位中學）；自行分配成功申請者2027年3月31日獲學校通知，派位結果2027年7月6日公布",
     "admissionQuota": "2027/28中一自行分配學額76個（教育局自行分配學位手冊；不含統一派位學額）",
     "admissionRequirements": "中一自行分配收生比重：操行、校內成績、課外活動、獎項、老師評語及成績次第60%，面試表現40%（家校會中學概覽2025/26）；所有申請者獲首輪面試機會。",
-    "openDayDate": "2026年11月21日中一資訊日（2026年，已舉行）"
+    "openDayDate": "2026年11月21日中一資訊日（2026年，已舉行）",
+    "genericFields": [
+      "admissionDeadline"
+    ]
   },
   "secondary-510432000133": {
     "officialWebsite": "https://www.qc.edu.hk/",
@@ -603,7 +613,10 @@
     "extracurricularActivities": "設學生會、八社及47個學會與學生團體，音樂及體育學會規模尤為龐大。",
     "admissionDeadline": "2027/28中一自行分配：2027年1月4-18日（教育局中學學位分配辦法，每名學生最多申請兩所參加派位中學）；自行分配成功申請者2027年3月31日獲學校通知，派位結果2027年7月6日公布",
     "admissionQuota": "2027/28中一自行分配學額54個（教育局自行分配學位手冊；不含統一派位學額）",
-    "admissionRequirements": "2027/28中一自行分配準則（家校會中學概覽2026/2027）：學業成績及操行35%、課外活動及服務10%、面試55%；校方約邀240名申請者於2027年3月6日面試。"
+    "admissionRequirements": "2027/28中一自行分配準則（家校會中學概覽2026/2027）：學業成績及操行35%、課外活動及服務10%、面試55%；校方約邀240名申請者於2027年3月6日面試。",
+    "genericFields": [
+      "admissionDeadline"
+    ]
   },
   "secondary-510408000133": {
     "officialWebsite": "https://www.kings.edu.hk",
@@ -645,7 +658,10 @@
     "teacherQualificationStats": "師資培訓91%、學士100%、碩士或博士或以上63%、特殊教育培訓65%",
     "admissionDeadline": "2027/28中一自行分配：2027年1月4-18日（教育局中學學位分配辦法，每名學生最多申請兩所參加派位中學）；自行分配成功申請者2027年3月31日獲學校通知，派位結果2027年7月6日公布",
     "admissionQuota": "2027/28中一自行分配學額43個（教育局自行分配學位手冊；不含統一派位學額）",
-    "admissionRequirements": "中一自行分配準則：面試40%、學業成績35%、課外活動／服務／特殊才能25%，面試於2月下旬舉行（家校會中學概覽2025/26）。"
+    "admissionRequirements": "中一自行分配準則：面試40%、學業成績35%、課外活動／服務／特殊才能25%，面試於2月下旬舉行（家校會中學概覽2025/26）。",
+    "genericFields": [
+      "admissionDeadline"
+    ]
   },
   "secondary-511935000133": {
     "officialWebsite": "http://www.hys.edu.hk",
@@ -733,7 +749,10 @@
     "throughTrainInfo": "聖士提反女子中學附屬小學為本校直屬小學（非一條龍），直屬保留學額按教育局當屆升中派位規則及資格處理。",
     "admissionDeadline": "2027/28中一自行分配：2027年1月4-18日（教育局中學學位分配辦法，每名學生最多申請兩所參加派位中學）；自行分配成功申請者2027年3月31日獲學校通知，派位結果2027年7月6日公布",
     "admissionQuota": "2027/28中一自行分配學額54個（教育局自行分配學位手冊；不含統一派位學額）",
-    "admissionRequirements": "中一自行分配準則：教育局成績次第及小學學業成績50%、面試及操行35%、聯課活動／服務／獎項15%（家校會中學概覽2025/26）。"
+    "admissionRequirements": "中一自行分配準則：教育局成績次第及小學學業成績50%、面試及操行35%、聯課活動／服務／獎項15%（家校會中學概覽2025/26）。",
+    "genericFields": [
+      "admissionDeadline"
+    ]
   },
   "secondary-514802000133": {
     "officialWebsite": "https://www.wahyan.edu.hk/",
@@ -778,7 +797,10 @@
     "admissionDeadline": "2027/28中一自行分配：2027年1月4-18日（教育局中學學位分配辦法，每名學生最多申請兩所參加派位中學）；自行分配成功申請者2027年3月31日獲學校通知，派位結果2027年7月6日公布",
     "admissionQuota": "2027/28中一自行分配學額54個（教育局自行分配學位手冊；不含統一派位學額）",
     "admissionRequirements": "中一自行分配考核：全面成長與學習表現30%、教育局成績次第名單20%、個人及集體面見50%（家校會中學概覽2026/2027，適用於2027年9月升中一）。",
-    "openDayDate": "2026年11月14日中一入學講座及校園導賞（2026年，已舉行）"
+    "openDayDate": "2026年11月14日中一入學講座及校園導賞（2026年，已舉行）",
+    "genericFields": [
+      "admissionDeadline"
+    ]
   },
   "secondary-512818000133": {
     "officialWebsite": "https://www.mcs.edu.hk/",
@@ -822,7 +844,10 @@
     "throughTrainInfo": "瑪利諾修院學校（小學部）為本校直屬小學（非一條龍），直屬保留學額按教育局當屆升中派位規則及資格處理。",
     "admissionDeadline": "2027/28中一自行分配：2027年1月4-18日（教育局中學學位分配辦法，每名學生最多申請兩所參加派位中學）；自行分配成功申請者2027年3月31日獲學校通知，派位結果2027年7月6日公布",
     "admissionQuota": "2027/28中一自行分配學額54個（教育局自行分配學位手冊；不含統一派位學額）",
-    "admissionRequirements": "中一自行分配準則：學業表現35%、操行10%、課外活動及服務25%、面試表現30%（家校會中學概覽2025/26）。"
+    "admissionRequirements": "中一自行分配準則：學業表現35%、操行10%、課外活動及服務25%、面試表現30%（家校會中學概覽2025/26）。",
+    "genericFields": [
+      "admissionDeadline"
+    ]
   },
   "kindergarten-216186000211": {
     "officialWebsite": "http://www.carmel.edu.hk",
@@ -913,7 +938,10 @@
     "preNurseryInfo": "設2-3歲幼兒服務，附設幼兒中心半日名額48個；學前班招收2.8歲起幼兒，2026/27全年學費HK$56,650（分11期，官網）",
     "preNurseryAge": "2-3歲幼兒服務；學前班2.8歲起",
     "preNurseryQuota": "附設幼兒中心半日名額48個",
-    "preNurseryAdmissionDate": "全年接受申請，主要入學期為8月（官網；admissionInfo另作9月，待校方確認）"
+    "preNurseryAdmissionDate": "全年接受申請，主要入學期為8月（官網；admissionInfo另作9月，待校方確認）",
+    "genericFields": [
+      "admissionQuota"
+    ]
   },
   "kindergarten-611484000112": {
     "officialWebsite": "https://www.guidepostmontessori.com/locations/kennedy-town-hk",
@@ -960,7 +988,10 @@
     "preNurseryTuitionHalfDay": 114000,
     "preNurseryTuitionYear": "2025/26",
     "preNurseryQuota": "2-3歲學額16個（教育局概覽2026/27）；附設幼兒中心半日名額56個（另一口徑）",
-    "preNurseryAdmissionDate": "全年滾動收生（2026/27概覽，全校口徑）"
+    "preNurseryAdmissionDate": "全年滾動收生（2026/27概覽，全校口徑）",
+    "genericFields": [
+      "admissionQuota"
+    ]
   },
   "kindergarten-594725000111": {
     "officialWebsite": "https://guidepost.hk/locations/mid-levels",
@@ -1056,7 +1087,10 @@
     "preNurseryTuitionHalfDay": 168000,
     "preNurseryTuitionYear": "2025/26",
     "preNurseryQuota": "附設2-3歲幼兒中心名額50個",
-    "preNurseryAdmissionDate": "全年滾動收生（官網，全校口徑）"
+    "preNurseryAdmissionDate": "全年滾動收生（官網，全校口徑）",
+    "genericFields": [
+      "admissionQuota"
+    ]
   },
   "kindergarten-614904000112": {
     "officialWebsite": "https://hkkidsacademy.edu.hk/les-petits-lascars",
@@ -1224,7 +1258,10 @@
     "preNurseryTuitionFullDay": 58428,
     "preNurseryTuitionYear": "2026/27",
     "preNurseryQuota": "2-3歲服務學額17個（概覽2026/27）",
-    "preNurseryAdmissionDate": "全年接受申請（教育局幼稚園概覽2026，全校口徑）"
+    "preNurseryAdmissionDate": "全年接受申請（教育局幼稚園概覽2026，全校口徑）",
+    "genericFields": [
+      "admissionQuota"
+    ]
   },
   "kindergarten-563439000113": {
     "officialWebsite": "http://www.ychkclkg.edu.hk",
@@ -1270,7 +1307,10 @@
     "tuitionYear": "2026/27",
     "preNurseryInfo": "設幼兒中心N班（2-3歲，概覽收錄12人）；N班學費未核實，K1-K3全日扣減資助後全年HK$11,736（2026/27）",
     "preNurseryAge": "2-3歲（幼兒中心N班）",
-    "preNurseryAdmissionDate": "2027/28 N班及K1申請：2026年11月1日至11月12日"
+    "preNurseryAdmissionDate": "2027/28 N班及K1申請：2026年11月1日至11月12日",
+    "genericFields": [
+      "admissionQuota"
+    ]
   },
   "kindergarten-214248000112": {
     "annualTuitionFee": "參加幼稚園教育計劃；半日班扣減政府資助後免費，全日班每年HK$11,850另膳食費HK$8,100（教育局收費證明書，2026年9月1日起生效）",
@@ -1515,7 +1555,10 @@
     "preNurseryTuitionFullDay": 54492,
     "preNurseryTuitionYear": "2026/27",
     "preNurseryQuota": "2-3歲服務學額25個（概覽2026/27）",
-    "preNurseryAdmissionDate": "全年開放申請，發出及收取申請表格不設數量限制（2026/27收生簡章）"
+    "preNurseryAdmissionDate": "全年開放申請，發出及收取申請表格不設數量限制（2026/27收生簡章）",
+    "genericFields": [
+      "admissionQuota"
+    ]
   },
   "kindergarten-566284000111": {
     "annualTuitionFee": "半日每年HK$69,069、全日每年HK$98,725（教育局公開數據，經平台API；未參加幼稚園教育計劃）",
@@ -1594,7 +1637,10 @@
     "preNurseryAge": "2-3歲",
     "preNurseryTuitionHalfDay": 164760,
     "preNurseryTuitionYear": "2025/26",
-    "preNurseryAdmissionDate": "2027/2028及2026/2027年度幼兒園班網上入學申請現已開始（官網，未列截止日期）"
+    "preNurseryAdmissionDate": "2027/2028及2026/2027年度幼兒園班網上入學申請現已開始（官網，未列截止日期）",
+    "genericFields": [
+      "admissionQuota"
+    ]
   },
   "kindergarten-600601000211": {
     "annualTuitionFee": "半日每年HK$159,665（11期，教育局收費證明書，2026年8月12日起生效；未參加幼稚園教育計劃，另有資本費等收費以校方公布為準）",
@@ -1678,7 +1724,10 @@
     "preNurseryAge": "2-3歲（PN）",
     "preNurseryTuitionHalfDay": 79970,
     "preNurseryTuitionYear": "2025/26",
-    "preNurseryAdmissionDate": "滾動收生，PN至K3全年接受申請，包括學年中插班；PN/K1申請每年9月開放（官網）"
+    "preNurseryAdmissionDate": "滾動收生，PN至K3全年接受申請，包括學年中插班；PN/K1申請每年9月開放（官網）",
+    "genericFields": [
+      "admissionQuota"
+    ]
   },
   "kindergarten-131440000111": {
     "annualTuitionFee": "參加幼稚園教育計劃；2026/27半日班全年HK$1,200（分10期），全日班HK$14,890（分10期，另膳食費HK$6,000）",
@@ -1725,7 +1774,10 @@
     "preNurseryTuitionHalfDay": 54780,
     "preNurseryTuitionYear": "2026/27",
     "preNurseryQuota": "2-3歲學額50個（教育局概覽2026/27，第三方整理；非空缺）",
-    "preNurseryAdmissionDate": "2027/28 PN及K1-K3申請：2026年8月5日至11月3日"
+    "preNurseryAdmissionDate": "2027/28 PN及K1-K3申請：2026年8月5日至11月3日",
+    "genericFields": [
+      "admissionQuota"
+    ]
   },
   "kindergarten-131466000112": {
     "annualTuitionFee": "參加幼稚園教育計劃；2026/27上午及下午半日班免費",
@@ -1941,7 +1993,10 @@
     "preNurseryTuitionHalfDay": 145156,
     "preNurseryTuitionYear": "2026/27",
     "preNurseryQuota": "2-3歲學額76個（教育局概覽2026/27，第三方整理；非空缺）",
-    "preNurseryAdmissionDate": "2027/28 PN申請：2026年9月14日至12月14日下午5時"
+    "preNurseryAdmissionDate": "2027/28 PN申請：2026年9月14日至12月14日下午5時",
+    "genericFields": [
+      "admissionQuota"
+    ]
   },
   "kindergarten-564648000113": {
     "annualTuitionFee": "參加幼稚園教育計劃；全日班扣減政府資助後全年HK$14,340（分12期，另膳食費HK$5,280，收費證明書2025年9月1日起生效）",
@@ -2074,7 +2129,10 @@
     "preNurseryTuitionFullDay": 104988,
     "preNurseryTuitionYear": "2025/26",
     "preNurseryQuota": "附設2-3歲幼兒中心半日名額42個、全日名額14個",
-    "preNurseryAdmissionDate": "全年接受申請（教育局2026/27概覽，全校口徑）"
+    "preNurseryAdmissionDate": "全年接受申請（教育局2026/27概覽，全校口徑）",
+    "genericFields": [
+      "admissionQuota"
+    ]
   },
   "kindergarten-605026000111": {
     "annualTuitionFee": "半日班全年HK$104,544（分11期，每期HK$9,504）；不參加幼稚園教育計劃",
@@ -2120,7 +2178,10 @@
     "preNurseryTuitionHalfDay": 114048,
     "preNurseryTuitionYear": "2025/26",
     "preNurseryQuota": "2-3歲學額/附設幼兒中心名額24個（2025/26收費證明書口徑，第三方整理）",
-    "preNurseryAdmissionDate": "2027/28第二輪申請已開放，PN及K1學位有限（官網現行頁，未列截止日期；現有文字作2026/27第二輪）"
+    "preNurseryAdmissionDate": "2027/28第二輪申請已開放，PN及K1學位有限（官網現行頁，未列截止日期；現有文字作2026/27第二輪）",
+    "genericFields": [
+      "admissionQuota"
+    ]
   },
   "kindergarten-132896000111": {
     "officialWebsite": "http://www.ssgc.edu.hk/kg",
@@ -2210,7 +2271,10 @@
     "preNurseryTuitionHalfDay": 51732,
     "preNurseryTuitionYear": "2026/27",
     "preNurseryQuota": "2-3歲服務學額32個（概覽2026/27）",
-    "preNurseryAdmissionDate": "2027/28 K1及PN申請：2026年7月13日至10月31日（第三方整理校方收生頁）；概覽列全年接受申請"
+    "preNurseryAdmissionDate": "2027/28 K1及PN申請：2026年7月13日至10月31日（第三方整理校方收生頁）；概覽列全年接受申請",
+    "genericFields": [
+      "admissionQuota"
+    ]
   },
   "kindergarten-564354000113": {
     "officialWebsite": "http://www.sjsbelcher.org",
@@ -2256,7 +2320,10 @@
     "preNurseryTuitionFullDay": 90828,
     "preNurseryTuitionYear": "2026/27",
     "preNurseryQuota": "2-3歲服務學額18個（概覽2026/27）",
-    "preNurseryAdmissionDate": "2027/2028學年入學申請截止日期為2026年10月31日（第三方整理校方資料）"
+    "preNurseryAdmissionDate": "2027/2028學年入學申請截止日期為2026年10月31日（第三方整理校方資料）",
+    "genericFields": [
+      "admissionQuota"
+    ]
   },
   "kindergarten-319813000111": {
     "officialWebsite": "https://stmattkg.edu.hk",
@@ -2464,7 +2531,10 @@
     "preNurseryTuitionFullDay": 46428,
     "preNurseryTuitionYear": "2026/27",
     "preNurseryQuota": "2-3歲服務學額21個（概覽2026/27）",
-    "preNurseryAdmissionDate": "全年派發及收取申請表（2027/28入學）"
+    "preNurseryAdmissionDate": "全年派發及收取申請表（2027/28入學）",
+    "genericFields": [
+      "admissionQuota"
+    ]
   },
   "kindergarten-588032000111": {
     "officialWebsite": "https://www.montessori-ami.edu.hk",
@@ -2509,7 +2579,10 @@
     "preNurseryTuitionFullDay": 178308,
     "preNurseryTuitionYear": "2026/27",
     "preNurseryQuota": "2-3歲服務學額15個（教育局幼稚園概覽2026/27登記名額，非空缺）",
-    "preNurseryAdmissionDate": "全年接受申請（現有admissionInfo，未註學年，全校口徑）"
+    "preNurseryAdmissionDate": "全年接受申請（現有admissionInfo，未註學年，全校口徑）",
+    "genericFields": [
+      "admissionQuota"
+    ]
   },
   "kindergarten-564435000113": {
     "officialWebsite": "http://nsthf.ywca.org.hk",
@@ -2555,7 +2628,10 @@
     "preNurseryTuitionFullDay": 49080,
     "preNurseryTuitionYear": "2025/26",
     "preNurseryQuota": "2-3歲服務學額14個（概覽2026/27）；兼收計劃預留學位6個",
-    "preNurseryAdmissionDate": "全年接受申請（現有admissionInfo，全校口徑）"
+    "preNurseryAdmissionDate": "全年接受申請（現有admissionInfo，全校口徑）",
+    "genericFields": [
+      "admissionQuota"
+    ]
   },
   "kindergarten-613037000111": {
     "officialWebsite": "https://www.malvernpreschool.hk",
@@ -2603,7 +2679,10 @@
     "preNurseryTuitionFullDay": 222144,
     "preNurseryTuitionYear": "2025/26",
     "preNurseryQuota": "2-3歲學額40個（教育局概覽2026/27）；附設幼兒中心名額45個（另一口徑）",
-    "preNurseryAdmissionDate": "滾動收生，最早可於入學前一年申請；2026/27及2027/28學年申請已開放（官網）"
+    "preNurseryAdmissionDate": "滾動收生，最早可於入學前一年申請；2026/27及2027/28學年申請已開放（官網）",
+    "genericFields": [
+      "admissionQuota"
+    ]
   },
   "kindergarten-603724000112": {
     "officialWebsite": "http://www.mansangkg.edu.hk",
@@ -2776,7 +2855,10 @@
     "preNurseryTuitionHalfDay": 88560,
     "preNurseryTuitionYear": "2025/26",
     "preNurseryQuota": "2-3歲學額26個（教育局概覽2026/27）；附設幼兒中心名額58個（另一口徑）",
-    "preNurseryAdmissionDate": "2026-27及2027-28年度入學申請現正接受報名（校方網站，第三方抽取，未列截止日期）"
+    "preNurseryAdmissionDate": "2026-27及2027-28年度入學申請現正接受報名（校方網站，第三方抽取，未列截止日期）",
+    "genericFields": [
+      "admissionQuota"
+    ]
   },
   "kindergarten-527882000113": {
     "officialWebsite": "https://www.ais.edu.hk",
@@ -2981,7 +3063,11 @@
     "admissionInfo": "資助小學，經教育局小一入學統籌辦法收生（91校網，自行分配及統一派位）。",
     "openDayDate": "2027年1月9日開放日「閱見世界·探索無界」（上午9時至下午4:30；家校會開放日資料）",
     "throughTrainInfo": "無一條龍／直屬／聯繫中學（家校會小學概覽2026）。",
-    "minedAt": "2026-12-19"
+    "minedAt": "2026-12-19",
+    "genericFields": [
+      "admissionDeadline",
+      "admissionRequirements"
+    ]
   },
   "primary-114901000123": {
     "socialLinks": [],
@@ -2996,7 +3082,11 @@
     "phone": "26057755",
     "annualTuitionFee": "2026/27資助小學，不收學費",
     "admissionInfo": "資助小學，經教育局小一入學統籌辦法收生（88校網，自行分配及統一派位）。",
-    "minedAt": "2026-12-19"
+    "minedAt": "2026-12-19",
+    "genericFields": [
+      "admissionDeadline",
+      "admissionRequirements"
+    ]
   },
   "primary-114855000423": {
     "socialLinks": [],
@@ -3013,22 +3103,30 @@
     "admissionInfo": "資助小學，經教育局小一入學統籌辦法收生（84校網，自行分配及統一派位）。",
     "openDayDate": "2026年8月29日富善邨新校舍開校禮暨開放日（2026年，已舉行）",
     "throughTrainInfo": "無一條龍／直屬／聯繫中學（家校會小學概覽2026）。",
-    "minedAt": "2026-12-19"
+    "minedAt": "2026-12-19",
+    "genericFields": [
+      "admissionDeadline",
+      "admissionRequirements"
+    ]
   },
   "primary-512648000123": {
     "socialLinks": [],
     "parentReviewTags": [],
     "status": "active",
     "admissionDeadline": "2027/28小一自行分配：電子平台2026年9月17-25日／紙本2026年9月21-25日（教育局小一入學統籌辦法）；統一派位選校電子平台2027年1月18-24日／紙本2027年1月23-24日，結果2027年6月2-3日公布",
-    "admissionQuota": "2027/28小一自行分配學額25個（教育局12校網名冊；不含統一派位學額）",
+    "admissionQuota": "2027年度自行分配學額 25 個（教育局校網名冊）",
     "admissionRequirements": "經教育局小一入學統籌辦法收生（12校網）；自行分配只可申請一間官立／資助小學、不受校網限制，學校不可筆試或面試，甲類（兄姊在校／家長任職）必取、乙類按教育局計分辦法準則分配；未獲自行學位者參加統一派位（甲部不受校網限制、乙部按校網）。",
     "tuitionYear": "2026/27",
     "email": "lising@lsths.edu.hk",
     "officialWebsite": "https://lsths.edu.hk/tc/index.php",
     "phone": "25775188",
     "annualTuitionFee": "2026/27資助小學，不收學費",
-    "admissionInfo": "資助小學，經教育局小一入學統籌辦法收生（12校網，自行分配及統一派位）。",
-    "minedAt": "2026-12-19"
+    "admissionInfo": "小一至小六入學須填寫網上入學申請表並附所需文件；考試費$75，最近成績表須含操行及評語",
+    "minedAt": "2026-12-19",
+    "genericFields": [
+      "admissionDeadline",
+      "admissionRequirements"
+    ]
   },
   "primary-514632000123": {
     "socialLinks": [],
@@ -3044,7 +3142,11 @@
     "annualTuitionFee": "2026/27資助小學，不收學費",
     "admissionInfo": "資助小學，經教育局小一入學統籌辦法收生（62校網，自行分配及統一派位）。",
     "throughTrainInfo": "概覽未列一條龍／直屬／聯繫中學；全級首20名學生可獲推薦報讀荃灣公立何傳耀紀念中學（家校會小學概覽2026，非保留學額）。",
-    "minedAt": "2026-12-19"
+    "minedAt": "2026-12-19",
+    "genericFields": [
+      "admissionDeadline",
+      "admissionRequirements"
+    ]
   },
   "secondary-190357000133": {
     "socialLinks": [],
@@ -3060,7 +3162,10 @@
     "annualTuitionFee": "2026/27資助中學，不收學費",
     "admissionInfo": "資助中學，接受中一自行分配學位申請，並參加中學學位分配辦法統一派位（2027年9月升中一）。",
     "openDayDate": "2026年12月5日學校資訊日（上午10時至下午4:30；2026年，已舉行）",
-    "minedAt": "2026-12-19"
+    "minedAt": "2026-12-19",
+    "genericFields": [
+      "admissionDeadline"
+    ]
   },
   "secondary-190225000133": {
     "socialLinks": [],
@@ -3076,7 +3181,10 @@
     "annualTuitionFee": "2026/27資助中學，不收學費",
     "admissionInfo": "資助中學，接受中一自行分配學位申請，並參加中學學位分配辦法統一派位（2027年9月升中一）。",
     "openDayDate": "2026年11月21日升中簡介會暨生活體驗日（2026年，已舉行）",
-    "minedAt": "2026-12-19"
+    "minedAt": "2026-12-19",
+    "genericFields": [
+      "admissionDeadline"
+    ]
   },
   "secondary-170810000233": {
     "socialLinks": [],
@@ -3093,7 +3201,10 @@
     "admissionInfo": "資助中學，接受中一自行分配學位申請，並參加中學學位分配辦法統一派位（2027年9月升中一）。",
     "openDayDate": "2026年11月14日及12月5日小六升中資訊及體驗日（2026年，已舉行）",
     "throughTrainInfo": "無直屬或聯繫小學（家校會中學概覽2026/2027）。",
-    "minedAt": "2026-12-19"
+    "minedAt": "2026-12-19",
+    "genericFields": [
+      "admissionDeadline"
+    ]
   },
   "secondary-512281000133": {
     "socialLinks": [],
@@ -3109,7 +3220,10 @@
     "annualTuitionFee": "2026/27資助中學，不收學費",
     "admissionInfo": "資助中學，接受中一自行分配學位申請，並參加中學學位分配辦法統一派位（2027年9月升中一）。",
     "openDayDate": "2026年11月22日學校資訊日2026（上午8:15-10:15；2026年，已舉行）",
-    "minedAt": "2026-12-19"
+    "minedAt": "2026-12-19",
+    "genericFields": [
+      "admissionDeadline"
+    ]
   },
   "secondary-512842000233": {
     "socialLinks": [],
@@ -3125,7 +3239,10 @@
     "annualTuitionFee": "2026/27資助中學，不收學費",
     "admissionInfo": "資助中學，接受中一自行分配學位申請，並參加中學學位分配辦法統一派位（2027年9月升中一）。",
     "openDayDate": "2026年11月22日學校資訊日2026（上午10時至下午1時；2026年，已舉行）",
-    "minedAt": "2026-12-19"
+    "minedAt": "2026-12-19",
+    "genericFields": [
+      "admissionDeadline"
+    ]
   },
   "kindergarten-158259000112": {
     "socialLinks": [],
@@ -3140,7 +3257,10 @@
     "admissionRequirements": "K1須經面試（2027/28首輪面試11月7日）；報名費HK$40",
     "tuitionYear": "2026/27",
     "minedAt": "2026-12-19",
-    "preNurseryInfo": "不設PN/N班：只設K1-K3上午/下午/全日班（2026/27已遷觀塘宏照道）"
+    "preNurseryInfo": "不設PN/N班：只設K1-K3上午/下午/全日班（2026/27已遷觀塘宏照道）",
+    "genericFields": [
+      "admissionQuota"
+    ]
   },
   "kindergarten-615366000113": {
     "socialLinks": [],
@@ -3156,7 +3276,10 @@
     "admissionRequirements": "招收3歲起幼兒（Nursery至Year 6為3-11歲）；網上申請後面試評估",
     "tuitionYear": "2026/27",
     "minedAt": "2026-12-19",
-    "preNurseryInfo": "不設PN/N班：Kindergarten Year 1-2，招收3歲起幼兒"
+    "preNurseryInfo": "不設PN/N班：Kindergarten Year 1-2，招收3歲起幼兒",
+    "genericFields": [
+      "admissionQuota"
+    ]
   },
   "kindergarten-543861000112": {
     "socialLinks": [],
@@ -3173,7 +3296,10 @@
     "openDayDate": "2026年10月10日（星期六）上午10:00至下午1:00開放日（校方公布）",
     "tuitionYear": "2025/26",
     "minedAt": "2026-12-19",
-    "preNurseryInfo": "不設PN/N班：只設K1-K3上午/下午半日班"
+    "preNurseryInfo": "不設PN/N班：只設K1-K3上午/下午半日班",
+    "genericFields": [
+      "admissionQuota"
+    ]
   },
   "kindergarten-230944000112": {
     "socialLinks": [],
@@ -3191,7 +3317,10 @@
     "preNurseryInfo": "設幼兒班（上午/全日）及下午每星期三天幼兒班全年HK$26,400（分2期，2026/27收費證明書）",
     "minedAt": "2026-12-19",
     "preNurseryAge": "2歲8個月起（Pre-Nursery，下午每星期三天）",
-    "preNurseryAdmissionDate": "全年接受申請（2027/28入學，教育局幼稚園概覽2026/27，全校口徑）"
+    "preNurseryAdmissionDate": "全年接受申請（2027/28入學，教育局幼稚園概覽2026/27，全校口徑）",
+    "genericFields": [
+      "admissionQuota"
+    ]
   },
   "kindergarten-624918000111": {
     "socialLinks": [],
@@ -3208,7 +3337,10 @@
     "openDayDate": "2026年12月5日（星期六）27/28學年入學簡介會（校方公布，第三方整理）",
     "tuitionYear": "2026/27",
     "minedAt": "2026-12-19",
-    "preNurseryInfo": "不設PN/N班：2026年新成立幼稚園部，招收3-6歲K1-K3半日/全日班"
+    "preNurseryInfo": "不設PN/N班：2026年新成立幼稚園部，招收3-6歲K1-K3半日/全日班",
+    "genericFields": [
+      "admissionQuota"
+    ]
   },
   "primary-510777000123": {
     "admissionDeadline": "2027/28小一網上報名：2026年8月29日上午9時至9月4日下午5時（只接受網上報名，校方公布）",
@@ -3248,7 +3380,10 @@
     "admissionRequirements": "私立天主教女校自行收生，設直屬中學聖嘉勒女書院；只接受2020年9月1日至2021年12月31日出生女童，甄選以面試表現為準，申請表附帶資料只供參考。",
     "phone": "2547 2751",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "genericFields": [
+      "admissionQuota"
+    ]
   },
   "primary-210315000121": {
     "admissionDeadline": "2027/28小一網上申請：2026年8月1日上午9時至9月12日下午5時截止（只接受網上申請，校方公布）",
@@ -3302,103 +3437,157 @@
   },
   "primary-170194000223": {
     "admissionDeadline": "2027/28小一自行分配：電子平台2026年9月17-25日／紙本2026年9月21-25日（教育局小一入學統籌辦法）；統一派位選校電子平台2027年1月18-24日／紙本2027年1月23-24日，結果2027年6月2-3日公布",
-    "admissionQuota": "2027/28小一自行分配學額50個（教育局11校網名冊；不含統一派位學額）",
-    "admissionRequirements": "經教育局小一入學統籌辦法收生（11校網）；自行分配只可申請一間官立／資助小學、不受校網限制，學校不可筆試或面試，甲類（兄姊在校／家長任職）必取、乙類按教育局計分辦法準則分配；未獲自行學位者參加統一派位（甲部不受校網限制、乙部按校網）。",
+    "admissionQuota": "2027年度自行分配學額 50 個（教育局校網名冊）",
+    "admissionRequirements": "女校",
     "phone": "2540 5088",
     "email": "info@ssgps.edu.hk",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "genericFields": [
+      "admissionDeadline"
+    ],
+    "throughTrainInfo": "直屬中學：聖士提反女子中學（《小學概覽2026》）"
   },
   "primary-512850000123": {
     "admissionDeadline": "2027/28小一自行分配：電子平台2026年9月17-25日／紙本2026年9月21-25日（教育局小一入學統籌辦法）；統一派位選校電子平台2027年1月18-24日／紙本2027年1月23-24日，結果2027年6月2-3日公布",
-    "admissionQuota": "2027/28小一自行分配學額50個（教育局12校網名冊；不含統一派位學額）",
+    "admissionQuota": "2027/28學年自行分配學額50個（教育局2027年度校網名冊）",
     "admissionRequirements": "經教育局小一入學統籌辦法收生（12校網）；自行分配只可申請一間官立／資助小學、不受校網限制，學校不可筆試或面試，甲類（兄姊在校／家長任職）必取、乙類按教育局計分辦法準則分配；未獲自行學位者參加統一派位（甲部不受校網限制、乙部按校網）。",
     "phone": "2572 8728",
     "email": "mps@mps.edu.hk",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "genericFields": [
+      "admissionDeadline",
+      "admissionRequirements"
+    ]
   },
   "primary-170151000123": {
     "admissionDeadline": "2027/28小一自行分配：電子平台2026年9月17-25日／紙本2026年9月21-25日（教育局小一入學統籌辦法）；統一派位選校電子平台2027年1月18-24日／紙本2027年1月23-24日，結果2027年6月2-3日公布",
-    "admissionQuota": "2027/28小一自行分配學額63個（教育局12校網名冊；不含統一派位學額）",
+    "admissionQuota": "2027/28學年自行分配學額63個（教育局2027年度校網名冊）",
     "admissionRequirements": "經教育局小一入學統籌辦法收生（12校網）；自行分配只可申請一間官立／資助小學、不受校網限制，學校不可筆試或面試，甲類（兄姊在校／家長任職）必取、乙類按教育局計分辦法準則分配；未獲自行學位者參加統一派位（甲部不受校網限制、乙部按校網）。",
     "phone": "2574 2259",
     "email": "info@sjps.edu.hk",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "genericFields": [
+      "admissionDeadline",
+      "admissionRequirements"
+    ],
+    "admissionInfo": "依教育局小一入學統籌辦法收生，校網設小一收生專頁連結2027年度統籌辦法及結果公布"
   },
   "primary-170062000223": {
     "admissionDeadline": "2027/28小一自行分配：電子平台2026年9月17-25日／紙本2026年9月21-25日（教育局小一入學統籌辦法）；統一派位選校電子平台2027年1月18-24日／紙本2027年1月23-24日，結果2027年6月2-3日公布",
-    "admissionQuota": "2027/28小一自行分配學額50個（教育局12校網名冊；不含統一派位學額）",
+    "admissionQuota": "2027/28學年自行分配學額50個（教育局2027年度校網名冊）",
     "admissionRequirements": "經教育局小一入學統籌辦法收生（12校網）；自行分配只可申請一間官立／資助小學、不受校網限制，學校不可筆試或面試，甲類（兄姊在校／家長任職）必取、乙類按教育局計分辦法準則分配；未獲自行學位者參加統一派位（甲部不受校網限制、乙部按校網）。",
     "phone": "2528 1763",
     "email": "sfcso@sfcs.edu.hk",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "genericFields": [
+      "admissionDeadline",
+      "admissionRequirements"
+    ]
   },
   "primary-510084000123": {
-    "admissionDeadline": "2027/28小一自行分配：電子平台2026年9月17-25日／紙本2026年9月21-25日（教育局小一入學統籌辦法）；統一派位選校電子平台2027年1月18-24日／紙本2027年1月23-24日，結果2027年6月2-3日公布",
-    "admissionQuota": "2027/28小一自行分配學額63個（教育局12校網名冊；不含統一派位學額）",
+    "admissionDeadline": "2026-2027年度小一候補生申請截止：2026年6月5日",
+    "admissionQuota": "2027年度自行分配學額 63 個（教育局校網名冊）",
     "admissionRequirements": "經教育局小一入學統籌辦法收生（12校網）；自行分配只可申請一間官立／資助小學、不受校網限制，學校不可筆試或面試，甲類（兄姊在校／家長任職）必取、乙類按教育局計分辦法準則分配；未獲自行學位者參加統一派位（甲部不受校網限制、乙部按校網）。",
     "phone": "2572 6633",
     "email": "hrgps@edb.gov.hk",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "genericFields": [
+      "admissionRequirements"
+    ],
+    "admissionInfo": "小一候補生於2026年6月3日至5日上午9:00–下午4:00親身交回申請，不接受郵寄／電郵；須附出生證明、居留證明、選校表及小一註冊證副本、幼稚園成績表副本等文件"
   },
   "primary-511927000223": {
     "admissionDeadline": "2027/28小一自行分配：電子平台2026年9月17-25日／紙本2026年9月21-25日（教育局小一入學統籌辦法）；統一派位選校電子平台2027年1月18-24日／紙本2027年1月23-24日，結果2027年6月2-3日公布",
-    "admissionQuota": "2027/28小一自行分配學額38個（教育局34校網名冊；不含統一派位學額）",
-    "admissionRequirements": "經教育局小一入學統籌辦法收生（34校網）；自行分配只可申請一間官立／資助小學、不受校網限制，學校不可筆試或面試，甲類（兄姊在校／家長任職）必取、乙類按教育局計分辦法準則分配；未獲自行學位者參加統一派位（甲部不受校網限制、乙部按校網）。",
+    "admissionQuota": "2027年度自行分配學額 38 個（教育局校網名冊）",
+    "admissionRequirements": "女校；收取堂費",
     "phone": "2711 1263",
     "email": "hyps@hyps.edu.hk",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "genericFields": [
+      "admissionDeadline"
+    ],
+    "admissionInfo": "2027年度小一自行分配紙本交表：2026年9月21至24日09:00–12:00及14:00–16:00，9月25日09:00–12:00及13:00–15:00；校方不另派發收生表格",
+    "throughTrainInfo": "協恩中學自2012年起轉為直資學校；自2018學年起，不會為附屬小學提供預設的升中百分比"
   },
   "primary-511420000123": {
-    "admissionDeadline": "2027/28小一自行分配：電子平台2026年9月17-25日／紙本2026年9月21-25日（教育局小一入學統籌辦法）；統一派位選校電子平台2027年1月18-24日／紙本2027年1月23-24日，結果2027年6月2-3日公布",
-    "admissionQuota": "2027/28小一自行分配學額63個（教育局34校網名冊；不含統一派位學額）",
+    "admissionDeadline": "2027年9月入學小一候補生網上申請截止：2027年6月12日中午12:00（暫定）",
+    "admissionQuota": "2027年度自行分配學額 63 個（教育局校網名冊）",
     "admissionRequirements": "經教育局小一入學統籌辦法收生（34校網）；自行分配只可申請一間官立／資助小學、不受校網限制，學校不可筆試或面試，甲類（兄姊在校／家長任職）必取、乙類按教育局計分辦法準則分配；未獲自行學位者參加統一派位（甲部不受校網限制、乙部按校網）。",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "genericFields": [
+      "admissionRequirements"
+    ],
+    "admissionInfo": "小一候補生於2027年5月25日至6月12日中午12:00網上申請（暫定），筆試暫定2027年6月18日，面試暫定2027年6月28日；2026-2027年度小一至小五插班網上申請，考試費$75，須中文、英文、數學筆試及面試（如適用）"
   },
   "primary-522007000123": {
-    "admissionDeadline": "2027/28小一自行分配：電子平台2026年9月17-25日／紙本2026年9月21-25日（教育局小一入學統籌辦法）；統一派位選校電子平台2027年1月18-24日／紙本2027年1月23-24日，結果2027年6月2-3日公布",
-    "admissionQuota": "2027/28小一自行分配學額63個（教育局35校網名冊；不含統一派位學額）",
+    "admissionDeadline": "小一候補生網上申請：2027年5月24日至6月4日，面試2027年6月11日下午（2026-27學年行事曆）",
+    "admissionQuota": "2027/28學年自行分配學額63個（教育局2027年度校網名冊）",
     "admissionRequirements": "經教育局小一入學統籌辦法收生（35校網）；自行分配只可申請一間官立／資助小學、不受校網限制，學校不可筆試或面試，甲類（兄姊在校／家長任職）必取、乙類按教育局計分辦法準則分配；未獲自行學位者參加統一派位（甲部不受校網限制、乙部按校網）。",
     "phone": "2336 7742",
     "email": "info@apsw.edu.hk",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "genericFields": [
+      "admissionRequirements"
+    ],
+    "admissionInfo": "自行分配紙本交表地點為G02室，結果於地下壁報板及校網公布",
+    "openDayDate": "2027年4月24日學生學習成果分享暨開放日（2026-27學年行事曆）；2026年4月25日09:30–15:00亦曾舉行同類開放日，對象包括幼稚園學生、家長、老師及公眾"
   },
   "primary-521990000123": {
     "admissionDeadline": "2027/28小一自行分配：電子平台2026年9月17-25日／紙本2026年9月21-25日（教育局小一入學統籌辦法）；統一派位選校電子平台2027年1月18-24日／紙本2027年1月23-24日，結果2027年6月2-3日公布",
-    "admissionQuota": "2027/28小一自行分配學額63個（教育局35校網名冊；不含統一派位學額）",
+    "admissionQuota": "2027年度自行分配學額 63 個（教育局校網名冊）",
     "admissionRequirements": "經教育局小一入學統籌辦法收生（35校網）；自行分配只可申請一間官立／資助小學、不受校網限制，學校不可筆試或面試，甲類（兄姊在校／家長任職）必取、乙類按教育局計分辦法準則分配；未獲自行學位者參加統一派位（甲部不受校網限制、乙部按校網）。",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "genericFields": [
+      "admissionDeadline",
+      "admissionRequirements"
+    ]
   },
   "primary-512060000223": {
-    "admissionDeadline": "2027/28小一自行分配：電子平台2026年9月17-25日／紙本2026年9月21-25日（教育局小一入學統籌辦法）；統一派位選校電子平台2027年1月18-24日／紙本2027年1月23-24日，結果2027年6月2-3日公布",
-    "admissionQuota": "2027/28小一自行分配學額45個（教育局41校網名冊；不含統一派位學額）",
+    "admissionDeadline": "2026-2027年度小一候補申請2026-06-09及2026-06-10親身交表（09:00-12:00／14:00-16:00）",
+    "admissionQuota": "2027年度自行分配學額45個（教育局名冊）",
     "admissionRequirements": "經教育局小一入學統籌辦法收生（41校網）；自行分配只可申請一間官立／資助小學、不受校網限制，學校不可筆試或面試，甲類（兄姊在校／家長任職）必取、乙類按教育局計分辦法準則分配；未獲自行學位者參加統一派位（甲部不受校網限制、乙部按校網）。",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "genericFields": [
+      "admissionRequirements"
+    ],
+    "admissionInfo": "小一候補生親身交表，即時派發面試資料",
+    "throughTrainInfo": "直屬中學：嘉諾撒聖家書院（《小學概覽2026》）"
   },
   "primary-540196000223": {
     "admissionDeadline": "2027/28小一自行分配：電子平台2026年9月17-25日／紙本2026年9月21-25日（教育局小一入學統籌辦法）；統一派位選校電子平台2027年1月18-24日／紙本2027年1月23-24日，結果2027年6月2-3日公布",
-    "admissionQuota": "2027/28小一自行分配學額60個（教育局41校網名冊；不含統一派位學額）",
+    "admissionQuota": "2027/28學年自行分配學額60個（教育局2027年度校網名冊）",
     "admissionRequirements": "經教育局小一入學統籌辦法收生（41校網）；自行分配只可申請一間官立／資助小學、不受校網限制，學校不可筆試或面試，甲類（兄姊在校／家長任職）必取、乙類按教育局計分辦法準則分配；未獲自行學位者參加統一派位（甲部不受校網限制、乙部按校網）。",
     "phone": "2336 5981",
     "email": "admin@holyfamilykt.edu.hk",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "genericFields": [
+      "admissionDeadline",
+      "admissionRequirements"
+    ],
+    "admissionInfo": "2026/27學年小一至小五插班：須交最近3個學期成績表副本等文件，校方個別致電通知入學評估/面試；學生不能申請重讀級別",
+    "openDayDate": "2025年1月11日至12日七十週年慶典及開放日（已舉行，見2024-25年度周年報告）"
   },
   "primary-511722000123": {
     "admissionDeadline": "2027/28小一自行分配：電子平台2026年9月17-25日／紙本2026年9月21-25日（教育局小一入學統籌辦法）；統一派位選校電子平台2027年1月18-24日／紙本2027年1月23-24日，結果2027年6月2-3日公布",
-    "admissionQuota": "2027/28小一自行分配學額30個（教育局41校網名冊；不含統一派位學額）",
-    "admissionRequirements": "經教育局小一入學統籌辦法收生（41校網）；自行分配只可申請一間官立／資助小學、不受校網限制，學校不可筆試或面試，甲類（兄姊在校／家長任職）必取、乙類按教育局計分辦法準則分配；未獲自行學位者參加統一派位（甲部不受校網限制、乙部按校網）。",
+    "admissionQuota": "2027年度自行分配學額 30 個（教育局校網名冊）",
+    "admissionRequirements": "收取堂費",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "genericFields": [
+      "admissionDeadline"
+    ],
+    "admissionInfo": "小一候補申請須於5月以書面提出，申請表格只於5月在官網提供，校方只回覆符合甄選準則獲邀面試者，無須推薦信；小二至小六插班於每年4月1日至4月30日以書面申請，入學查詢／申請須郵寄至學校"
   },
   "primary-535648000123": {
     "admissionDeadline": "2027/28小一自行分配：電子平台2026年9月17-25日／紙本2026年9月21-25日（教育局小一入學統籌辦法）；統一派位選校電子平台2027年1月18-24日／紙本2027年1月23-24日，結果2027年6月2-3日公布",
@@ -3408,42 +3597,65 @@
     "phone": "2757 4566",
     "email": "mcchgps@hgps.edu.hk",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "genericFields": [
+      "admissionDeadline",
+      "admissionRequirements"
+    ]
   },
   "primary-535664000123": {
     "admissionDeadline": "2027/28小一自行分配：電子平台2026年9月17-25日／紙本2026年9月21-25日（教育局小一入學統籌辦法）；統一派位選校電子平台2027年1月18-24日／紙本2027年1月23-24日，結果2027年6月2-3日公布",
-    "admissionQuota": "2027/28小一自行分配學額63個（教育局48校網名冊；不含統一派位學額）",
+    "admissionQuota": "2027年度自行分配學額 63 個（教育局校網名冊）",
     "admissionRequirements": "經教育局小一入學統籌辦法收生（48校網）；自行分配只可申請一間官立／資助小學、不受校網限制，學校不可筆試或面試，甲類（兄姊在校／家長任職）必取、乙類按教育局計分辦法準則分配；未獲自行學位者參加統一派位（甲部不受校網限制、乙部按校網）。",
     "phone": "2349 3478",
     "email": "smpsmail@gmail.com",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "genericFields": [
+      "admissionDeadline",
+      "admissionRequirements"
+    ],
+    "openDayDate": "2026年9月19日小一入學資訊日（含禮堂講座、校園遊蹤及匹克球體驗）",
+    "admissionInfo": "小二至小六插班須填寫登記表（下載或到校索取），連出生證明及最近成績表副本交詢問處；如有學位，校方以電話通知面試"
   },
   "primary-510734000123": {
-    "admissionDeadline": "2027/28小一自行分配：電子平台2026年9月17-25日／紙本2026年9月21-25日（教育局小一入學統籌辦法）；統一派位選校電子平台2027年1月18-24日／紙本2027年1月23-24日，結果2027年6月2-3日公布",
-    "admissionQuota": "2027/28小一自行分配學額50個（教育局91校網名冊；不含統一派位學額）",
+    "admissionDeadline": "2026-2027年度小一備取生申請截止：2026年6月5日下午4時",
+    "admissionQuota": "2027年度自行分配學額 50 個（教育局校網名冊）",
     "admissionRequirements": "經教育局小一入學統籌辦法收生（91校網）；自行分配只可申請一間官立／資助小學、不受校網限制，學校不可筆試或面試，甲類（兄姊在校／家長任職）必取、乙類按教育局計分辦法準則分配；未獲自行學位者參加統一派位（甲部不受校網限制、乙部按校網）。",
     "phone": "2648 3132",
     "email": "info@blmcps.edu.hk",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "genericFields": [
+      "admissionRequirements"
+    ],
+    "admissionInfo": "小一備取生於2026年6月3日至5日經官網網上繳交電子表格；第一階段小組面試於2026年6月12日下午舉行，第二階段面試於2026年6月20日舉行，面試安排以電郵通知"
   },
   "primary-114634000223": {
     "admissionDeadline": "2027/28小一自行分配：電子平台2026年9月17-25日／紙本2026年9月21-25日（教育局小一入學統籌辦法）；統一派位選校電子平台2027年1月18-24日／紙本2027年1月23-24日，結果2027年6月2-3日公布",
-    "admissionQuota": "2027/28小一自行分配學額50個（教育局91校網名冊；不含統一派位學額）",
+    "admissionQuota": "2027年度自行分配學額 50 個（教育局校網名冊）",
     "admissionRequirements": "經教育局小一入學統籌辦法收生（91校網）；自行分配只可申請一間官立／資助小學、不受校網限制，學校不可筆試或面試，甲類（兄姊在校／家長任職）必取、乙類按教育局計分辦法準則分配；未獲自行學位者參加統一派位（甲部不受校網限制、乙部按校網）。",
     "phone": "2604 1966",
     "email": "info@plkshs.edu.hk",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "genericFields": [
+      "admissionDeadline",
+      "admissionRequirements"
+    ],
+    "admissionInfo": "2027年度自行分配紙本交表：2026年9月21至25日上午8時至下午5時，地點為校務處；插班申請須親自遞交（星期一至五上午9:00–下午5:00，星期六上午9:00–中午12:00）"
   },
   "primary-115584000223": {
     "admissionDeadline": "2027/28小一自行分配：電子平台2026年9月17-25日／紙本2026年9月21-25日（教育局小一入學統籌辦法）；統一派位選校電子平台2027年1月18-24日／紙本2027年1月23-24日，結果2027年6月2-3日公布",
-    "admissionQuota": "2027/28小一自行分配學額50個（教育局91校網名冊；不含統一派位學額）",
+    "admissionQuota": "2027年度自行分配學額50個（教育局名冊）",
     "admissionRequirements": "經教育局小一入學統籌辦法收生（91校網）；自行分配只可申請一間官立／資助小學、不受校網限制，學校不可筆試或面試，甲類（兄姊在校／家長任職）必取、乙類按教育局計分辦法準則分配；未獲自行學位者參加統一派位（甲部不受校網限制、乙部按校網）。",
     "email": "admin@pooikei.edu.hk",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "genericFields": [
+      "admissionDeadline",
+      "admissionRequirements"
+    ]
   },
   "primary-575399000123": {
     "admissionDeadline": "2027/28小一至小四入學：網上申請於2027年5月初開放，申請詳情2027年3月下旬公布（校方公布）",
@@ -3509,7 +3721,10 @@
     "openDayDate": "2026-11-21學校資訊日（S1 School Information Day）",
     "admissionRequirements": "資助學校經中學學位分配辦法收生，申請須知及表格見官網中一自行分配學位專頁",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "genericFields": [
+      "admissionDeadline"
+    ]
   },
   "secondary-510912000133": {
     "admissionDeadline": "2027/28中一自行分配申請2027-01-04至2027-01-18截止",
@@ -3543,7 +3758,10 @@
     "admissionDeadline": "2027/28中一自行分配申請2027-01-04至2027-01-18截止（教育局公布）",
     "admissionRequirements": "申請須知及申請表見官網通告；可經中一派位電子平台遞交",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "genericFields": [
+      "admissionDeadline"
+    ]
   },
   "secondary-190101000133": {
     "admissionDeadline": "2027/28中一自行分配申請2027-01-04至2027-01-18截止",
@@ -3573,7 +3791,10 @@
     "admissionDeadline": "2027/28中一自行分配申請2027-01-04至2027-01-18截止（教育局公布）",
     "admissionRequirements": "紙本親交校務處或經中一派位電子平台，並須填妥學校電子報名表；交小五全年及小六第一學期成績表副本；不需要小學推薦信",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "genericFields": [
+      "admissionDeadline"
+    ]
   },
   "secondary-530689000133": {
     "admissionDeadline": "2027/28中一自行分配報名2027-01-04至2027-01-18截止",
@@ -3964,5 +4185,533 @@
     "preNurseryInfo": "Discovery Mind東涌校Pre-Nursery招收2歲或以上，全年接受申請入學；官網未公開PN學費。",
     "minedAt": "2026-12-19",
     "status": "active"
+  },
+  "primary-114090000323": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionQuota": "2027/28學年自行分配學額63個（教育局2027年度校網名冊）"
+  },
+  "primary-114472000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionInfo": "透過教育局小一入學「自行分配學位」及「統一派位」機制入讀，歡迎家長於辦公時間致電2604 8987查詢",
+    "admissionQuota": "2027/28學年自行分配學額50個（教育局2027年度校網名冊）"
+  },
+  "primary-114561000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionQuota": "2027/28學年自行分配學額50個（教育局2027年度校網名冊）"
+  },
+  "primary-115118000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionDeadline": "2026/27學年小一後補生申請：2026年6月3日至10日親身到校遞交（星期一至五09:00–12:00及13:00–16:00，星期六09:00–12:00，已截止）",
+    "admissionInfo": "後補申請表格可於校網下載，須帶備小一派位證、統一派位選校表格（綠色）及自行分配申請表（黃色）副本、出生證明副本、學生相片及貼上$2.4郵票的回郵長信封，可附課外活動證書等供校長參考的文件副本及學生作品",
+    "admissionQuota": "2027/28學年自行分配學額50個（教育局2027年度校網名冊）"
+  },
+  "primary-115509000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionInfo": "2026/27學年小一至小五插班：申請表可於校網下載或到正門接待處索取，於辦公時間交回校務處或電郵至smps@smps.edu.hk，須交最近期兩次成績表正本及副本及行政費$20；如有關級別有餘額且申請人符合資格，校方會安排面試",
+    "admissionQuota": "2027/28學年自行分配學額50個（教育局2027年度校網名冊）",
+    "openDayDate": "2025年5月10日小一體驗日「沙畫樂中尋」（已舉行，見校網活動消息）"
+  },
+  "primary-131806000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionInfo": "教育局2027年度校網名冊備註：本校獲原則上批准由2027/28學年起與另一所資助小學合併；校網提供小一入學候補生申請表下載",
+    "admissionQuota": "2027/28學年自行分配學額13個（教育局2027年度校網名冊）",
+    "openDayDate": "2025年11月14日校園開放（全校學生14:30放學，已舉行）"
+  },
+  "primary-132853000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionQuota": "2027/28學年自行分配學額25個（教育局2027年度校網名冊）"
+  },
+  "primary-510050000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionInfo": "自行分配可經電子平台或親身遞交紙本申請表（2026年9月入學：紙本2025年9月22日至26日09:00–12:00及14:00–16:00）；結果於正門電子屏幕展示及校網公布（2025年11月24日09:00）",
+    "admissionQuota": "2027/28學年自行分配學額50個（教育局2027年度校網名冊）"
+  },
+  "primary-511552000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionQuota": "2027/28學年自行分配學額50個（教育局2027年度校網名冊）",
+    "openDayDate": "2025年1月11日（星期六）10:30–12:30學校開放日，對象為幼稚園家長及學生或有意插班家長，須電話/網上報名留座（已舉行）"
+  },
+  "primary-512044000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionInfo": "自行分配紙本交表地點為本校會客室（2026年9月入學：2025年9月22日至26日09:00–11:30及13:30–16:00）",
+    "admissionQuota": "2027/28學年自行分配學額38個（教育局2027年度校網名冊）",
+    "throughTrainInfo": "與嘉諾撒聖瑪利學校及嘉諾撒聖瑪利書院結成一條龍學校，小六學生可選擇直接升讀結龍中學，毋須參加升中派位"
+  },
+  "primary-512052000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionQuota": "2027/28學年自行分配學額38個（教育局2027年度校網名冊）"
+  },
+  "primary-512192000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionInfo": "每年6月上旬起接受小一候補申請，下載表格連同文件親臨本校辦理（2025/26學年：索表2025年6月2日至6日，交表6月4日至6日09:00–16:00，文件包括出生證明書、小一註冊證、自行分配及統一派位家長存根、幼稚園成績表及體藝獎狀（如有），取錄者於2025年7月4日前獲電話通知）；插班全年接受申請並安排面試",
+    "admissionQuota": "2027/28學年自行分配學額25個（教育局2027年度校網名冊）"
+  },
+  "primary-512770000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionInfo": "插班（小一至小六）申請前請先致電2757 0490查詢有關級別學額，申請表可於校網下載或親臨索取，連同身份證明、住址證明副本及學生相片遞交，校方審閱後以電話通知入學安排；校網設開放日報名及預約參觀表格",
+    "admissionQuota": "2027/28學年自行分配學額50個（教育局2027年度校網名冊）",
+    "openDayDate": "2025年9月6日開放日（已舉行，見校網相片集）"
+  },
+  "primary-513113000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionQuota": "2027/28學年自行分配學額63個（教育局2027年度校網名冊）",
+    "openDayDate": "2026年9月12日「太空小宇航員：尋找閃亮數字星」開放日（已舉行）；2026年6月20日亦曾舉行「獻」在啟航開放日",
+    "throughTrainInfo": "屬會中學為獻主會聖母院書院（校方曾安排中學生活體驗日；未核實為直屬/一條龍關係）"
+  },
+  "primary-513180000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionInfo": "透過小一入學統籌辦法自行分配及統一派位兩階段申請；收生查詢可聯絡副校長Mr Danny Chan或School Admission Officer Ms Mamta Srivastava，電話2573 7911",
+    "admissionQuota": "2027/28學年自行分配學額38個（教育局2027年度校網名冊）"
+  },
+  "primary-513474000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionQuota": "2027/28學年自行分配學額50個（教育局2027年度校網名冊）"
+  },
+  "primary-513539000223": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionInfo": "2027/28學年自行分配：網上2026年9月17日至25日23:59遞交；紙本2026年9月21日至25日交表（21–24/9 08:00–12:15及13:45–16:45，25/9至16:00）。結果2026年11月23日09:00張貼大堂壁報及上載網頁，10:00起可於電子平台查閱；註冊2026年11月25日至26日",
+    "admissionQuota": "2027/28學年自行分配學額38個（校方公布一年級三班、總名額75人，自行分配38人）"
+  },
+  "primary-513644000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionInfo": "2027年度自行分配紙本交表：2026年9月21日至25日09:00–12:00及14:00–17:00，地址紅磡鶴園街19號；須附貼上$2.40郵票的回郵信封，結果2026年11月23日以郵寄通知申請者。插班（小二至小五）查詢電話2362 5952",
+    "admissionQuota": "2027/28學年自行分配學額50個（教育局2027年度校網名冊）"
+  },
+  "primary-513750000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionQuota": "2027/28學年自行分配學額25個（教育局2027年度校網名冊）",
+    "openDayDate": "2026年9月5日（星期六）10:00開放日（同日舉行填色比賽頒獎典禮，已舉行）",
+    "throughTrainInfo": "與新會商會陳白沙紀念中學結成一條龍學校（教育局2027年度校網名冊備註）"
+  },
+  "primary-513962000223": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionDeadline": "2026/27學年小一候補生：網上遞交2026年6月3日至7日23:59截止；到校遞交2026年6月3日至5日09:00–16:00及6月6日09:00–12:00，地點二樓校務處（已截止）",
+    "admissionInfo": "所有候補申請學生均獲面試機會，面試2026年6月12日下午或6月13日上午，取錄者於2026年7月3日前獲電話聯絡；須交小一註冊證、自行分配申請表及統一派位選校表格副本等文件",
+    "admissionQuota": "2027/28學年自行分配學額63個（教育局2027年度校網名冊）",
+    "admissionRequirements": "候補生面試由學生面見老師，內容包括英文及粵語語言能力、數學概念、溝通技巧、自理能力及生活常識"
+  },
+  "primary-518425000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionInfo": "2027/28學年自行分配紙本交表：2026年9月21日至25日09:00–12:00及14:00–16:30交本校，結果2026年11月23日公布，查詢電話2340 8383",
+    "admissionQuota": "2027/28學年自行分配學額63個（教育局2027年度校網名冊）",
+    "openDayDate": "2024年9月14日「小一入學知多啲」學校開放日（已舉行，見校網活動快拍）"
+  },
+  "primary-518433000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionInfo": "2026年度小一候補生面試2026年6月15日（星期一）於地下禮堂報到，形式為家長與候補生面見老師，須帶備候補生就讀幼稚園本年度手冊",
+    "admissionQuota": "2027/28學年自行分配學額63個（教育局2027年度校網名冊）"
+  },
+  "primary-528781000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionQuota": "2027/28學年自行分配學額25個（教育局2027年度校網名冊）",
+    "throughTrainInfo": "聯繫中學：英皇書院、庇理羅士女子中學、金文泰中學、鄧肇堅維多利亞官立中學（2025-2026年度周年校務報告）"
+  },
+  "primary-534242000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionDeadline": "2026/27學年小一後補學位：2026年5月29日至6月9日索取申請表（網頁下載或親臨校務處），面試2026年6月15日下午（已截止）",
+    "admissionInfo": "2027年9月小一自行分配：電子平台2026年9月17日至25日23:59遞交；紙本2026年9月21日至25日09:00–12:00及14:00–16:30交本校禮堂，結果2026年11月23日公布。後補學位恕不接受郵寄/電郵申請，須附自行分配及統一派位選校表格家長副本影印本，取錄者於7月初獲電話通知",
+    "admissionQuota": "2027/28學年自行分配學額38個（教育局2027年度校網名冊）"
+  },
+  "primary-535800000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionInfo": "自行分配紙本交表地點為本校地下G02室（2026/27學年：2025年9月22日至26日08:00–16:30，電子平台至9月26日23:59）；取錄名單貼於壁報板及上載校網，查詢校務處蔡小姐2758 5767",
+    "admissionQuota": "2027/28學年自行分配學額50個（教育局2027年度校網名冊）",
+    "admissionRequirements": "申報父/母/兄/姊為本校畢業生者，本校前身為牛頭角天主教小學，亦接受有關畢業證明；住址證明只接受已蓋釐印租約、差餉單、公屋租約及水、電、煤氣、住宅電話收費單，不接受銀行信件、法庭傳票及稅單"
+  },
+  "primary-539180000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionDeadline": "2026/27學年小一候補學位申請截止：2026年6月10日17:00（親臨遞交，已截止），首輪面試2026年6月13日（星期六）",
+    "admissionInfo": "候補申請毋須推薦信，個人學習檔案屬自願提交，取錄者個別通知",
+    "admissionQuota": "2027/28學年自行分配學額50個（教育局2027年度校網名冊）",
+    "throughTrainInfo": "聯繫中學：伊利沙伯中學、何文田官立中學、賽馬會官立中學（2025-2026年度學校報告）"
+  },
+  "primary-560448000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionDeadline": "2026/27學年小一後備生：2026年6月2日起於校網下載申請表，2026年6月3日至5日08:00–17:30親身交表（已截止）；考核2026年6月13日（星期六）09:15–10:15",
+    "admissionInfo": "後備生經初步甄選後約見部分申請學生及家長考核，2026年6月18日12:00前未獲通知作落選論；文件包括幼稚園最近兩期成績表連操行、自行分配黃色家長副本、統一派位家長副本、小一註冊證副本及推薦信（如有）。自行分配未獲取錄者可於統一派位選本校為第一志願，仍不成功可於6月上旬優先登記後備生",
+    "admissionQuota": "2027/28學年自行分配學額75個（教育局2027年度校網名冊）",
+    "admissionRequirements": "父母或兄姊於2005年9月前於本校（前身中華基督教會基法小學，不論上午校、下午校或全日制）畢業，可在自行分配計分辦法準則下獲得有關分數"
+  },
+  "primary-560634000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionDeadline": "2026/27學年小一備取生申請（第四輪）：2026年7月13日至8月7日09:00–16:00親身交表至正門接待處（星期日不開放，已截止）",
+    "admissionInfo": "備取生申請須附小一註冊證副本、出生證明書副本及幼稚園高班成績表副本，信封註明「2026-2027 小一備取生入學申請」，面試日期於交表時個別通知",
+    "admissionQuota": "2027/28學年自行分配學額38個（教育局2027年度校網名冊）",
+    "throughTrainInfo": "與中華基督教會基道中學結成一條龍學校；小六呈分試二中、英、數及格可選擇一條龍直升（校方升中簡介）"
+  },
+  "primary-610160000223": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionInfo": "2027/28學年自行分配紙本交表地點為本校T010會議室（2026年9月21日至25日09:00–12:00及14:00–16:00），本校不設影印服務；放榜2026年11月23日親臨展板查閱或09:00後瀏覽校網，恕不另行通知",
+    "admissionQuota": "2027/28學年自行分配學額63個（教育局2027年度校網名冊）",
+    "openDayDate": "2026年9月5日（星期六）14:30–16:30及9月13日（星期日）10:00–12:00「自行分配學位選校策略及學校簡介會」，對象為K2、K3家長及幼稚園生，地點學校禮堂，須提前報名（每場舉行前三天截止，已舉行）"
+  },
+  "primary-510882000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "openDayDate": "2026年9月12日（星期六）下午1:30–4:00開放日",
+    "admissionDeadline": "2026年度小一候補生報名截止：2026年6月12日",
+    "admissionQuota": "2027年度自行分配學額 25 個（教育局校網名冊）",
+    "admissionInfo": "小一候補生於2026年5月22日至6月12日報名，校方個別聯絡合資格申請人面試，結果於2026年7月2日公布；插班須筆試（中文、英文、數學，小一除外）及家長與學生面試"
+  },
+  "primary-513628000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "openDayDate": "2025年6月28日140周年校慶開放日（已舉行）",
+    "admissionQuota": "2027年度自行分配學額 75 個（教育局校網名冊）",
+    "admissionInfo": "2027年9月入學自行分配紙本申請交至磯法樓禮堂（香港石塘咀山道70號），上午9:00–正午12:00及下午2:00–5:00；亦可經小一入學電子平台申請",
+    "admissionRequirements": "申請者須為2021年12月31日或以前出生的本港兒童；基督教或天主教信仰在計分準則可獲5分（須經校方審查）；現階段不接受個人學習檔案"
+  },
+  "primary-512443000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionQuota": "2027年度自行分配學額 25 個（教育局校網名冊）"
+  },
+  "primary-511293000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionDeadline": "2026-2027年度小一候補生申請截止：2026年6月12日",
+    "admissionQuota": "2027年度自行分配學額 25 個（教育局校網名冊）",
+    "admissionInfo": "小一候補生於2026年6月9日至12日上午9:00–下午4:00申請；表格可親臨校務處索取或於官網下載，須親身交回校務處",
+    "throughTrainInfo": "與佛教黃鳳翎中學採「一條龍」模式（教育局校網名冊）"
+  },
+  "primary-510238000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionDeadline": "2026-2027年度第二學期入學申請截止：2026年12月18日",
+    "admissionQuota": "2027年度自行分配學額 50 個（教育局校網名冊）",
+    "admissionInfo": "申請表格可親臨1/F校務處索取或下載；甄選試於2027年1月初舉行，科目為英文、數學，中文只適用於本地學生；如有需要，校長會安排面試"
+  },
+  "primary-170054000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionDeadline": "2026-2027年度小一候補生及二至五年級插班申請截止：2026年5月21日",
+    "admissionQuota": "2027年度自行分配學額 50 個（教育局校網名冊）",
+    "admissionInfo": "親臨或郵寄遞交申請，不接受傳真／電郵；小一候補曾於自行分配報讀本校，或統一派位甲／乙部選本校為首志願者獲優先面試，首輪面試考核知識、技能及態度，次輪面見家長及學生",
+    "throughTrainInfo": "直屬中學：聖保祿中學（《小學概覽2026》）",
+    "admissionRequirements": "女校；插班生主科（中、英、數）成績須達B級或以上"
+  },
+  "primary-512524000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "openDayDate": "2025年9月20日小一開放日（已舉行）",
+    "admissionQuota": "2027年度自行分配學額 25 個（教育局校網名冊）"
+  },
+  "primary-512664000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "openDayDate": "2026年12月12日（星期六）LBD分享日暨學校開放日，對象為K2–K3學生及家長",
+    "admissionQuota": "2027年度自行分配學額 50 個（教育局校網名冊）",
+    "admissionInfo": "開放日可掃描官網QR碼或致電2713 9233報名；未獲統一派位而欲叩門者可致電學校安排面試及申請"
+  },
+  "primary-569631000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionDeadline": "2026-2027年度小一候補生申請截止：2026年6月10日",
+    "admissionQuota": "2027年度自行分配學額 38 個（教育局校網名冊）",
+    "admissionInfo": "小一候補生於2026年5月26日至6月10日辦公時間到校務處遞交申請，須附出生證明、最近成績表、獎項證書、小一註冊證及統一派位選校表副本；小一候補生家長日於2026年6月11日下午舉行"
+  },
+  "primary-510939000223": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionQuota": "2027年度自行分配學額 63 個（教育局校網名冊）"
+  },
+  "primary-540218000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "openDayDate": "開放日擬於2027年5月舉行（確實日期待公布）",
+    "admissionDeadline": "2026年度小一候補生交表截止：2026年6月10日",
+    "admissionQuota": "2027年度自行分配學額 50 個（教育局校網名冊）",
+    "admissionInfo": "小一候補生於2026年6月3日至10日交回地下校務處，或郵寄（郵戳須為2026年6月10日或以前）；面見於2026年6月13日下午2:00–4:30分批進行"
+  },
+  "primary-560642000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "openDayDate": "2026年9月12日開放日（含學校簡介時段及小一資訊）",
+    "admissionDeadline": "2026-2027年度小一候補生申請截止：2026年6月10日下午4時",
+    "admissionQuota": "2027年度自行分配學額 60 個（教育局校網名冊）",
+    "admissionInfo": "小一候補生親臨校務處交表；第一階段面試於2026年6月20日舉行，第二階段家長面談於2026年6月27日舉行，家長須陪同／攜同候補生"
+  },
+  "primary-510017000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "openDayDate": "2025年12月13日（星期六）開放日（已舉行）",
+    "admissionQuota": "2027年度自行分配學額 50 個（教育局校網名冊）"
+  },
+  "primary-510564000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "openDayDate": "2025年9月6日學校開放日（已舉行）",
+    "admissionQuota": "2027年度自行分配學額 50 個（教育局校網名冊）"
+  },
+  "primary-513466000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionQuota": "2027年度自行分配學額 50 個（教育局校網名冊）",
+    "admissionInfo": "小一候補生申請表須連同出生證明／身份證明文件副本、自行分配申請表副本、統一派位選校表副本、小一註冊證副本及幼稚園K3成績表副本，親身交到校務處"
+  },
+  "primary-560430000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionDeadline": "2026-2027年度一至五年級插班報名截止：2026年11月3日",
+    "admissionQuota": "2027年度自行分配學額 75 個（教育局校網名冊）",
+    "admissionInfo": "插班報名期為2026年10月6日至11月3日；表格可到校務處索取（星期一至五上午9:00–下午4:00）或於官網下載；合資格申請者於2026年11月4日或之前獲電話通知筆試詳情"
+  },
+  "primary-519596000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionQuota": "2027年度自行分配學額 63 個（教育局校網名冊）"
+  },
+  "primary-510530000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionQuota": "2027年度自行分配學額 50 個（教育局校網名冊）"
+  },
+  "primary-518441000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "openDayDate": "2026年9月5日學校開放日；另2027年6月5日學校開放日（三）",
+    "admissionQuota": "2027年度自行分配學額 63 個（教育局校網名冊）",
+    "admissionInfo": "設星期六幼稚園體驗課程（詳情及報名方法於官網公布）；小一尖子班面試及筆試日為2027年6月12日"
+  },
+  "primary-150720000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "openDayDate": "2025年9月7日開放日（已舉行）",
+    "admissionQuota": "2027年度自行分配學額 63 個（教育局校網名冊）"
+  },
+  "primary-579220000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionQuota": "2027年度自行分配學額 50 個（教育局校網名冊）"
+  },
+  "primary-115134000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionQuota": "2027年度自行分配學額 50 個（教育局校網名冊）",
+    "admissionInfo": "2027年9月入學自行分配紙本交表：2026年9月21至25日上午9時至下午4時，地點為一樓校務處；2027-2028年度插班筆試於2027年6月11日下午2:30–4:30舉行"
+  },
+  "primary-114391000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionQuota": "2027年度自行分配學額50個（教育局名冊）",
+    "openDayDate": "2026-09-22及2026-12-12開放日（CHSC開放日登記）",
+    "throughTrainInfo": "聯繫中學：馬鞍山崇真中學（《小學概覽2026》）"
+  },
+  "primary-114871000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionQuota": "2027年度自行分配學額50個（教育局名冊）",
+    "openDayDate": "2027-01-16田小開放日（另2026-09-05田小簡介會、2026-09-09及2026-09-15簡介及校園參觀）"
+  },
+  "primary-115371000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionQuota": "2027年度自行分配學額50個（教育局名冊）",
+    "openDayDate": "2026-09-05及2026-09-13開放日（官方校曆）"
+  },
+  "primary-115614000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionQuota": "2027年度自行分配學額63個（教育局名冊）",
+    "openDayDate": "學校簡介會2026-09-12及2027-01-09（官方校曆）"
+  },
+  "primary-134872000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionQuota": "2027年度自行分配學額25個（教育局名冊）",
+    "openDayDate": "2026-06-13 10:00-12:00小一入學資訊日"
+  },
+  "primary-510130000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionDeadline": "2026年度小一候補生申請2026-06-04至2026-06-11",
+    "admissionInfo": "候補生申請表於官網下載，非先到先得，初步甄選後電話通知，面試2026-06-18下午",
+    "admissionQuota": "2027年度自行分配學額63個（教育局名冊）",
+    "throughTrainInfo": "聯繫中學：伊利沙伯中學、何文田官立中學、賽馬會官立中學（《小學概覽2026》）"
+  },
+  "primary-510190000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionQuota": "2027年度自行分配學額38個（教育局名冊）"
+  },
+  "primary-510335000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionQuota": "2027年度自行分配學額38個（教育局名冊）",
+    "openDayDate": "2026-12-05統一派位選校策略講座暨親子STEAM體驗課程（另2026-09-12小一選校策略簡介暨親子體驗）"
+  },
+  "primary-511161000323": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionQuota": "2027年度自行分配學額63個（教育局名冊）",
+    "openDayDate": "小一初探日2027-01-09 09:00-13:00，對象K2/K3學生及家長（另2026-09-12亦有初探日）"
+  },
+  "primary-511382000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionQuota": "2027年度自行分配學額38個（教育局名冊）"
+  },
+  "primary-511862000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionInfo": "2027年度小一自行分配紙本申請2026-09-21至2026-09-25到校遞交，時間上午9:00-12:30／下午1:30-5:00（校方入學須知海報）",
+    "admissionQuota": "2027年度自行分配學額25個（教育局名冊）"
+  },
+  "primary-512176000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionDeadline": "2026-2027年度小一候補生申請至2026-06-05 17:00（2026-06-03至2026-06-05親身遞交，不接受電郵）",
+    "admissionInfo": "小一候補生行政費$30；面試2026-06-13上午，內容包括中文、英文、一般常識及情境提問",
+    "admissionQuota": "2027年度自行分配學額50個（教育局名冊）",
+    "openDayDate": "校園巡禮一2026-09-12、校園巡禮二2027-01-16（官方校曆／CHSC開放日登記）"
+  },
+  "primary-512303000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionQuota": "2027年度自行分配學額25個（教育局名冊）",
+    "openDayDate": "2027-06-12「小一迎新、大小眼睛看基法」（官方行事曆）"
+  },
+  "primary-512729000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionQuota": "2027年度自行分配學額50個（教育局名冊）",
+    "openDayDate": "2026-09-12 09:00-13:00開放日暨多元智能及學習需要探索日（學校簡介講座10:00-11:00）"
+  },
+  "primary-513318000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionQuota": "2027年度自行分配學額38個（教育局名冊）",
+    "openDayDate": "2026-12-05小一簡介會暨親子STEAM體驗工作坊"
+  },
+  "primary-513458000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionQuota": "2027年度自行分配學額50個（教育局名冊）"
+  },
+  "primary-513555000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionDeadline": "2027年度小一候補（叩門）申請遞交至2027-06-08（2027-06-02至2027-06-08）",
+    "admissionInfo": "統一派位後遞交小一候補申請（叩門），詳見校方《2027年度申請小一入學家長備忘》",
+    "admissionQuota": "2027年度自行分配學額50個（教育局名冊）",
+    "openDayDate": "2027-04-24學校開放日（另2027-01-09幼稚園家長及學生活動）"
+  },
+  "primary-513580000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionDeadline": "2026年度小一候補生申請遞交至2026-06-09（2026-06-03至2026-06-09）",
+    "admissionInfo": "小一候補生面試分兩輪：第一輪2026-06-16下午，第二輪2026-06-22起電話通知",
+    "admissionQuota": "2027年度自行分配學額63個（教育局名冊）",
+    "admissionRequirements": "候補生須交不多於3頁A4雙面學生個人檔案、統一派位註冊證副本、幼稚園成績表副本及相片"
+  },
+  "primary-513598000223": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionQuota": "2027年度自行分配學額63個（教育局名冊）"
+  },
+  "primary-513601000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionQuota": "2027年度自行分配學額25個（教育局名冊）"
+  },
+  "primary-513768000223": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionQuota": "2027年度自行分配學額63個（教育局名冊）"
+  },
+  "primary-513954000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionQuota": "2027年度自行分配學額38個（教育局名冊）",
+    "openDayDate": "2026-09-19 09:30-12:00小一入學簡介會2026（薄扶林道69A）"
+  },
+  "primary-514080000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionDeadline": "2026-2027年度小一候補生申請表須於2026-06-12或前交回學校",
+    "admissionQuota": "2027年度自行分配學額50個（教育局名冊）",
+    "admissionRequirements": "候補生須連同申請表交學生出世紙／身份證明文件副本、成績表副本及個人專長或獎項資料（如適用）、已貼郵票（$2.4）回郵信封一個"
+  },
+  "primary-514250000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionQuota": "2027年度自行分配學額50個（教育局名冊）",
+    "throughTrainInfo": "直屬中學：聖羅撒書院（《小學概覽2026》）"
+  },
+  "primary-533882000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionDeadline": "2026-2027年度小一後補學位申請至2026-06-05 16:00（2026-06-03 09:00起，只接受網上申請）",
+    "admissionInfo": "小一後補學位只接受網上申請，考試費用港幣75元；第一階段面試2026-06-13，獲甄選者2026-06-10或之前電郵通知",
+    "admissionQuota": "2027年度自行分配學額63個（教育局名冊）",
+    "admissionRequirements": "後補申請須上傳學童相片、香港出生證明書、自行分配申請表及統一派位選校表、小一入學註冊證、幼稚園高班成績表（如有），自我介紹文件不多於6頁A4紙"
+  },
+  "primary-536377000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionDeadline": "2026-2027年度小一候補生截止申請2026-06-05中午12:00（2026-06-03至2026-06-05遞交）",
+    "admissionInfo": "小一候補生表格可於官網下載或親臨學校索取，親自交回上環普慶坊40號校務處；以面試形式甄選，日期稍後通知",
+    "admissionQuota": "2027年度自行分配學額38個（教育局名冊）",
+    "admissionRequirements": "候補生須交申請表（貼相片）、家長信、出生證明副本、自行分配申請表副本、統一派位選校表副本、小一註冊證副本、最近期成績表副本、回郵信封，學生補充資料不多於4張A4紙（可雙面）",
+    "openDayDate": "2026-09-05及2026-09-12校園簡介日（官網最新消息）"
+  },
+  "primary-539171000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionInfo": "統一派位結果公布後（六月初）學校自行招收小一新生（候補）：到校務處索取或於官網下載申請表，經面試後六月下旬通知結果，取錄者七月初辦理註冊",
+    "admissionQuota": "2027年度自行分配學額63個（教育局名冊）",
+    "throughTrainInfo": "聯繫中學：伊利沙伯中學、何文田官立中學、賽馬會官立中學（《小學概覽2026》）"
+  },
+  "primary-540242000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionQuota": "2027年度自行分配學額50個（教育局名冊）"
+  },
+  "primary-550400000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionQuota": "2027年度自行分配學額75個（教育局名冊）"
+  },
+  "primary-579548000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionInfo": "自行分配學位備取生註冊2026-11-27（官網小一收生頁）",
+    "admissionQuota": "2027年度自行分配學額50個（教育局名冊）",
+    "openDayDate": "2026-12-12 09:30-12:30開放日（幼稚園生及家長等，2026-12-04前登記）"
+  },
+  "primary-601667000123": {
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "admissionQuota": "2027年度自行分配學額63個（教育局名冊）",
+    "throughTrainInfo": "聯繫中學：皇仁書院、庇理羅士女子中學、何東中學、金文泰中學、鄧肇堅維多利亞官立中學（《小學概覽2026》）"
   }
 }
