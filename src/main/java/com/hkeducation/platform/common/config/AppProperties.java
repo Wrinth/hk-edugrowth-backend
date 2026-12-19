@@ -79,8 +79,34 @@ public class AppProperties {
         /** 輸入總字數上限（成本控制）。 */
         private int maxInputChars = 4000;
 
+        /** 全域每日 AI 調用上限（成本守門，香港時間重置，超額降級模板）。 */
+        private int dailyLimit = 30;
+
+        /** AI 履歷功能總開關（false 時一律降級模板，不調用付費 API）。 */
+        private boolean portfolioEnabled = true;
+
         /** 是否信任 X-Forwarded-For（只在可信反向代理後開啟）。 */
         private boolean trustForwardedFor = false;
+
+        /** @return 全域每日 AI 調用上限 */
+        public int getDailyLimit() {
+            return dailyLimit;
+        }
+
+        /** @param dailyLimit 全域每日 AI 調用上限 */
+        public void setDailyLimit(int dailyLimit) {
+            this.dailyLimit = dailyLimit;
+        }
+
+        /** @return AI 履歷功能總開關 */
+        public boolean isPortfolioEnabled() {
+            return portfolioEnabled;
+        }
+
+        /** @param portfolioEnabled AI 履歷功能總開關 */
+        public void setPortfolioEnabled(boolean portfolioEnabled) {
+            this.portfolioEnabled = portfolioEnabled;
+        }
 
         /** @return Grok API Key */
         public String getGrokApiKey() {
@@ -195,8 +221,6 @@ public class AppProperties {
         /** 補習社深度補充數據路徑（雙層儲存，定時同步不覆蓋）。 */
         private String tutoringEnrichmentPath = "./data/public/tutoring-enrichment.json";
 
-        /** 補充數據寫入密鑰（環境變數 ENRICHMENT_API_KEY，未配置拒絕寫入）。 */
-        private String enrichmentApiKey = "";
 
         /** 連續失敗熔斷閾值。 */
         private int maxConsecutiveFailures = 3;
@@ -324,15 +348,6 @@ public class AppProperties {
             this.tutoringEnrichmentPath = tutoringEnrichmentPath;
         }
 
-        /** @return 補充數據寫入密鑰 */
-        public String getEnrichmentApiKey() {
-            return enrichmentApiKey;
-        }
-
-        /** @param enrichmentApiKey 補充數據寫入密鑰 */
-        public void setEnrichmentApiKey(String enrichmentApiKey) {
-            this.enrichmentApiKey = enrichmentApiKey;
-        }
 
         /** @return 連續失敗熔斷閾值 */
         public int getMaxConsecutiveFailures() {
