@@ -941,7 +941,8 @@
     "preNurseryAdmissionDate": "全年接受申請，主要入學期為8月（官網；admissionInfo另作9月，待校方確認）",
     "genericFields": [
       "admissionQuota"
-    ]
+    ],
+    "preNurseryTuitionHalfDay": 56650
   },
   "kindergarten-611484000112": {
     "officialWebsite": "https://www.guidepostmontessori.com/locations/kennedy-town-hk",
@@ -1310,7 +1311,10 @@
     "preNurseryAdmissionDate": "2027/28 N班及K1申請：2026年11月1日至11月12日",
     "genericFields": [
       "admissionQuota"
-    ]
+    ],
+    "preNurseryTuitionHalfDay": 34152,
+    "preNurseryTuitionFullDay": 59652,
+    "preNurseryTuitionYear": "2025/26"
   },
   "kindergarten-214248000112": {
     "annualTuitionFee": "參加幼稚園教育計劃；半日班扣減政府資助後免費，全日班每年HK$11,850另膳食費HK$8,100（教育局收費證明書，2026年9月1日起生效）",
@@ -2404,7 +2408,9 @@
     "tuitionYear": "2026/27",
     "preNurseryInfo": "設Foundation課程收2-3歲（另有1-2歲First Steps）；學費按課程/校舍而異，須向校方查詢",
     "preNurseryAge": "2-3歲（Foundation課程；另有1-2歲First Steps）",
-    "preNurseryAdmissionDate": "全年接受申請（1至14歲），不設固定截止，滾動收生（校方收生頁）"
+    "preNurseryAdmissionDate": "全年接受申請（1至14歲），不設固定截止，滾動收生（校方收生頁）",
+    "preNurseryTuitionHalfDay": 106000,
+    "preNurseryTuitionYear": "2025/26"
   },
   "kindergarten-619841000111": {
     "officialWebsite": "https://www.cannan.edu.hk",
@@ -3320,7 +3326,8 @@
     "preNurseryAdmissionDate": "全年接受申請（2027/28入學，教育局幼稚園概覽2026/27，全校口徑）",
     "genericFields": [
       "admissionQuota"
-    ]
+    ],
+    "preNurseryTuitionHalfDay": 26400
   },
   "kindergarten-624918000111": {
     "socialLinks": [],
@@ -3942,21 +3949,24 @@
     "preNurseryTuitionYear": "2026/27",
     "preNurseryInfo": "博士山將軍澳校PN月費：學費HK$7,400/月，另雜費HK$480/月（2026-2027，8月至翌年6月共11個月）；官網只列月費，故全年數字欄留空。",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "preNurseryTuitionMonthly": "HK$7,400/月（另雜費HK$480/月）"
   },
   "kindergarten-581739000212": {
     "preNurseryAge": "2.0-2.8歲（須年滿2歲）",
     "preNurseryTuitionYear": "2026/27",
     "preNurseryInfo": "博士山火炭校PN月費：學費HK$7,400/月，另雜費HK$480/月（2026-2027，8月至翌年6月共11個月）；官網只列月費，故全年數字欄留空。",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "preNurseryTuitionMonthly": "HK$7,400/月（另雜費HK$480/月）"
   },
   "kindergarten-559415000112": {
     "preNurseryAge": "2.0-2.8歲（須年滿2歲）",
     "preNurseryTuitionYear": "2026/27",
     "preNurseryInfo": "博士山馬鞍山校PN月費：學費HK$7,400/月，另雜費HK$480/月（2026-2027，8月至翌年6月共11個月）；官網只列月費，故全年數字欄留空。",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "preNurseryTuitionMonthly": "HK$7,400/月（另雜費HK$480/月）"
   },
   "kindergarten-537713000111": {
     "preNurseryAge": "2-3歲",
@@ -3964,7 +3974,9 @@
     "admissionDeadline": "2026-09-09",
     "preNurseryInfo": "2026-2027預備班(N1)申請：2026-01-07至2026-01-14，2024-08-31或之前出生；2027-2028幼兒班(K1)申請截止2026-09-09。官網未公開PN學費。",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "preNurseryTuitionHalfDay": 69355,
+    "preNurseryTuitionYear": "2025/26"
   },
   "kindergarten-627178000113": {
     "preNurseryAge": "2-3歲（幼兒小組班，須足2歲入學）",
@@ -3977,38 +3989,49 @@
     "preNurseryAge": "2-3歲",
     "preNurseryInfo": "栢基國際幼稚園（港島）PN半日月費HK$10,500/月（11期）；官網以每月分期列示，故全年數字欄留空。",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "preNurseryTuitionMonthly": "HK$10,500/月"
   },
   "kindergarten-616311000112": {
     "preNurseryAge": "2-3歲",
     "preNurseryTuitionYear": "2026/27",
     "preNurseryInfo": "楓葉小熊康城校PN：半日HK$6,600/月、全日HK$9,900/月（11個月，另雜費每學期半日HK$2,600/全日HK$3,500）；官網只列月費，故全年數字欄留空。",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "preNurseryTuitionMonthly": "半日HK$6,600/月、全日HK$9,900/月"
   },
   "kindergarten-564958000111": {
     "preNurseryAge": "2-3歲（Toddler）",
     "preNurseryInfo": "Guidepost跑馬地荷塘道校設2-3歲Toddler課程（不陪同）；官網未公開學費，需查詢。",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "preNurseryTuitionHalfDay": 159840,
+    "preNurseryTuitionYear": "2025/26"
   },
   "kindergarten-578479000111": {
     "preNurseryAge": "2-6歲（PN起）",
     "preNurseryInfo": "約克國際幼兒園招收2-6歲，每年8月開學、全年接受申請及插班；官網未公開PN學費。",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "preNurseryTuitionHalfDay": 102000,
+    "preNurseryTuitionYear": "2025/26"
   },
   "kindergarten-531898000112": {
     "preNurseryAge": "2-3歲（幼兒園PN）",
     "preNurseryInfo": "迦南富榮花園分校設幼兒園PN；官網公佈2027/28幼兒園新生及2026/27插班申請，未公開PN學費。",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "preNurseryTuitionHalfDay": 36905,
+    "preNurseryTuitionYear": "2025/26"
   },
   "kindergarten-593680000111": {
     "preNurseryAge": "2-3歲（幼兒園）",
     "preNurseryInfo": "英藝沙田分校幼兒園招收2-3歲，設半日/全日班；官網學費表為2024-2025年度且未註明收費期，故不錄學費數字。",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "preNurseryTuitionHalfDay": 80400,
+    "preNurseryTuitionFullDay": 135276,
+    "preNurseryTuitionYear": "2025/26"
   },
   "kindergarten-565415000113": {
     "preNurseryAge": "2-3歲",
@@ -4016,7 +4039,9 @@
     "admissionDeadline": "2026-10-10",
     "preNurseryInfo": "PN月費HK$4,582/月（連膳食HK$532，2026-2027）；2027/28申請截止2026-10-10，PN出生日期2025-01-01至2025-09-01。全日幼兒學校，官網只列月費。",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "preNurseryTuitionMonthly": "HK$4,582/月（連膳食）",
+    "preNurseryAdmissionDate": "2027/28申請截止2026-10-10"
   },
   "kindergarten-565393000113": {
     "preNurseryAge": "2-3歲（幼初班）",
@@ -4024,153 +4049,178 @@
     "admissionDeadline": "2026-10-16",
     "preNurseryInfo": "幼初班月費HK$4,638/月（2026-2027，教育局核准）；2027/28申請截止2026-10-16。全日幼兒學校，官網只列月費。",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "preNurseryTuitionMonthly": "HK$4,638/月",
+    "preNurseryAdmissionDate": "2027/28申請截止2026-10-16"
   },
   "kindergarten-565423000113": {
     "preNurseryAge": "2-3歲",
     "preNurseryTuitionYear": "2025/26",
     "preNurseryInfo": "PN月費HK$4,611/月（連膳食HK$547，2025-2026）；2027/28申請2026-04-01起。全日幼兒學校，官網只列月費。",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "preNurseryTuitionMonthly": "HK$4,611/月（連膳食）",
+    "preNurseryAdmissionDate": "2027/28申請2026-04-01起"
   },
   "kindergarten-565407000113": {
     "preNurseryAge": "2-3歲",
     "preNurseryTuitionYear": "2025/26",
     "preNurseryInfo": "PN月費HK$4,169/月（連膳食HK$565，2025-2026）。全日幼兒學校，官網只列月費。",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "preNurseryTuitionMonthly": "HK$4,169/月（連膳食）"
   },
   "kindergarten-565377000113": {
     "preNurseryAge": "2-3歲",
     "preNurseryAdmissionDate": "2026-03-06",
     "preNurseryInfo": "2027/28申請2026-03-06起，PN出生日期2025-01-01至2025-08-31，全年接受申請；官網申請頁未列PN月費。",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "preNurseryTuitionFullDay": 53676,
+    "preNurseryTuitionYear": "2025/26"
   },
   "kindergarten-564109000113": {
     "preNurseryAge": "2歲（幼初班）",
     "preNurseryInfo": "幼初班(N)每月學費連膳食HK$5,067（12期）。全日幼兒園，官網只列月費，故全年數字欄留空。",
     "preNurseryTuitionYear": "2026/27",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "preNurseryTuitionMonthly": "HK$5,067/月（連膳食）"
   },
   "kindergarten-563579000113": {
     "preNurseryAge": "2歲（幼初班）",
     "preNurseryInfo": "幼初班(2歲)每月HK$3,387；全校名額102人。全日幼兒園，官網只列月費，故全年數字欄留空。",
     "preNurseryTuitionYear": "2026/27",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "preNurseryTuitionMonthly": "HK$3,387/月"
   },
   "kindergarten-564141000113": {
     "preNurseryAge": "2歲（幼初班）",
     "preNurseryInfo": "幼初班(2歲)每月學費HK$3,847（12期，官網未註學年）；全校名額99名。全日幼兒園，官網只列月費，故全年數字欄留空。",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "preNurseryTuitionMonthly": "HK$3,847/月"
   },
   "kindergarten-563544000113": {
     "preNurseryAge": "2歲（幼初班）",
     "preNurseryInfo": "N班(2歲)每月HK$3,989連膳食（12期）；全校名額126。全日幼兒園，官網只列月費，故全年數字欄留空。",
     "preNurseryTuitionYear": "2026/27",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "preNurseryTuitionMonthly": "HK$3,989/月（連膳食）"
   },
   "kindergarten-564184000113": {
     "preNurseryAge": "2歲（幼初班）",
     "preNurseryInfo": "幼初班每月HK$3,403（2025-2026，12期）。全日幼兒園，官網只列月費，故全年數字欄留空。",
     "preNurseryTuitionYear": "2025/26",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "preNurseryTuitionMonthly": "HK$3,403/月"
   },
   "kindergarten-564028000113": {
     "preNurseryAge": "2-3歲",
     "preNurseryTuitionYear": "2026/27",
     "preNurseryInfo": "N班月費：學費HK$4,528/月+膳食HK$633/月，合共HK$5,161/月（2026-09至2027-08）；服務名額112（全校）。全日制，官網只列月費。",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "preNurseryTuitionMonthly": "HK$4,528/月（另膳食HK$633/月）"
   },
   "kindergarten-564036000113": {
     "preNurseryAge": "2-3歲",
     "preNurseryTuitionYear": "2025/26",
     "preNurseryInfo": "N班月費HK$3,732/月（學費+膳食，2025-09至2026-08）。全日制，官網只列月費。",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "preNurseryTuitionMonthly": "HK$3,732/月（連膳食）"
   },
   "kindergarten-564982000113": {
     "preNurseryAge": "2-3歲（N班，服務對象2-6歲）",
     "preNurseryTuitionYear": "2026/27",
     "preNurseryInfo": "N班每月收費HK$3,261/月（2026/27，全年12期，教育局核准）。全日幼稚園暨幼兒園，官網只列月費，故全年數字欄留空。",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "preNurseryTuitionMonthly": "HK$3,261/月"
   },
   "kindergarten-563803000111": {
     "preNurseryAge": "2-3歲（N班，服務對象2-6歲）",
     "preNurseryTuitionYear": "2026/27",
     "preNurseryInfo": "N班每月收費HK$4,248/月（2026/27，全年12期，教育局核准）。全日幼稚園暨幼兒園，官網只列月費，故全年數字欄留空。",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "preNurseryTuitionMonthly": "HK$4,248/月"
   },
   "kindergarten-563919000113": {
     "preNurseryAge": "2-3歲（N班，服務對象2-6歲）",
     "preNurseryTuitionYear": "2026/27",
     "preNurseryInfo": "N班每月收費HK$2,711/月（2026/27，全年12期，教育局核准）。全日幼稚園暨幼兒園，官網只列月費，故全年數字欄留空。",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "preNurseryTuitionMonthly": "HK$2,711/月"
   },
   "kindergarten-565318000113": {
     "preNurseryAge": "2-3歲（N班，服務對象2-6歲）",
     "preNurseryTuitionYear": "2026/27",
     "preNurseryInfo": "N班每月收費HK$2,664/月（2026/27，全年12期，教育局核准）。全日幼稚園暨幼兒園，官網只列月費，故全年數字欄留空。",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "preNurseryTuitionMonthly": "HK$2,664/月"
   },
   "kindergarten-563722000112": {
     "preNurseryAge": "2-3歲（N班，服務對象2-6歲）",
     "preNurseryTuitionYear": "2026/27",
     "preNurseryInfo": "N班每月收費HK$3,132/月（2026/27，全年12期，教育局核准）。全日幼稚園暨幼兒園，官網只列月費，故全年數字欄留空。",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "preNurseryTuitionMonthly": "HK$3,132/月"
   },
   "kindergarten-563676000113": {
     "preNurseryAge": "2-3歲（N班，服務對象2-6歲）",
     "preNurseryTuitionYear": "2026/27",
     "preNurseryInfo": "N班每月收費HK$3,107/月（2026/27，全年12期，教育局核准）。全日幼稚園暨幼兒園，官網只列月費，故全年數字欄留空。",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "preNurseryTuitionMonthly": "HK$3,107/月"
   },
   "kindergarten-567345000113": {
     "preNurseryAge": "2-3歲（N班，服務對象2-6歲）",
     "preNurseryTuitionYear": "2026/27",
     "preNurseryInfo": "N班每月收費HK$2,675/月（2026/27，全年12期，教育局核准）。全日幼稚園暨幼兒園，官網只列月費，故全年數字欄留空。",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "preNurseryTuitionMonthly": "HK$2,675/月"
   },
   "kindergarten-563820000113": {
     "preNurseryAge": "2-3歲（N班，服務對象2-6歲）",
     "preNurseryTuitionYear": "2026/27",
     "preNurseryInfo": "N班每月收費HK$2,717/月（2026/27，全年12期，教育局核准）。全日幼稚園暨幼兒園，官網只列月費，故全年數字欄留空。",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "preNurseryTuitionMonthly": "HK$2,717/月"
   },
   "kindergarten-563951000113": {
     "preNurseryAge": "2-3歲（N班，服務對象2-6歲）",
     "preNurseryTuitionYear": "2026/27",
     "preNurseryInfo": "N班每月收費HK$3,735/月（2026/27，全年12期，教育局核准）。全日幼稚園暨幼兒園，官網只列月費，故全年數字欄留空。",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "preNurseryTuitionMonthly": "HK$3,735/月"
   },
   "kindergarten-563994000113": {
     "preNurseryAge": "2-3歲（N班，服務對象2-6歲）",
     "preNurseryTuitionYear": "2026/27",
     "preNurseryInfo": "N班每月收費HK$2,583/月（2026/27，全年12期，教育局核准）。全日幼稚園暨幼兒園，官網只列月費，故全年數字欄留空。",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "preNurseryTuitionMonthly": "HK$2,583/月"
   },
   "kindergarten-563641000113": {
     "preNurseryAge": "2-3歲（N班，服務對象2-6歲）",
     "preNurseryTuitionYear": "2026/27",
     "preNurseryInfo": "N班每月學費HK$3,564+膳費HK$578（2026/27，全年12期）。全日幼稚園暨幼兒園，官網只列月費。",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "preNurseryTuitionMonthly": "HK$3,564/月（另加膳食）"
   },
   "kindergarten-563749000113": {
     "preNurseryAge": "2-3歲（預備班N1）",
@@ -4178,13 +4228,16 @@
     "preNurseryAdmissionDate": "2026-07-02",
     "preNurseryInfo": "預備班(N1)每月學費HK$3,976+膳食HK$654（官網最新收費表為2023/24，全年12期）；2027/28申請2026-07-02起。全日幼兒學校。",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "preNurseryTuitionMonthly": "HK$3,976/月（另加膳食）"
   },
   "kindergarten-578193000112": {
     "preNurseryAge": "2歲或以上",
     "preNurseryInfo": "Discovery Mind東涌校Pre-Nursery招收2歲或以上，全年接受申請入學；官網未公開PN學費。",
     "minedAt": "2026-12-19",
-    "status": "active"
+    "status": "active",
+    "preNurseryTuitionHalfDay": 86350,
+    "preNurseryTuitionYear": "2025/26"
   },
   "primary-114090000323": {
     "minedAt": "2026-12-19",
@@ -4713,5 +4766,3425 @@
     "status": "active",
     "admissionQuota": "2027年度自行分配學額63個（教育局名冊）",
     "throughTrainInfo": "聯繫中學：皇仁書院、庇理羅士女子中學、何東中學、金文泰中學、鄧肇堅維多利亞官立中學（《小學概覽2026》）"
+  },
+  "kindergarten-523984000212": {
+    "preNurseryAge": "2至3歲",
+    "preNurseryTuitionHalfDay": 74400,
+    "preNurseryTuitionFullDay": 102000,
+    "preNurseryTuitionYear": "2025/26",
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "preNurseryInfo": "N班學費/報名資料見結構化欄位（官網/教育局概覽2026/27所載2-3歲幼兒服務收費，2026-12-19核實）"
+  },
+  "kindergarten-604372000111": {
+    "preNurseryAge": "2至3歲",
+    "preNurseryTuitionHalfDay": 69840,
+    "preNurseryTuitionYear": "2025/26",
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "preNurseryInfo": "N班學費/報名資料見結構化欄位（官網/教育局概覽2026/27所載2-3歲幼兒服務收費，2026-12-19核實）"
+  },
+  "kindergarten-612391000111": {
+    "preNurseryAge": "2027/28 PN：2024年8月15日至2025年12月31日出生",
+    "preNurseryTuitionMonthly": "半日HK$7,800/月（12期）",
+    "preNurseryAdmissionDate": "2027/28 PN：2027年1月4日至2月12日網上報名",
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "preNurseryInfo": "N班學費/報名資料見結構化欄位（官網/教育局概覽2026/27所載2-3歲幼兒服務收費，2026-12-19核實）"
+  },
+  "kindergarten-613665000111": {
+    "preNurseryAge": "2至3歲",
+    "preNurseryTuitionMonthly": "上午半日HK$7,350/月、下午半日HK$6,700/月、全日HK$10,500/月（11期）",
+    "preNurseryTuitionYear": "2026/27",
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "preNurseryInfo": "N班學費/報名資料見結構化欄位（官網/教育局概覽2026/27所載2-3歲幼兒服務收費，2026-12-19核實）"
+  },
+  "kindergarten-583774000111": {
+    "preNurseryAge": "2至3歲（Toddler）",
+    "preNurseryTuitionMonthly": "上午半日HK$9,100/月、下午半日HK$7,600/月",
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "preNurseryInfo": "N班學費/報名資料見結構化欄位（官網/教育局概覽2026/27所載2-3歲幼兒服務收費，2026-12-19核實）"
+  },
+  "kindergarten-616443000111": {
+    "preNurseryAge": "2至3歲",
+    "preNurseryTuitionHalfDay": 91200,
+    "preNurseryTuitionYear": "2025/26",
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "preNurseryInfo": "N班學費/報名資料見結構化欄位（官網/教育局概覽2026/27所載2-3歲幼兒服務收費，2026-12-19核實）"
+  },
+  "kindergarten-537527000111": {
+    "preNurseryAge": "2027/28 PN：2025年12月31日前出生",
+    "preNurseryTuitionHalfDay": 68400,
+    "preNurseryTuitionFullDay": 90684,
+    "preNurseryTuitionYear": "2025/26",
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "preNurseryInfo": "N班學費/報名資料見結構化欄位（官網/教育局概覽2026/27所載2-3歲幼兒服務收費，2026-12-19核實）"
+  },
+  "kindergarten-616290000111": {
+    "preNurseryAge": "年滿2歲",
+    "preNurseryTuitionMonthly": "半日HK$6,980/月（11期）",
+    "preNurseryTuitionYear": "2026/27",
+    "preNurseryAdmissionDate": "2027/28 PN現正接受申請（官網未列截止日期）",
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "preNurseryInfo": "N班學費/報名資料見結構化欄位（官網/教育局概覽2026/27所載2-3歲幼兒服務收費，2026-12-19核實）"
+  },
+  "kindergarten-231266000112": {
+    "preNurseryAge": "2027/28 PN：2025年1月1日至12月31日出生",
+    "preNurseryTuitionHalfDay": 56100,
+    "preNurseryTuitionFullDay": 85800,
+    "preNurseryTuitionYear": "2025/26",
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "preNurseryInfo": "N班學費/報名資料見結構化欄位（官網/教育局概覽2026/27所載2-3歲幼兒服務收費，2026-12-19核實）"
+  },
+  "kindergarten-613916000112": {
+    "preNurseryAge": "入學首日年滿2歲",
+    "preNurseryTuitionHalfDay": 73200,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAdmissionDate": "2027/28現正接受申請（官網未列日期）",
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "preNurseryInfo": "N班學費/報名資料見結構化欄位（官網/教育局概覽2026/27所載2-3歲幼兒服務收費，2026-12-19核實）"
+  },
+  "kindergarten-231517000112": {
+    "preNurseryAge": "2至3歲",
+    "preNurseryTuitionHalfDay": 60000,
+    "preNurseryTuitionYear": "2025/26",
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "preNurseryInfo": "N班學費/報名資料見結構化欄位（官網/教育局概覽2026/27所載2-3歲幼兒服務收費，2026-12-19核實）"
+  },
+  "kindergarten-566403000111": {
+    "preNurseryAge": "2至3歲",
+    "preNurseryTuitionHalfDay": 28164,
+    "preNurseryTuitionFullDay": 33816,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAdmissionDate": "全年接受申請（教育局概覽申請期）",
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "preNurseryInfo": "N班學費/報名資料見結構化欄位（官網/教育局概覽2026/27所載2-3歲幼兒服務收費，2026-12-19核實）"
+  },
+  "kindergarten-562890000113": {
+    "preNurseryAge": "2至3歲",
+    "preNurseryTuitionFullDay": 41424,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAdmissionDate": "全年接受申請（教育局概覽申請期）",
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "preNurseryInfo": "N班學費/報名資料見結構化欄位（官網/教育局概覽2026/27所載2-3歲幼兒服務收費，2026-12-19核實）"
+  },
+  "kindergarten-613088000112": {
+    "preNurseryAge": "2至3歲",
+    "preNurseryTuitionHalfDay": 79500,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAdmissionDate": "2026/27申請開放中（官網未列截止日期）",
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "preNurseryInfo": "N班學費/報名資料見結構化欄位（官網/教育局概覽2026/27所載2-3歲幼兒服務收費，2026-12-19核實）"
+  },
+  "kindergarten-575410000112": {
+    "preNurseryAge": "2027/28 N班：2024年11月1日至2025年8月31日出生",
+    "preNurseryTuitionHalfDay": 76700,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAdmissionDate": "2027/28網上報名：2027年1月22日至25日",
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "preNurseryInfo": "N班學費/報名資料見結構化欄位（教育局概覽2026/27所載2-3歲幼兒服務收費/官網，2026-12-19核實）"
+  },
+  "kindergarten-607592000213": {
+    "preNurseryAge": "2-3歲",
+    "preNurseryTuitionHalfDay": 112200,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAdmissionDate": "全年接受申請",
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "preNurseryInfo": "N班學費/報名資料見結構化欄位（教育局概覽2026/27所載2-3歲幼兒服務收費/官網，2026-12-19核實）"
+  },
+  "kindergarten-610623000113": {
+    "preNurseryAge": "2-3歲",
+    "preNurseryTuitionHalfDay": 76780,
+    "preNurseryTuitionYear": "2025/26",
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "preNurseryInfo": "N班學費/報名資料見結構化欄位（教育局概覽2026/27所載2-3歲幼兒服務收費/官網，2026-12-19核實）"
+  },
+  "kindergarten-599182000111": {
+    "preNurseryAge": "2-3歲（PN）",
+    "preNurseryTuitionHalfDay": 65780,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAdmissionDate": "2026/27及2027/28 PN現正接受申請",
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "preNurseryInfo": "N班學費/報名資料見結構化欄位（教育局概覽2026/27所載2-3歲幼兒服務收費/官網，2026-12-19核實）"
+  },
+  "kindergarten-616281000113": {
+    "preNurseryAge": "2-3歲（N班）",
+    "preNurseryTuitionHalfDay": 47300,
+    "preNurseryTuitionYear": "2026/27",
+    "preNurseryAdmissionDate": "2027-2028學年N班至K3現正招生",
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "preNurseryInfo": "N班學費/報名資料見結構化欄位（教育局概覽2026/27所載2-3歲幼兒服務收費/官網，2026-12-19核實）"
+  },
+  "kindergarten-595543000113": {
+    "preNurseryAge": "2-3歲",
+    "preNurseryTuitionHalfDay": 87600,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAdmissionDate": "2027/28 PN申請2026年8月1日開放",
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "preNurseryInfo": "N班學費/報名資料見結構化欄位（教育局概覽2026/27所載2-3歲幼兒服務收費/官網，2026-12-19核實）"
+  },
+  "kindergarten-606979000113": {
+    "preNurseryAge": "PN 2-3歲",
+    "preNurseryTuitionHalfDay": 120978,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAdmissionDate": "2026-27及2027-28現正接受申請，滾動收生",
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "preNurseryInfo": "N班學費/報名資料見結構化欄位（教育局概覽2026/27所載2-3歲幼兒服務收費/官網，2026-12-19核實）"
+  },
+  "kindergarten-593770000212": {
+    "preNurseryAge": "入讀PN前須滿2歲",
+    "preNurseryTuitionHalfDay": 90750,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAdmissionDate": "2026/27 PN報名：2025年10月13日至11月8日",
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "preNurseryInfo": "N班學費/報名資料見結構化欄位（教育局概覽2026/27所載2-3歲幼兒服務收費/官網，2026-12-19核實）"
+  },
+  "kindergarten-581119000111": {
+    "preNurseryAge": "Pre-Casa（PN）2-3歲",
+    "preNurseryTuitionHalfDay": 76800,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAdmissionDate": "2027-28網上申請2026年10月1日起",
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "preNurseryInfo": "N班學費/報名資料見結構化欄位（教育局概覽2026/27所載2-3歲幼兒服務收費/官網，2026-12-19核實）"
+  },
+  "kindergarten-575852000112": {
+    "preNurseryAge": "Nursery 2-3歲",
+    "preNurseryTuitionHalfDay": 164760,
+    "preNurseryTuitionYear": "2025/26",
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "preNurseryInfo": "N班學費/報名資料見結構化欄位（教育局概覽2026/27所載2-3歲幼兒服務收費/官網，2026-12-19核實）"
+  },
+  "kindergarten-604445000112": {
+    "preNurseryAge": "2-3歲",
+    "preNurseryTuitionHalfDay": 75460,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAdmissionDate": "2027/28申請2026年8月10日開放，首輪截止9月30日",
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "preNurseryInfo": "N班學費/報名資料見結構化欄位（教育局概覽2026/27所載2-3歲幼兒服務收費/官網，2026-12-19核實）"
+  },
+  "kindergarten-314684000112": {
+    "preNurseryAge": "2-3歲",
+    "preNurseryTuitionHalfDay": 60000,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAdmissionDate": "2027/28全年接受申請",
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "preNurseryInfo": "N班學費/報名資料見結構化欄位（教育局概覽2026/27所載2-3歲幼兒服務收費/官網，2026-12-19核實）"
+  },
+  "kindergarten-622699000113": {
+    "preNurseryAge": "PN 2-3歲",
+    "preNurseryTuitionHalfDay": 62700,
+    "preNurseryTuitionFullDay": 105050,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAdmissionDate": "全年接受申請",
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "preNurseryInfo": "N班學費/報名資料見結構化欄位（教育局概覽2026/27所載2-3歲幼兒服務收費/官網，2026-12-19核實）"
+  },
+  "kindergarten-325783000112": {
+    "preNurseryAge": "2-3歲",
+    "preNurseryTuitionHalfDay": 53900,
+    "preNurseryTuitionYear": "2025/26",
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "preNurseryInfo": "N班學費/報名資料見結構化欄位（教育局概覽2026/27所載2-3歲幼兒服務收費/官網，2026-12-19核實）"
+  },
+  "kindergarten-565032000112": {
+    "preNurseryAge": "Nursery Junior：2027年8月開課時滿2歲",
+    "preNurseryAdmissionDate": "2027-2028報名由即日起",
+    "minedAt": "2026-12-19",
+    "status": "active",
+    "preNurseryInfo": "N班學費/報名資料見結構化欄位（教育局概覽2026/27所載2-3歲幼兒服務收費/官網，2026-12-19核實）"
+  },
+  "kindergarten-565768000111": {
+    "preNurseryTuitionHalfDay": 38040,
+    "preNurseryTuitionFullDay": 40704,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-566683000113": {
+    "preNurseryTuitionFullDay": 47976,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-523089000113": {
+    "preNurseryTuitionHalfDay": 42000,
+    "preNurseryTuitionFullDay": 78000,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-623580000113": {
+    "preNurseryTuitionHalfDay": 29000,
+    "preNurseryTuitionFullDay": 58500,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-624195000111": {
+    "preNurseryTuitionHalfDay": 17600,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-566012000113": {
+    "preNurseryTuitionFullDay": 50628,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-629030000111": {
+    "preNurseryTuitionFullDay": 63768,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-623598000113": {
+    "preNurseryTuitionFullDay": 41136,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-598089000111": {
+    "preNurseryTuitionHalfDay": 102300,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565784000111": {
+    "preNurseryTuitionHalfDay": 31368,
+    "preNurseryTuitionFullDay": 36888,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-157490000111": {
+    "preNurseryTuitionHalfDay": 32000,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-532835000111": {
+    "preNurseryTuitionHalfDay": 31416,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564265000113": {
+    "preNurseryTuitionFullDay": 49728,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-510726000113": {
+    "preNurseryTuitionHalfDay": 38580,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-609285000111": {
+    "preNurseryTuitionHalfDay": 96800,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-593788000112": {
+    "preNurseryTuitionHalfDay": 80850,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564125000113": {
+    "preNurseryTuitionFullDay": 38232,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563595000113": {
+    "preNurseryTuitionFullDay": 43392,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-621480000112": {
+    "preNurseryTuitionHalfDay": 62400,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-566322000113": {
+    "preNurseryTuitionFullDay": 49584,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-624829000112": {
+    "preNurseryTuitionHalfDay": 81600,
+    "preNurseryTuitionFullDay": 115200,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-620149000113": {
+    "preNurseryTuitionFullDay": 44292,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-623474000113": {
+    "preNurseryTuitionHalfDay": 52416,
+    "preNurseryTuitionFullDay": 90000,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564001000113": {
+    "preNurseryTuitionFullDay": 51996,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-596787000111": {
+    "preNurseryTuitionHalfDay": 46380,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-566349000113": {
+    "preNurseryTuitionFullDay": 49296,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-566330000113": {
+    "preNurseryTuitionFullDay": 52596,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-566314000113": {
+    "preNurseryTuitionFullDay": 50292,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-566306000113": {
+    "preNurseryTuitionFullDay": 45696,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564869000113": {
+    "preNurseryTuitionFullDay": 36600,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563170000113": {
+    "preNurseryTuitionFullDay": 44808,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-158860000113": {
+    "preNurseryTuitionHalfDay": 52720,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-622265000111": {
+    "preNurseryTuitionHalfDay": 74400,
+    "preNurseryTuitionFullDay": 115728,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-519871000212": {
+    "preNurseryTuitionHalfDay": 90200,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-216267000111": {
+    "preNurseryTuitionHalfDay": 84600,
+    "preNurseryTuitionFullDay": 148620,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-622982000111": {
+    "preNurseryTuitionHalfDay": 55000,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-158569000113": {
+    "preNurseryTuitionHalfDay": 36575,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-621986000111": {
+    "preNurseryTuitionHalfDay": 30800,
+    "preNurseryTuitionFullDay": 51700,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-622389000112": {
+    "preNurseryTuitionHalfDay": 73200,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-215767000111": {
+    "preNurseryTuitionHalfDay": 81180,
+    "preNurseryTuitionFullDay": 150260,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564567000113": {
+    "preNurseryTuitionFullDay": 33108,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564575000113": {
+    "preNurseryTuitionFullDay": 29040,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564583000113": {
+    "preNurseryTuitionFullDay": 25236,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564559000113": {
+    "preNurseryTuitionFullDay": 32868,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-562963000113": {
+    "preNurseryTuitionFullDay": 41484,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-602256000112": {
+    "preNurseryTuitionHalfDay": 154200,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-530735000112": {
+    "preNurseryTuitionHalfDay": 35200,
+    "preNurseryTuitionFullDay": 56694,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-556220000112": {
+    "preNurseryTuitionHalfDay": 33900,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564524000113": {
+    "preNurseryTuitionFullDay": 87720,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563099000113": {
+    "preNurseryTuitionFullDay": 42444,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563145000113": {
+    "preNurseryTuitionFullDay": 50136,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563072000113": {
+    "preNurseryTuitionFullDay": 43788,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563064000113": {
+    "preNurseryTuitionFullDay": 44436,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-566535000113": {
+    "preNurseryTuitionFullDay": 46416,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-562955000113": {
+    "preNurseryTuitionFullDay": 46128,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-523364000112": {
+    "preNurseryTuitionHalfDay": 37500,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-325457000111": {
+    "preNurseryTuitionHalfDay": 37090,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-609919000113": {
+    "preNurseryTuitionHalfDay": 64900,
+    "preNurseryTuitionFullDay": 96910,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564010000113": {
+    "preNurseryTuitionFullDay": 44616,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565261000113": {
+    "preNurseryTuitionFullDay": 42600,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565237000113": {
+    "preNurseryTuitionFullDay": 31728,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-572764000111": {
+    "preNurseryTuitionHalfDay": 53988,
+    "preNurseryTuitionFullDay": 73524,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563960000113": {
+    "preNurseryTuitionFullDay": 45396,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-536415000113": {
+    "preNurseryTuitionHalfDay": 38020,
+    "preNurseryTuitionFullDay": 62161,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-540811000113": {
+    "preNurseryTuitionHalfDay": 41514,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-602000000113": {
+    "preNurseryTuitionHalfDay": 75000,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-617849000113": {
+    "preNurseryTuitionFullDay": 96833,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-602329000111": {
+    "preNurseryTuitionHalfDay": 81180,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-599263000112": {
+    "preNurseryTuitionHalfDay": 67800,
+    "preNurseryTuitionFullDay": 108070,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-612189000111": {
+    "preNurseryTuitionHalfDay": 73480,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-575755000111": {
+    "preNurseryTuitionHalfDay": 101750,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-604470000111": {
+    "preNurseryTuitionHalfDay": 79200,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-602000000112": {
+    "preNurseryTuitionHalfDay": 75000,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-573973000112": {
+    "preNurseryTuitionHalfDay": 59628,
+    "preNurseryTuitionFullDay": 98580,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-599999000111": {
+    "preNurseryTuitionHalfDay": 48400,
+    "preNurseryTuitionFullDay": 75603,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-567892000212": {
+    "preNurseryTuitionHalfDay": 37860,
+    "preNurseryTuitionFullDay": 73870,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-587524000111": {
+    "preNurseryTuitionHalfDay": 74600,
+    "preNurseryTuitionFullDay": 109350,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-609528000112": {
+    "preNurseryTuitionHalfDay": 90000,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-601403000112": {
+    "preNurseryTuitionHalfDay": 89958,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-604585000112": {
+    "preNurseryTuitionHalfDay": 66000,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-604291000111": {
+    "preNurseryTuitionHalfDay": 84000,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-605441000112": {
+    "preNurseryTuitionHalfDay": 102000,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-605794000111": {
+    "preNurseryTuitionHalfDay": 124190,
+    "preNurseryTuitionFullDay": 177375,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-607703000111": {
+    "preNurseryTuitionHalfDay": 70950,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-584606000113": {
+    "preNurseryTuitionHalfDay": 100430,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-597538000211": {
+    "preNurseryTuitionHalfDay": 66000,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-601721000112": {
+    "preNurseryTuitionHalfDay": 108680,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-616990000112": {
+    "preNurseryTuitionHalfDay": 102000,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-612782000113": {
+    "preNurseryTuitionHalfDay": 89760,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-615250000111": {
+    "preNurseryTuitionHalfDay": 90000,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-615170000112": {
+    "preNurseryTuitionHalfDay": 76780,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-613681000111": {
+    "preNurseryTuitionHalfDay": 86400,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-614920000113": {
+    "preNurseryTuitionFullDay": 58212,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-613517000111": {
+    "preNurseryTuitionHalfDay": 146355,
+    "preNurseryTuitionFullDay": 223036,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-538132000111": {
+    "preNurseryTuitionHalfDay": 35000,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-157716000112": {
+    "preNurseryTuitionHalfDay": 63600,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-590401000111": {
+    "preNurseryTuitionHalfDay": 69420,
+    "preNurseryTuitionFullDay": 115524,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564338000312": {
+    "preNurseryTuitionFullDay": 65520,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-326003000111": {
+    "preNurseryTuitionHalfDay": 44220,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-601250000111": {
+    "preNurseryTuitionHalfDay": 46800,
+    "preNurseryTuitionFullDay": 92400,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-601497000112": {
+    "preNurseryTuitionHalfDay": 42471,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-592080000113": {
+    "preNurseryTuitionHalfDay": 35208,
+    "preNurseryTuitionFullDay": 62856,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-231592000111": {
+    "preNurseryTuitionHalfDay": 35387,
+    "preNurseryTuitionFullDay": 62788,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-611646000111": {
+    "preNurseryTuitionHalfDay": 78892,
+    "preNurseryTuitionFullDay": 129745,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-158062000111": {
+    "preNurseryTuitionHalfDay": 29315,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-537098000113": {
+    "preNurseryTuitionHalfDay": 30437,
+    "preNurseryTuitionFullDay": 66583,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-325597000113": {
+    "preNurseryTuitionHalfDay": 33600,
+    "preNurseryTuitionFullDay": 45600,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-325937000112": {
+    "preNurseryTuitionHalfDay": 37000,
+    "preNurseryTuitionFullDay": 72120,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-604259000113": {
+    "preNurseryTuitionHalfDay": 50600,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-571490000113": {
+    "preNurseryTuitionHalfDay": 99000,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-231886000212": {
+    "preNurseryTuitionHalfDay": 34639,
+    "preNurseryTuitionFullDay": 65725,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-522678000113": {
+    "preNurseryTuitionHalfDay": 28824,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-159239000112": {
+    "preNurseryTuitionHalfDay": 32000,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-597031000112": {
+    "preNurseryTuitionHalfDay": 66000,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-158852000111": {
+    "preNurseryTuitionHalfDay": 31490,
+    "preNurseryTuitionFullDay": 50450,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-587141000113": {
+    "preNurseryTuitionHalfDay": 33600,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-600334000211": {
+    "preNurseryTuitionHalfDay": 78600,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-541222000111": {
+    "preNurseryTuitionHalfDay": 44770,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-609749000112": {
+    "preNurseryTuitionHalfDay": 76200,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-597716000111": {
+    "preNurseryTuitionHalfDay": 73480,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-595837000111": {
+    "preNurseryTuitionHalfDay": 43770,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-590860000111": {
+    "preNurseryTuitionHalfDay": 53200,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-583421000112": {
+    "preNurseryTuitionHalfDay": 77660,
+    "preNurseryTuitionFullDay": 130680,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-583340000112": {
+    "preNurseryTuitionHalfDay": 70730,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-323896000112": {
+    "preNurseryTuitionHalfDay": 47650,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-533360000212": {
+    "preNurseryTuitionHalfDay": 84600,
+    "preNurseryTuitionFullDay": 148620,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-231240000113": {
+    "preNurseryTuitionHalfDay": 54000,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-560090000113": {
+    "preNurseryTuitionHalfDay": 44580,
+    "preNurseryTuitionFullDay": 67620,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-158771000312": {
+    "preNurseryTuitionHalfDay": 45744,
+    "preNurseryTuitionFullDay": 64356,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-158470000111": {
+    "preNurseryTuitionHalfDay": 43490,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565199000212": {
+    "preNurseryTuitionHalfDay": 78000,
+    "preNurseryTuitionFullDay": 118560,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-215740000111": {
+    "preNurseryTuitionHalfDay": 32600,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-157678000111": {
+    "preNurseryTuitionHalfDay": 36640,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-231185000112": {
+    "preNurseryTuitionHalfDay": 43945,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-559385000111": {
+    "preNurseryTuitionHalfDay": 28400,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-575640000112": {
+    "preNurseryTuitionHalfDay": 45860,
+    "preNurseryTuitionFullDay": 70290,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-133280000111": {
+    "preNurseryTuitionHalfDay": 51370,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-591777000112": {
+    "preNurseryTuitionHalfDay": 73480,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-596116000113": {
+    "preNurseryTuitionFullDay": 47748,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-584517000112": {
+    "preNurseryTuitionHalfDay": 73568,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-597295000113": {
+    "preNurseryTuitionHalfDay": 52580,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-537950000111": {
+    "preNurseryTuitionHalfDay": 44583,
+    "preNurseryTuitionFullDay": 70008,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-567329000112": {
+    "preNurseryTuitionHalfDay": 75240,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-534200000111": {
+    "preNurseryTuitionHalfDay": 90000,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-561207000111": {
+    "preNurseryTuitionHalfDay": 90000,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-533858000112": {
+    "preNurseryTuitionHalfDay": 46000,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-542504000111": {
+    "preNurseryTuitionHalfDay": 158640,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-523933000112": {
+    "preNurseryTuitionHalfDay": 33198,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-325570000113": {
+    "preNurseryTuitionHalfDay": 44616,
+    "preNurseryTuitionFullDay": 50974,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-156949000112": {
+    "preNurseryTuitionHalfDay": 35255,
+    "preNurseryTuitionFullDay": 53559,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-231363000112": {
+    "preNurseryTuitionHalfDay": 66960,
+    "preNurseryTuitionFullDay": 85428,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-582417000113": {
+    "preNurseryTuitionHalfDay": 78000,
+    "preNurseryTuitionFullDay": 118440,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-598623000111": {
+    "preNurseryTuitionHalfDay": 36740,
+    "preNurseryTuitionFullDay": 58927,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564753000212": {
+    "preNurseryTuitionHalfDay": 52620,
+    "preNurseryTuitionFullDay": 93204,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-550892000112": {
+    "preNurseryTuitionHalfDay": 39170,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-534226000112": {
+    "preNurseryTuitionHalfDay": 36130,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-531898000111": {
+    "preNurseryTuitionHalfDay": 36905,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-325180000113": {
+    "preNurseryTuitionFullDay": 78485,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-610534000112": {
+    "preNurseryTuitionHalfDay": 39120,
+    "preNurseryTuitionFullDay": 70620,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-151424000111": {
+    "preNurseryTuitionHalfDay": 37944,
+    "preNurseryTuitionFullDay": 66996,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-157066000111": {
+    "preNurseryTuitionHalfDay": 35200,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-212466000413": {
+    "preNurseryTuitionHalfDay": 81400,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-325546000112": {
+    "preNurseryTuitionHalfDay": 30840,
+    "preNurseryTuitionFullDay": 61790,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-325643000111": {
+    "preNurseryTuitionHalfDay": 23210,
+    "preNurseryTuitionFullDay": 48950,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-231240000111": {
+    "preNurseryTuitionHalfDay": 54000,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-519499000112": {
+    "preNurseryTuitionHalfDay": 31405,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-325163000112": {
+    "preNurseryTuitionHalfDay": 37032,
+    "preNurseryTuitionFullDay": 65016,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-324965000113": {
+    "preNurseryTuitionHalfDay": 62400,
+    "preNurseryTuitionFullDay": 106500,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-231614000112": {
+    "preNurseryTuitionHalfDay": 58850,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-325244000111": {
+    "preNurseryTuitionHalfDay": 40764,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-556246000113": {
+    "preNurseryTuitionHalfDay": 41070,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-325716000111": {
+    "preNurseryTuitionHalfDay": 30833,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-561207000113": {
+    "preNurseryTuitionHalfDay": 90000,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-524441000112": {
+    "preNurseryTuitionHalfDay": 31603,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-552747000111": {
+    "preNurseryTuitionHalfDay": 38920,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-315907000111": {
+    "preNurseryTuitionHalfDay": 45860,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-132730000112": {
+    "preNurseryTuitionHalfDay": 53800,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-323926000111": {
+    "preNurseryTuitionHalfDay": 82200,
+    "preNurseryTuitionFullDay": 111800,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-323683000113": {
+    "preNurseryTuitionHalfDay": 54945,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-524034000211": {
+    "preNurseryTuitionHalfDay": 56290,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-526010000112": {
+    "preNurseryTuitionHalfDay": 88000,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-325589000113": {
+    "preNurseryTuitionHalfDay": 45390,
+    "preNurseryTuitionFullDay": 70378,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-522953000112": {
+    "preNurseryTuitionHalfDay": 69800,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-537578000113": {
+    "preNurseryTuitionHalfDay": 32650,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-554383000111": {
+    "preNurseryTuitionHalfDay": 35387,
+    "preNurseryTuitionFullDay": 62986,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-528366000112": {
+    "preNurseryTuitionHalfDay": 34690,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-325791000113": {
+    "preNurseryTuitionHalfDay": 28292,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-545333000112": {
+    "preNurseryTuitionHalfDay": 38500,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-325880000113": {
+    "preNurseryTuitionHalfDay": 40000,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-516910000113": {
+    "preNurseryTuitionHalfDay": 34490,
+    "preNurseryTuitionFullDay": 59301,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-325899000111": {
+    "preNurseryTuitionHalfDay": 36000,
+    "preNurseryTuitionFullDay": 55680,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-613169000113": {
+    "preNurseryTuitionFullDay": 59592,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-617474000111": {
+    "preNurseryTuitionHalfDay": 90000,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-566179000113": {
+    "preNurseryTuitionHalfDay": 38665,
+    "preNurseryTuitionFullDay": 80355,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563269000113": {
+    "preNurseryTuitionFullDay": 59268,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563307000113": {
+    "preNurseryTuitionFullDay": 51696,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563277000113": {
+    "preNurseryTuitionFullDay": 43536,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565130000111": {
+    "preNurseryTuitionHalfDay": 51700,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563463000111": {
+    "preNurseryTuitionHalfDay": 34764,
+    "preNurseryTuitionFullDay": 45660,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565431000111": {
+    "preNurseryTuitionFullDay": 54780,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565113000111": {
+    "preNurseryTuitionHalfDay": 52481,
+    "preNurseryTuitionFullDay": 81279,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565024000113": {
+    "preNurseryTuitionFullDay": 46692,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-569712000113": {
+    "preNurseryTuitionFullDay": 57720,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-568104000113": {
+    "preNurseryTuitionFullDay": 65004,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563498000111": {
+    "preNurseryTuitionHalfDay": 38748,
+    "preNurseryTuitionFullDay": 39252,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564486000113": {
+    "preNurseryTuitionHalfDay": 29760,
+    "preNurseryTuitionFullDay": 40860,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564834000113": {
+    "preNurseryTuitionFullDay": 46116,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565571000113": {
+    "preNurseryTuitionFullDay": 46332,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565474000113": {
+    "preNurseryTuitionFullDay": 45852,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565970000113": {
+    "preNurseryTuitionFullDay": 45792,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565709000113": {
+    "preNurseryTuitionFullDay": 43368,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565997000113": {
+    "preNurseryTuitionFullDay": 41388,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565830000111": {
+    "preNurseryTuitionHalfDay": 37272,
+    "preNurseryTuitionFullDay": 40356,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-566250000113": {
+    "preNurseryTuitionFullDay": 77928,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-566071000113": {
+    "preNurseryTuitionHalfDay": 36520,
+    "preNurseryTuitionFullDay": 60900,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-566110000113": {
+    "preNurseryTuitionHalfDay": 146355,
+    "preNurseryTuitionFullDay": 223036,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564397000113": {
+    "preNurseryTuitionHalfDay": 30480,
+    "preNurseryTuitionFullDay": 50712,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564800000113": {
+    "preNurseryTuitionFullDay": 52752,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563420000113": {
+    "preNurseryTuitionFullDay": 41160,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563226000113": {
+    "preNurseryTuitionFullDay": 27564,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563536000113": {
+    "preNurseryTuitionFullDay": 48852,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564176000113": {
+    "preNurseryTuitionFullDay": 63492,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563935000113": {
+    "preNurseryTuitionFullDay": 38556,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563285000113": {
+    "preNurseryTuitionFullDay": 54720,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563862000113": {
+    "preNurseryTuitionFullDay": 28788,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564630000113": {
+    "preNurseryTuitionHalfDay": 30540,
+    "preNurseryTuitionFullDay": 53292,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564826000113": {
+    "preNurseryTuitionFullDay": 58428,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563811000113": {
+    "preNurseryTuitionFullDay": 38772,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565679000111": {
+    "preNurseryTuitionHalfDay": 47112,
+    "preNurseryTuitionFullDay": 67860,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564818000113": {
+    "preNurseryTuitionFullDay": 53928,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564842000113": {
+    "preNurseryTuitionFullDay": 52344,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565989000113": {
+    "preNurseryTuitionFullDay": 34488,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565962000113": {
+    "preNurseryTuitionFullDay": 33660,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565369000113": {
+    "preNurseryTuitionFullDay": 59232,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-567027000111": {
+    "preNurseryTuitionHalfDay": 72600,
+    "preNurseryTuitionFullDay": 102312,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-566101000112": {
+    "preNurseryTuitionHalfDay": 49200,
+    "preNurseryTuitionFullDay": 71280,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565946000113": {
+    "preNurseryTuitionFullDay": 31272,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-562904000113": {
+    "preNurseryTuitionFullDay": 45480,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563234000113": {
+    "preNurseryTuitionFullDay": 40716,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-562874000113": {
+    "preNurseryTuitionFullDay": 45972,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563331000113": {
+    "preNurseryTuitionFullDay": 64260,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563447000112": {
+    "preNurseryTuitionFullDay": 72708,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563382000113": {
+    "preNurseryTuitionFullDay": 36012,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563552000113": {
+    "preNurseryTuitionFullDay": 44988,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563609000113": {
+    "preNurseryTuitionFullDay": 30264,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563293000113": {
+    "preNurseryTuitionFullDay": 43800,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563463000113": {
+    "preNurseryTuitionHalfDay": 34764,
+    "preNurseryTuitionFullDay": 45660,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563617000113": {
+    "preNurseryTuitionFullDay": 32724,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563455000113": {
+    "preNurseryTuitionHalfDay": 34164,
+    "preNurseryTuitionFullDay": 38292,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563757000113": {
+    "preNurseryTuitionFullDay": 41316,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563943000113": {
+    "preNurseryTuitionFullDay": 39732,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563625000113": {
+    "preNurseryTuitionFullDay": 37992,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563854000113": {
+    "preNurseryTuitionFullDay": 27048,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563781000113": {
+    "preNurseryTuitionFullDay": 67380,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563790000113": {
+    "preNurseryTuitionFullDay": 33564,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563633000113": {
+    "preNurseryTuitionFullDay": 40320,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563714000113": {
+    "preNurseryTuitionFullDay": 37284,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564060000113": {
+    "preNurseryTuitionFullDay": 63024,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564150000113": {
+    "preNurseryTuitionFullDay": 37800,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564087000113": {
+    "preNurseryTuitionFullDay": 59412,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563927000111": {
+    "preNurseryTuitionFullDay": 48756,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563978000113": {
+    "preNurseryTuitionFullDay": 36384,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563900000113": {
+    "preNurseryTuitionFullDay": 41532,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564230000113": {
+    "preNurseryTuitionFullDay": 41844,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564249000113": {
+    "preNurseryTuitionFullDay": 71772,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564044000113": {
+    "preNurseryTuitionHalfDay": 36410,
+    "preNurseryTuitionFullDay": 56089,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564320000113": {
+    "preNurseryTuitionFullDay": 38772,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564478000113": {
+    "preNurseryTuitionFullDay": 40452,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564443000113": {
+    "preNurseryTuitionFullDay": 59520,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564389000113": {
+    "preNurseryTuitionFullDay": 52308,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564370000113": {
+    "preNurseryTuitionFullDay": 40920,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564303000113": {
+    "preNurseryTuitionFullDay": 49920,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564516000113": {
+    "preNurseryTuitionFullDay": 42384,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564222000113": {
+    "preNurseryTuitionFullDay": 47400,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564257000113": {
+    "preNurseryTuitionFullDay": 41952,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564745000113": {
+    "preNurseryTuitionHalfDay": 36204,
+    "preNurseryTuitionFullDay": 52596,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564451000113": {
+    "preNurseryTuitionFullDay": 45372,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565091000113": {
+    "preNurseryTuitionFullDay": 33132,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564281000113": {
+    "preNurseryTuitionFullDay": 63108,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565059000113": {
+    "preNurseryTuitionFullDay": 41304,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564702000113": {
+    "preNurseryTuitionFullDay": 54876,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564907000113": {
+    "preNurseryTuitionFullDay": 44220,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564664000113": {
+    "preNurseryTuitionFullDay": 65796,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564656000113": {
+    "preNurseryTuitionFullDay": 54888,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564931000113": {
+    "preNurseryTuitionFullDay": 37764,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565016000113": {
+    "preNurseryTuitionFullDay": 48168,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564923000113": {
+    "preNurseryTuitionFullDay": 51120,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564729000113": {
+    "preNurseryTuitionFullDay": 52608,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565210000113": {
+    "preNurseryTuitionFullDay": 36264,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564893000113": {
+    "preNurseryTuitionFullDay": 46500,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565229000113": {
+    "preNurseryTuitionFullDay": 33528,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565300000113": {
+    "preNurseryTuitionFullDay": 31812,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565202000113": {
+    "preNurseryTuitionFullDay": 37776,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565288000113": {
+    "preNurseryTuitionFullDay": 42492,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565008000113": {
+    "preNurseryTuitionFullDay": 67416,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565458000113": {
+    "preNurseryTuitionHalfDay": 31380,
+    "preNurseryTuitionFullDay": 48192,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565067000113": {
+    "preNurseryTuitionFullDay": 48804,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565296000113": {
+    "preNurseryTuitionFullDay": 41484,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565563000113": {
+    "preNurseryTuitionFullDay": 51972,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565911000113": {
+    "preNurseryTuitionFullDay": 25272,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565890000113": {
+    "preNurseryTuitionHalfDay": 28560,
+    "preNurseryTuitionFullDay": 35352,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565504000113": {
+    "preNurseryTuitionFullDay": 46656,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565814000113": {
+    "preNurseryTuitionFullDay": 41832,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565857000113": {
+    "preNurseryTuitionFullDay": 58164,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-566128000111": {
+    "preNurseryTuitionHalfDay": 146355,
+    "preNurseryTuitionFullDay": 223036,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565865000113": {
+    "preNurseryTuitionFullDay": 58836,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565873000113": {
+    "preNurseryTuitionFullDay": 39192,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565849000113": {
+    "preNurseryTuitionFullDay": 59040,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-566152000112": {
+    "preNurseryTuitionHalfDay": 23472,
+    "preNurseryTuitionFullDay": 21972,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-566047000113": {
+    "preNurseryTuitionFullDay": 40296,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-566160000113": {
+    "preNurseryTuitionFullDay": 46488,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-566675000113": {
+    "preNurseryTuitionFullDay": 36456,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-567108000112": {
+    "preNurseryTuitionHalfDay": 82200,
+    "preNurseryTuitionFullDay": 110304,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-567116000112": {
+    "preNurseryTuitionHalfDay": 82200,
+    "preNurseryTuitionFullDay": 110304,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-566292000113": {
+    "preNurseryTuitionFullDay": 44208,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-566969000113": {
+    "preNurseryTuitionFullDay": 57048,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-566950000113": {
+    "preNurseryTuitionFullDay": 76908,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563897000113": {
+    "preNurseryTuitionFullDay": 51096,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564273000113": {
+    "preNurseryTuitionFullDay": 63480,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-566705000113": {
+    "preNurseryTuitionFullDay": 58128,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-566420000113": {
+    "preNurseryTuitionHalfDay": 33048,
+    "preNurseryTuitionFullDay": 65268,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-566039000113": {
+    "preNurseryTuitionFullDay": 37872,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563889000113": {
+    "preNurseryTuitionFullDay": 39912,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565733000111": {
+    "preNurseryTuitionHalfDay": 30420,
+    "preNurseryTuitionFullDay": 34356,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-566748000113": {
+    "preNurseryTuitionFullDay": 53592,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565750000113": {
+    "preNurseryTuitionHalfDay": 36996,
+    "preNurseryTuitionFullDay": 42072,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563560000113": {
+    "preNurseryTuitionFullDay": 45336,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565695000113": {
+    "preNurseryTuitionFullDay": 35832,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565741000113": {
+    "preNurseryTuitionHalfDay": 29076,
+    "preNurseryTuitionFullDay": 34776,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564508000113": {
+    "preNurseryTuitionFullDay": 41988,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565644000113": {
+    "preNurseryTuitionFullDay": 39156,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-567140000111": {
+    "preNurseryTuitionHalfDay": 134728,
+    "preNurseryTuitionFullDay": 216425,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564346000113": {
+    "preNurseryTuitionFullDay": 72972,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563404000113": {
+    "preNurseryTuitionFullDay": 41196,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563374000113": {
+    "preNurseryTuitionFullDay": 31332,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563412000113": {
+    "preNurseryTuitionFullDay": 47976,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563773000113": {
+    "preNurseryTuitionFullDay": 42036,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564095000113": {
+    "preNurseryTuitionFullDay": 46176,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565806000113": {
+    "preNurseryTuitionFullDay": 51492,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564133000113": {
+    "preNurseryTuitionFullDay": 41652,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564710000113": {
+    "preNurseryTuitionFullDay": 40644,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-566578000113": {
+    "preNurseryTuitionFullDay": 53604,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565717000111": {
+    "preNurseryTuitionHalfDay": 30144,
+    "preNurseryTuitionFullDay": 34356,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-566926000113": {
+    "preNurseryTuitionFullDay": 55620,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-566004000113": {
+    "preNurseryTuitionFullDay": 36696,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-566241000113": {
+    "preNurseryTuitionHalfDay": 71280,
+    "preNurseryTuitionFullDay": 102795,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563480000113": {
+    "preNurseryTuitionFullDay": 43440,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-566780000113": {
+    "preNurseryTuitionFullDay": 39528,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563340000113": {
+    "preNurseryTuitionFullDay": 37620,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563730000113": {
+    "preNurseryTuitionFullDay": 40620,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563471000113": {
+    "preNurseryTuitionFullDay": 51048,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-566942000111": {
+    "preNurseryTuitionHalfDay": 143385,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565326000113": {
+    "preNurseryTuitionFullDay": 40500,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-566934000111": {
+    "preNurseryTuitionHalfDay": 63960,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565270000113": {
+    "preNurseryTuitionFullDay": 41856,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-566691000113": {
+    "preNurseryTuitionFullDay": 38568,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-566411000113": {
+    "preNurseryTuitionFullDay": 30252,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565466000111": {
+    "preNurseryTuitionHalfDay": 104760,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-564400000113": {
+    "preNurseryTuitionFullDay": 43968,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563390000113": {
+    "preNurseryTuitionFullDay": 45876,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563323000113": {
+    "preNurseryTuitionFullDay": 63576,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563188000113": {
+    "preNurseryTuitionFullDay": 104687,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-566977000111": {
+    "preNurseryTuitionHalfDay": 75240,
+    "preNurseryTuitionFullDay": 119130,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-566560000113": {
+    "preNurseryTuitionFullDay": 58176,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-566586000113": {
+    "preNurseryTuitionFullDay": 47880,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565903000111": {
+    "preNurseryTuitionHalfDay": 42000,
+    "preNurseryTuitionFullDay": 46020,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563153000113": {
+    "preNurseryTuitionFullDay": 41436,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563102000113": {
+    "preNurseryTuitionFullDay": 46056,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-562866000113": {
+    "preNurseryTuitionFullDay": 45888,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563129000113": {
+    "preNurseryTuitionFullDay": 49080,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563110000113": {
+    "preNurseryTuitionFullDay": 44040,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563161000113": {
+    "preNurseryTuitionFullDay": 66444,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563080000113": {
+    "preNurseryTuitionFullDay": 44148,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-562947000113": {
+    "preNurseryTuitionFullDay": 48336,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-562939000113": {
+    "preNurseryTuitionFullDay": 45756,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565725000111": {
+    "preNurseryTuitionHalfDay": 30480,
+    "preNurseryTuitionFullDay": 47928,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-566187000113": {
+    "preNurseryTuitionHalfDay": 52580,
+    "preNurseryTuitionFullDay": 80960,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-566390000113": {
+    "preNurseryTuitionFullDay": 48960,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-566373000113": {
+    "preNurseryTuitionFullDay": 54396,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-575011000113": {
+    "preNurseryTuitionFullDay": 54936,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-566381000113": {
+    "preNurseryTuitionFullDay": 46116,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-565520000113": {
+    "preNurseryTuitionFullDay": 55884,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563846000113": {
+    "preNurseryTuitionFullDay": 47640,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563838000113": {
+    "preNurseryTuitionFullDay": 28380,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
+  },
+  "kindergarten-563510000113": {
+    "preNurseryTuitionFullDay": 37476,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAge": "2-3歲",
+    "preNurseryInfo": "N班學費：教育局幼稚園概覽2026/27所載2-3歲幼兒服務全年收費（2025年9月資料）",
+    "minedAt": "2026-12-19",
+    "status": "active"
   }
 }

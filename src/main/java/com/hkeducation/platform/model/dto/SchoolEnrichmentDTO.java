@@ -55,6 +55,7 @@ import java.util.List;
  * @param preNurseryQuota N 班名額（如半日 48 個；在讀人數不作名額）
  * @param campusArea 校舍佔地面積（家校會概覽）
  * @param preNurseryAdmissionDate N 班報名日期／時段（含學年）
+ * @param preNurseryTuitionMonthly N 班月費短文字（官網只列月費，不乘算）
  * @param genericFields 通用數據欄位名清單（如教育局通用日程／容量班數，非校本數據；前端須標示）
  * @author hk-education-platform team
  */
@@ -109,5 +110,6 @@ public record SchoolEnrichmentDTO(
         String preNurseryQuota,
         String campusArea,
         String preNurseryAdmissionDate,
-        List<String> genericFields) {
+        List<String> genericFields,
+        String preNurseryTuitionMonthly) {
 }
