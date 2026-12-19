@@ -87,6 +87,27 @@ class OfficialProfileCoverageTest {
         assertNull(EnrichmentStore.mergeProfiles(null, null));
     }
 
+    @Test
+    void genericFieldsMarkedAndSeedOverrideRemovesMark() throws Exception {
+        String csv = "區域,學校名稱,小一學校網,學校電話,學校類別1,本學年小一班數\n"
+                + "沙田區,示範小學,91,26000001,資助,4\n";
+        SchoolEnrichmentVO official = new PrimaryProfileParser()
+                .parse(new ByteArrayInputStream(csv.getBytes(StandardCharsets.UTF_8)))
+                .get(0).getOfficialProfile();
+        // 通用日程／班數／通用要求須標 genericFields
+        assertTrue(official.genericFields().contains("admissionDeadline"));
+        assertTrue(official.genericFields().contains("admissionQuota"));
+        assertTrue(official.genericFields().contains("admissionRequirements"));
+        // 種子校本截止覆蓋後除標；未覆蓋的名額保留通用標記
+        java.util.Map<String, Object> deepMap = ProfileSupport.collector();
+        ProfileSupport.put(deepMap, "admissionDeadline", "校本截止 2026-10-31（校方公布）");
+        SchoolEnrichmentVO merged = EnrichmentStore.mergeProfiles(
+                official, ProfileSupport.build(deepMap));
+        assertTrue(merged.admissionDeadline().contains("校本截止"));
+        assertTrue(!merged.genericFields().contains("admissionDeadline"));
+        assertTrue(merged.genericFields().contains("admissionQuota"));
+    }
+
     private java.util.Map<String, Object> profileWithPhoneAndEmail() {
         java.util.Map<String, Object> map = ProfileSupport.collector();
         ProfileSupport.put(map, "phone", "26000000");

@@ -141,7 +141,7 @@ public class SecondaryProfileParser implements DataParserStrategy {
     private void fillAdmissionAndStats(Map<String, Object> profile, Map<String, String> row) {
         String s1Classes = CsvSupport.blankToNull(row.get("本學年中一班數"));
         if (s1Classes != null) {
-            ProfileSupport.put(profile, "admissionQuota",
+            ProfileSupport.putGeneric(profile, "admissionQuota",
                     "本學年中一共 " + s1Classes + " 班（家校會中學概覽 2025/26）；"
                             + "中一學額以教育局派位公布為準");
         }
@@ -178,12 +178,12 @@ public class SecondaryProfileParser implements DataParserStrategy {
         ProfileSupport.put(profile, "facilities", row.get("學校設施"));
         String type = CsvSupport.blankToNull(row.get("學校類別"));
         if (TYPE_AIDED.equals(type) || TYPE_GOVERNMENT.equals(type) || TYPE_CAPUT.equals(type)) {
-            ProfileSupport.put(profile, "admissionDeadline",
+            ProfileSupport.putGeneric(profile, "admissionDeadline",
                     "2027/28 中一自行分配學位申請：2027 年 1 月 4 至 18 日；"
                             + "統一派位選校 2027 年 4 月上旬至 5 月上旬；"
                             + "結果 2027 年 7 月 6 日公布（教育局公布）");
             if (ProfileSupport.clean(row.get(S1_ADMISSION_FIELD)) == null) {
-                ProfileSupport.put(profile, "admissionRequirements",
+                ProfileSupport.putGeneric(profile, "admissionRequirements",
                         "經教育局中學學位分配辦法：自行分配學位由學校按校本準則甄選、"
                                 + "統一派位按校網選校（教育局）");
             }

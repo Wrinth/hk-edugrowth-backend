@@ -110,13 +110,29 @@ public class EnrichmentStore {
                     SchoolEnrichmentVO.class.getRecordComponents();
             Class<?>[] types = new Class<?>[components.length];
             Object[] args = new Object[components.length];
+            java.util.Set<String> officialGeneric = official.genericFields() == null
+                    ? java.util.Set.of() : new java.util.HashSet<>(official.genericFields());
+            java.util.Set<String> deepGeneric = deep.genericFields() == null
+                    ? java.util.Set.of() : new java.util.HashSet<>(deep.genericFields());
+            java.util.List<String> mergedGeneric = new java.util.ArrayList<>();
             for (int i = 0; i < components.length; i++) {
                 types[i] = components[i].getType();
+                String name = components[i].getName();
                 Object deepValue = components[i].getAccessor().invoke(deep);
                 boolean empty = deepValue == null
                         || (deepValue instanceof java.util.Collection<?> collection
                         && collection.isEmpty());
                 args[i] = empty ? components[i].getAccessor().invoke(official) : deepValue;
+                // 通用標記跟顯示值走：種子校本值覆蓋即除標，種子本身標通用則保留
+                if (!"genericFields".equals(name) && args[i] != null
+                        && (empty ? officialGeneric.contains(name) : deepGeneric.contains(name))) {
+                    mergedGeneric.add(name);
+                }
+            }
+            for (int i = 0; i < components.length; i++) {
+                if ("genericFields".equals(components[i].getName())) {
+                    args[i] = mergedGeneric.isEmpty() ? null : mergedGeneric;
+                }
             }
             return SchoolEnrichmentVO.class.getDeclaredConstructor(types).newInstance(args);
         } catch (ReflectiveOperationException exception) {
@@ -182,7 +198,8 @@ public class EnrichmentStore {
                     pick(item.preNurseryTuitionYear(), old == null ? null : old.preNurseryTuitionYear()),
                     pick(item.preNurseryQuota(), old == null ? null : old.preNurseryQuota()),
                     pick(item.campusArea(), old == null ? null : old.campusArea()),
-                    pick(item.preNurseryAdmissionDate(), old == null ? null : old.preNurseryAdmissionDate())));
+                    pick(item.preNurseryAdmissionDate(), old == null ? null : old.preNurseryAdmissionDate()),
+                    pick(item.genericFields(), old == null ? null : old.genericFields())));
         }
         persist(Path.of(properties.getDataSync().getSchoolEnrichmentPath()), schools);
         return items.size();

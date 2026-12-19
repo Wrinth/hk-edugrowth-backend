@@ -100,7 +100,7 @@ public class PrimaryProfileParser implements DataParserStrategy {
         }
         String p1Classes = CsvSupport.blankToNull(row.get("本學年小一班數"));
         if (p1Classes != null) {
-            ProfileSupport.put(profile, "admissionQuota",
+            ProfileSupport.putGeneric(profile, "admissionQuota",
                     "本學年小一共 " + p1Classes + " 班（家校會小學概覽 2025）；"
                             + "小一學額以教育局派位公布為準");
         }
@@ -129,11 +129,11 @@ public class PrimaryProfileParser implements DataParserStrategy {
         ProfileSupport.put(profile, "lunchInfo", row.get("午膳安排"));
         String type = CsvSupport.blankToNull(row.get("學校類別1"));
         if (TYPE_AIDED.equals(type) || TYPE_GOVERNMENT.equals(type)) {
-            ProfileSupport.put(profile, "admissionDeadline",
+            ProfileSupport.putGeneric(profile, "admissionDeadline",
                     "2027/28 小一入學統籌辦法：自行分配學位申請 2026 年 9 月 17 至 25 日（電子平台）"
                             + "／9 月 21 至 25 日（紙本）；統一派位選校 2027 年 1 月 18 至 24 日"
                             + "（教育局公布）");
-            ProfileSupport.put(profile, "admissionRequirements",
+            ProfileSupport.putGeneric(profile, "admissionRequirements",
                     "經教育局小一入學統籌辦法：自行分配學位按計分準則、統一派位按校網選校（教育局）");
         }
         return ProfileSupport.build(profile);
