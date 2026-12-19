@@ -37,7 +37,12 @@
     "admissionQuota": "2027/28 PN計劃招收共208人：三語班上午78、下午78，英普班上午26、下午26（可調整，校方資料）",
     "admissionRequirements": "PN收2024年9月1日至2025年8月31日出生（入學時2歲至2歲11個月）；所有申請人獲親子接見（2027年1月15至16日，幼兒小組約15-20分鐘，須理解中文或英文其中一種口頭指示）；英普班幼兒日常母語須為英語或普通話",
     "tuitionYear": "2026/27",
-    "preNurseryInfo": "PN收2歲至2歲11個月，2026/27全年學費HK$104,830（分11期）；2027/28計劃名額208人（見admissionQuota）"
+    "preNurseryInfo": "PN收2歲至2歲11個月，2026/27全年學費HK$104,830（分11期）；2027/28計劃名額208人（見admissionQuota）",
+    "preNurseryAge": "2歲至2歲11個月",
+    "preNurseryTuitionHalfDay": 104830,
+    "preNurseryTuitionYear": "2026/27",
+    "preNurseryQuota": "2027/28 PN計劃招收208人（三語上午78、下午78；英普上午26、下午26，可調整）",
+    "preNurseryAdmissionDate": "2027/28 PN網上申請：2026年9月14日上午10時至11月30日下午5時"
   },
   "kindergarten-565938000212": {
     "officialWebsite": "http://www.braemarhillnurseryschool.edu.hk",
@@ -75,7 +80,12 @@
     "admissionQuota": "課室總容額448人（概覽口徑，非當屆招生名額；校方未公開PN/K1每屆名額）",
     "admissionRequirements": "以書信向校務處索取初步申請表，須提供幼兒姓名、出生日期、香港住宅地址及聯絡資料（校方招生頁，第三方整理）",
     "tuitionYear": "2026/27",
-    "preNurseryInfo": "設PN（2歲班），概覽收錄84人（2025年9月在讀，非名額）；PN學費未公開，K1-K3半日全年HK$138,600（2026/27）"
+    "preNurseryInfo": "設PN（2歲班），概覽收錄84人（2025年9月在讀，非名額）；PN學費未公開，K1-K3半日全年HK$138,600（2026/27）",
+    "preNurseryAge": "2歲班（2-3歲）",
+    "preNurseryTuitionHalfDay": 135000,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryQuota": "2-3歲學額84個（教育局概覽2026/27，第三方整理；非空缺）",
+    "preNurseryAdmissionDate": "全年接受申請（教育局幼稚園概覽2026/27，全校口徑）"
   },
   "kindergarten-215120000111": {
     "officialWebsite": "http://www.stcatherines.edu.hk",
@@ -111,7 +121,8 @@
     "facilities": "註冊課室36間，設戶外及室內遊戲場地、音樂室（教育局幼稚園概覽2026/27）。",
     "admissionDeadline": "2027/28 K1網上申請2026年8月28日上午10時至9月8日下午5時截止（校方收生頁，現有admissionInfo已載）",
     "admissionRequirements": "K1收2023年9月1日至2024年12月31日出生兒童；成功報名者獲面見（2026年11月2或3日，一位家長陪同；英普班另有普通話面見）",
-    "tuitionYear": "2026/27"
+    "tuitionYear": "2026/27",
+    "preNurseryInfo": "不設PN/N班：九龍塘校舍只收K1-K3（3-6歲）；2-3歲PN在紅磡海濱南岸，屬另一登記學校（586625），其PN資料已另行收錄，不併入本校"
   },
   "kindergarten-210196000111": {
     "officialWebsite": "http://www.cckg.edu.hk/",
@@ -151,7 +162,8 @@
     "throughTrainInfo": "無一條龍/直屬保證；校方明言入讀不保證升讀任何特定小學。",
     "admissionDeadline": "2027年9月入學（K2/K3）申請表於2026年9月1日至10月31日下載及郵寄提交，逾期不受理（校方公布，現有admissionInfo已載）",
     "admissionRequirements": "不設K1/PN，只收K2/K3；2027年入讀K2須2022年12月至2023年12月出生；合資格申請人獲面試安排，預計2027年1月舉行",
-    "tuitionYear": "2026/27"
+    "tuitionYear": "2026/27",
+    "preNurseryInfo": "不設PN/N班，亦不設K1：只設K2及K3上午班"
   },
   "primary-512591000123": {
     "officialWebsite": "http://www.la-salle.edu.hk",
@@ -853,7 +865,12 @@
     "admissionDeadline": "全年滾動收生（教育局幼稚園概覽2026；現有admissionInfo）",
     "admissionRequirements": "申請人須經入學評估及與校長面試；猶太社群家庭獲優先考慮，其餘學位視空缺而定（現有admissionInfo）",
     "tuitionYear": "2025/26",
-    "preNurseryInfo": "早期學習中心設Ganeynu/學前班（2-3歲）；2026/27早期幼兒全年學費約HK$88,700、Nursery及Pre-K約HK$119,700（第三方整理校方收費，待校方確認）"
+    "preNurseryInfo": "早期學習中心設Ganeynu/學前班（2-3歲）；2026/27早期幼兒全年學費約HK$88,700、Nursery及Pre-K約HK$119,700（第三方整理校方收費，待校方確認）",
+    "preNurseryAge": "2-3歲（Ganeynu/學前班）",
+    "preNurseryTuitionHalfDay": 88700,
+    "preNurseryTuitionYear": "2026/27",
+    "preNurseryQuota": "2-3歲學額24個（教育局概覽2026/27，第三方整理；附設幼兒中心名額37個屬另一口徑）",
+    "preNurseryAdmissionDate": "全年滾動收生（教育局幼稚園概覽2026，全校口徑）"
   },
   "kindergarten-566080000112": {
     "officialWebsite": "http://citykidshk.org",
@@ -893,7 +910,10 @@
     "admissionQuota": "核准容額96人（非當屆招生名額）；學額有限，未獲取錄列輪候名單（官網）",
     "admissionRequirements": "招收2.8-5歲幼兒；網上申請後參加學校導覽，校方處理後聯絡家長；申請按收到次序評估（官網）",
     "email": "admin@citykidshk.org",
-    "preNurseryInfo": "設2-3歲幼兒服務，附設幼兒中心半日名額48個；學前班招收2.8歲起幼兒，2026/27全年學費HK$56,650（分11期，官網）"
+    "preNurseryInfo": "設2-3歲幼兒服務，附設幼兒中心半日名額48個；學前班招收2.8歲起幼兒，2026/27全年學費HK$56,650（分11期，官網）",
+    "preNurseryAge": "2-3歲幼兒服務；學前班2.8歲起",
+    "preNurseryQuota": "附設幼兒中心半日名額48個",
+    "preNurseryAdmissionDate": "全年接受申請，主要入學期為8月（官網；admissionInfo另作9月，待校方確認）"
   },
   "kindergarten-611484000112": {
     "officialWebsite": "https://www.guidepostmontessori.com/locations/kennedy-town-hk",
@@ -935,7 +955,12 @@
     "admissionRequirements": "不設入學評估，學位視校舍空缺及輪候情況而定（現有admissionInfo）",
     "openDayDate": "2026年9月5日（星期六）開放日，上午9:00-10:15及10:45-12:00（校方收生頁，第三方核對）",
     "tuitionYear": "2026/27",
-    "preNurseryInfo": "設Toddler班2-3歲：堅尼地城校上午每月HK$10,200、下午每月HK$9,000（官網收費頁）；附設幼兒中心半日全年HK$114,000、名額56個（2025/26收費證明書）"
+    "preNurseryInfo": "設Toddler班2-3歲：堅尼地城校上午每月HK$10,200、下午每月HK$9,000（官網收費頁）；附設幼兒中心半日全年HK$114,000、名額56個（2025/26收費證明書）",
+    "preNurseryAge": "2-3歲（Toddler班）",
+    "preNurseryTuitionHalfDay": 114000,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryQuota": "2-3歲學額16個（教育局概覽2026/27）；附設幼兒中心半日名額56個（另一口徑）",
+    "preNurseryAdmissionDate": "全年滾動收生（2026/27概覽，全校口徑）"
   },
   "kindergarten-594725000111": {
     "officialWebsite": "https://guidepost.hk/locations/mid-levels",
@@ -977,7 +1002,12 @@
     "admissionRequirements": "Children's House收3-6歲；先預約校園參觀，校方按開始日期及學位推薦課程",
     "openDayDate": "2026年9月5日開放日（全港Guidepost校舍，兩節：上午9:00-10:15及10:45-12:00）",
     "tuitionYear": "2026/27",
-    "preNurseryInfo": "設Toddler課程收2-3歲；附設幼兒中心半日年費HK$79,320（教育局2024/25收費證明書口徑，最新收費須向校方確認）"
+    "preNurseryInfo": "設Toddler課程收2-3歲；附設幼兒中心半日年費HK$79,320（教育局2024/25收費證明書口徑，最新收費須向校方確認）",
+    "preNurseryAge": "2-3歲（Toddler課程）",
+    "preNurseryTuitionHalfDay": 79320,
+    "preNurseryTuitionYear": "2024/25",
+    "preNurseryQuota": "2-3歲學額41個（教育局概覽2026/27，第三方整理；非空缺）",
+    "preNurseryAdmissionDate": "全年接受申請，滾動收生（教育局概覽2026，全校口徑）"
   },
   "kindergarten-545589000112": {
     "officialWebsite": "http://www.highgatehouse.edu.hk",
@@ -1021,7 +1051,12 @@
     "admissionQuota": "核准容額58人（非當屆招生名額）；附設2-3歲幼兒中心名額50個",
     "admissionRequirements": "先聯絡校務處安排校園參觀或參加定期開放日，再於網上填交報名表，獲取錄後繳費留位（官網）",
     "tuitionYear": "2026/27",
-    "preNurseryInfo": "設Nursery（2-4歲）及2-3歲幼兒服務（概覽收錄11人）；幼兒中心半日全年HK$168,000、名額50個（2025/26收費證明書）"
+    "preNurseryInfo": "設Nursery（2-4歲）及2-3歲幼兒服務（概覽收錄11人）；幼兒中心半日全年HK$168,000、名額50個（2025/26收費證明書）",
+    "preNurseryAge": "2-3歲幼兒服務（另設Nursery 2-4歲）",
+    "preNurseryTuitionHalfDay": 168000,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryQuota": "附設2-3歲幼兒中心名額50個",
+    "preNurseryAdmissionDate": "全年滾動收生（官網，全校口徑）"
   },
   "kindergarten-614904000112": {
     "officialWebsite": "https://hkkidsacademy.edu.hk/les-petits-lascars",
@@ -1060,7 +1095,9 @@
     "teacherQualificationStats": "學位67%、幼兒教育證書或以上100%、合格幼稚園教師0%（校長及教學人員口徑，教育局幼稚園概覽2026）",
     "admissionDeadline": "全年接受申請（教育局幼稚園概覽2026/27：2027/28申請全年接受）",
     "admissionRequirements": "招收9個月至6歲兒童，法語/雙語/三語班；家長可隨時查詢及安排參觀（校方官網）",
-    "preNurseryInfo": "設學前班（2-3歲）及9-24個月嬰幼兒班（校方官網現行課程資料）；學費未公開，須向校方查詢"
+    "preNurseryInfo": "設學前班（2-3歲）及9-24個月嬰幼兒班（校方官網現行課程資料）；學費未公開，須向校方查詢",
+    "preNurseryAge": "2-3歲學前班（另設9-24個月嬰幼兒班）",
+    "preNurseryAdmissionDate": "全年接受申請（教育局幼稚園概覽2026/27：2027/28申請全年接受，全校口徑）"
   },
   "kindergarten-215724000112": {
     "officialWebsite": "https://smallworld.edu.hk",
@@ -1101,7 +1138,8 @@
     "admissionDeadline": "滾動收生，全年接受申請，不按遞交日期排序，學位不足時列入輪候名單（校方收生頁，現有admissionInfo已載）",
     "admissionRequirements": "收2歲8個月至6歲；流程包括校園參觀、網上申請及遊戲形式面試",
     "openDayDate": "2026年10月10日上午9時至中午12時開放日（校方公布）",
-    "tuitionYear": "2026/27"
+    "tuitionYear": "2026/27",
+    "preNurseryInfo": "不設PN/N班（2-3歲幼兒服務）：Junior Kindergarten（K1）收2歲8個月起幼兒，收費證明書「Nursery」指K1幼兒班，非PN"
   },
   "kindergarten-607215000111": {
     "officialWebsite": "http://www.wilderness.asia",
@@ -1139,7 +1177,8 @@
     "teacherQualificationStats": "學位100%、幼兒教育證書或以上80%、合格幼稚園教師0%（校長及教學人員口徑，教育局幼稚園概覽2026）",
     "admissionDeadline": "全年接受申請（教育局幼稚園概覽2026，現有admissionInfo）",
     "admissionRequirements": "K1收3-4歲；申請須交出生證明、護照/簽證及付款證明，報名費HK$40（校方收生頁）；家長可預約參觀及免費試堂",
-    "tuitionYear": "2024/25"
+    "tuitionYear": "2024/25",
+    "preNurseryInfo": "不設PN/N班（2-3歲幼兒服務）：只設K1-K3，K1收3-4歲"
   },
   "kindergarten-565440000113": {
     "officialWebsite": "http://www.ychfkf.org.hk",
@@ -1180,7 +1219,12 @@
     "admissionDeadline": "全年接受申請（教育局幼稚園概覽2026；現有admissionInfo）",
     "admissionQuota": "課室總容額72人（概覽口徑，非當屆招生名額）；2-3歲服務學額17個（概覽2026/27）",
     "tuitionYear": "2026/27",
-    "preNurseryInfo": "提供2-3歲幼兒服務（概覽收錄17人），全日全年HK$58,428（概覽2026/27表列）"
+    "preNurseryInfo": "提供2-3歲幼兒服務（概覽收錄17人），全日全年HK$58,428（概覽2026/27表列）",
+    "preNurseryAge": "2-3歲",
+    "preNurseryTuitionFullDay": 58428,
+    "preNurseryTuitionYear": "2026/27",
+    "preNurseryQuota": "2-3歲服務學額17個（概覽2026/27）",
+    "preNurseryAdmissionDate": "全年接受申請（教育局幼稚園概覽2026，全校口徑）"
   },
   "kindergarten-563439000113": {
     "officialWebsite": "http://www.ychkclkg.edu.hk",
@@ -1224,7 +1268,9 @@
     "admissionRequirements": "N班面試2026年11月12日、K1面試2026年11月12至13日；參加幼稚園教育計劃，K1須持幼稚園入學註冊證於統一註冊日註冊（校方網站抽取）",
     "openDayDate": "2026年11月7日（星期六）N班及K1開放日（校方網站抽取）；另2026年9月19日中秋開放活動（教育局概覽開放日頁）",
     "tuitionYear": "2026/27",
-    "preNurseryInfo": "設幼兒中心N班（2-3歲，概覽收錄12人）；N班學費未核實，K1-K3全日扣減資助後全年HK$11,736（2026/27）"
+    "preNurseryInfo": "設幼兒中心N班（2-3歲，概覽收錄12人）；N班學費未核實，K1-K3全日扣減資助後全年HK$11,736（2026/27）",
+    "preNurseryAge": "2-3歲（幼兒中心N班）",
+    "preNurseryAdmissionDate": "2027/28 N班及K1申請：2026年11月1日至11月12日"
   },
   "kindergarten-214248000112": {
     "annualTuitionFee": "參加幼稚園教育計劃；半日班扣減政府資助後免費，全日班每年HK$11,850另膳食費HK$8,100（教育局收費證明書，2026年9月1日起生效）",
@@ -1264,7 +1310,9 @@
     "admissionDeadline": "2027/28學年申請2026年8月1日至10月31日；10月31日後遞交列入候補名單（校方收生頁）",
     "admissionRequirements": "3歲班只接受入學時年滿2歲8個月幼兒；面試於2026年11至12月進行，家長陪同；須申請2027/28註冊證，2027年1月7至9日統一註冊",
     "tuitionYear": "2026/27",
-    "preNurseryInfo": "設2歲班，只接受入學時年滿2歲幼兒申請；幼兒園面試於2026年11月至2027年3月進行（學費未核實）"
+    "preNurseryInfo": "設2歲班，只接受入學時年滿2歲幼兒申請；幼兒園面試於2026年11月至2027年3月進行（學費未核實）",
+    "preNurseryAge": "入學時年滿2歲（2歲班）",
+    "preNurseryAdmissionDate": "2027/28學年申請：2026年8月1日至10月31日；逾期列候補名單"
   },
   "kindergarten-215929000212": {
     "annualTuitionFee": "公開資料顯示參加幼稚園教育計劃，半日免費、全日每年約HK$11,275（2023/24教育局收費證明書經第三方整理，最新收費待向學校核實）",
@@ -1288,7 +1336,11 @@
     "admissionRequirements": "營運及收生狀況待核實：第三方指已於2025年停辦，教育局2026/27概覽未見此校，報名前須向學校或教育局確認（現有admissionInfo）",
     "tuitionYear": "2023/24",
     "email": "cherishkg@biznetvigator.com",
-    "preNurseryInfo": "曾提供2-3歲幼兒服務（收錄14人），半日全年HK$49,181、全日HK$65,131（2024/25概覽口徑）；現況待核實"
+    "preNurseryInfo": "曾提供2-3歲幼兒服務（收錄14人），半日全年HK$49,181、全日HK$65,131（2024/25概覽口徑）；現況待核實",
+    "preNurseryAge": "2-3歲（曾提供幼兒服務）",
+    "preNurseryTuitionHalfDay": 49181,
+    "preNurseryTuitionFullDay": 65131,
+    "preNurseryTuitionYear": "2024/25"
   },
   "kindergarten-325970000112": {
     "annualTuitionFee": "參加幼稚園教育計劃；半日班扣減政府資助後每年HK$1,610（10期，教育局收費證明書，2026年9月1日起生效）",
@@ -1330,7 +1382,8 @@
     "admissionDeadline": "2027/28 K1網上報名2026年9月14日中午至9月22日中午截止（校方入學申請注意事項）",
     "admissionQuota": "2027/28 K1名額共180人：上午班90人、下午班90人（校方公布）",
     "admissionRequirements": "K1收2023年10月1日至2024年12月31日出生幼兒；凡合乎入學年齡均有面見機會（2026年11月6日）；須向教育局申請註冊證，2027年1月7至9日統一註冊",
-    "tuitionYear": "2026/27"
+    "tuitionYear": "2026/27",
+    "preNurseryInfo": "不設PN/N班：只設K1-K3上午/下午半日班，無全日班"
   },
   "kindergarten-512273000211": {
     "annualTuitionFee": "參加幼稚園教育計劃；2026/27半日每年HK$10,930（10期，官網及教育局收費證明書）",
@@ -1373,7 +1426,8 @@
     "admissionDeadline": "2027/28 K1網上報名2026年10月9日下午5時截止（校方行事曆）",
     "admissionRequirements": "參加幼稚園教育計劃，須申請2027/28入學註冊證；校方預計面見約800名申請者（申請過多時參考家長問卷篩選），面談日2026年11月14/20/21日其中一天；2027年1月7至9日註冊",
     "openDayDate": "2026年10月3日學校簡介會（共兩場，網上登記，校方行事曆）",
-    "tuitionYear": "2026/27"
+    "tuitionYear": "2026/27",
+    "preNurseryInfo": "不設PN/N班：幼稚園部只設K1-K3上午/下午半日班"
   },
   "kindergarten-552739000211": {
     "annualTuitionFee": "參加幼稚園教育計劃；半日班免費，全日班每年HK$9,660另膳食費HK$7,296（12期，教育局收費證明書，2026年8月1日起生效）",
@@ -1414,7 +1468,8 @@
     "admissionDeadline": "2027/28學年申請自2026年1月1日起接受，其後全年可提交，未公布固定截止日；取錄通知於2026年12月11日前發出，統一註冊2027年1月7至9日",
     "admissionRequirements": "K1收3-4歲，入學學年9月1日前年滿2歲8個月；須向教育局申請幼稚園入學註冊證，註冊時提交正本；11月起家長陪同個別面見，觀察幼兒一般發展",
     "openDayDate": "2026年10月17日「太陽島開放日2026」（西營盤分校，家校會開放日資料）",
-    "tuitionYear": "2026/27"
+    "tuitionYear": "2026/27",
+    "preNurseryInfo": "西營盤分校不設PN/N班：只設K1-K3（K1入學年9月1日前滿2歲8個月）；太陽島旗下只有土瓜灣校提供2-3歲幼兒服務，集團申請表PN選項屬其他分校"
   },
   "kindergarten-564850000113": {
     "annualTuitionFee": "參加幼稚園教育計劃；只設全日班，2026/27全日每年HK$17,340（12期，教育局幼稚園概覽經公開整理）",
@@ -1455,7 +1510,12 @@
     "admissionQuota": "課室容額約84人（非當屆招生名額）；2-3歲服務學額25個（概覽2026/27）",
     "admissionRequirements": "申請幼兒須滿12個月或以上；面見所有申請者（幼兒班2025年11至12月、預備班2025年11月至2026年2月，屬2026/27入學）；須交出生證明書影印本、近照及回郵信封，報名費HK$40；K1家長須申請幼稚園入學註冊證（官網簡章）",
     "tuitionYear": "2026/27",
-    "preNurseryInfo": "設預備班/2-3歲幼兒服務，概覽收錄約21人；2-3歲全日收費HK$54,492（概覽2026/27表列）"
+    "preNurseryInfo": "設預備班/2-3歲幼兒服務，概覽收錄約21人；2-3歲全日收費HK$54,492（概覽2026/27表列）",
+    "preNurseryAge": "2-3歲（預備班/幼兒服務）",
+    "preNurseryTuitionFullDay": 54492,
+    "preNurseryTuitionYear": "2026/27",
+    "preNurseryQuota": "2-3歲服務學額25個（概覽2026/27）",
+    "preNurseryAdmissionDate": "全年開放申請，發出及收取申請表格不設數量限制（2026/27收生簡章）"
   },
   "kindergarten-566284000111": {
     "annualTuitionFee": "半日每年HK$69,069、全日每年HK$98,725（教育局公開數據，經平台API；未參加幼稚園教育計劃）",
@@ -1492,7 +1552,13 @@
     "teacherExperienceStats": "4年以下14%、4-7年0%、7年以上86%（2026/27學年教育局幼稚園概覽）",
     "admissionDeadline": "2027/28 PN及K1申請：2026年8月1日至10月31日，逾期列輪候名單（校方網站抽取）",
     "admissionRequirements": "PN個別面試於2026年11月至2027年3月、幼稚園面試於2026年11至12月進行；報名費HK$40（校方網站抽取）",
-    "preNurseryInfo": "設PN（2歲），概覽收錄2-3歲兒童29人；PN學費未核實（現有學費與概覽口徑不一，待校方確認）"
+    "preNurseryInfo": "設PN（2歲），概覽收錄2-3歲兒童29人；PN學費未核實（現有學費與概覽口徑不一，待校方確認）",
+    "preNurseryAge": "2歲（PN，2-3歲）",
+    "preNurseryTuitionHalfDay": 75348,
+    "preNurseryTuitionFullDay": 107700,
+    "preNurseryTuitionYear": "2026/27",
+    "preNurseryQuota": "2-3歲學額29個（教育局概覽2026/27，第三方整理；非空缺）",
+    "preNurseryAdmissionDate": "2027/28 PN及K1申請：2026年8月1日至10月31日，逾期列輪候名單"
   },
   "kindergarten-593133000111": {
     "annualTuitionFee": "半日每年HK$164,760（教育局公開數據，經平台API；未參加幼稚園教育計劃）",
@@ -1524,7 +1590,11 @@
     "facilities": "戶外及室內遊戲場地、音樂室（概覽）",
     "teacherQualificationStats": "持有學位75%、幼兒教育證書或以上100%（校長及教學人員口徑，2026/27學年教育局幼稚園概覽）",
     "admissionQuota": "核准容額25人（非當屆招生名額）",
-    "preNurseryInfo": "提供2-3歲幼兒服務，概覽收錄5人；2026/27半日全年HK$158,730（分11期，收費證明書；與現有學費HK$164,760不同，待校方確認）"
+    "preNurseryInfo": "提供2-3歲幼兒服務，概覽收錄5人；2026/27半日全年HK$158,730（分11期，收費證明書；與現有學費HK$164,760不同，待校方確認）",
+    "preNurseryAge": "2-3歲",
+    "preNurseryTuitionHalfDay": 164760,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAdmissionDate": "2027/2028及2026/2027年度幼兒園班網上入學申請現已開始（官網，未列截止日期）"
   },
   "kindergarten-600601000211": {
     "annualTuitionFee": "半日每年HK$159,665（11期，教育局收費證明書，2026年8月12日起生效；未參加幼稚園教育計劃，另有資本費等收費以校方公布為準）",
@@ -1562,7 +1632,8 @@
     "teacherQualificationStats": "持有學位100%、幼兒教育證書或以上96%（校長及教學人員口徑，2026/27學年教育局幼稚園概覽）",
     "admissionDeadline": "2027/28 K1常規申請2026年9月30日截止（K2為2026年11月30日）；逾期可交意向登記，按學位審核",
     "admissionRequirements": "K1入學年8月31日前最少2歲8個月（2027/28出生範圍2023年9月1日至2024年12月31日）；經Friends of ISF網上申請，報名費HK$1,000含招生評估",
-    "tuitionYear": "2026/27"
+    "tuitionYear": "2026/27",
+    "preNurseryInfo": "不設PN/N班：只設K1（啟麟）及K2（敏麟），K1入學年8月31日前最少2歲8個月"
   },
   "kindergarten-603643000111": {
     "annualTuitionFee": "2026-27半日：幼兒班每月HK$7,480（11期）、K1每月HK$7,380（11期）、K2至K3每月HK$7,380（10期）；全日每月HK$11,950另膳食費每月HK$1,100（官網；未參加幼稚園教育計劃）",
@@ -1603,7 +1674,11 @@
     "admissionRequirements": "PN面試於2月、K1-K3面試於11月進行，結果於兩星期內以電郵通知（校方安排，第三方整理）",
     "openDayDate": "2026年10月10日開放日（第三方整理校方公布）",
     "tuitionYear": "2026/27",
-    "preNurseryInfo": "設PN（2-3歲）；2026/27半日每月HK$7,480（11期，現有學費資料），2027年2月起增設全日班每月HK$11,950另膳食費HK$1,100（官網）；概覽收錄2-3歲兒童12人"
+    "preNurseryInfo": "設PN（2-3歲）；2026/27半日每月HK$7,480（11期，現有學費資料），2027年2月起增設全日班每月HK$11,950另膳食費HK$1,100（官網）；概覽收錄2-3歲兒童12人",
+    "preNurseryAge": "2-3歲（PN）",
+    "preNurseryTuitionHalfDay": 79970,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAdmissionDate": "滾動收生，PN至K3全年接受申請，包括學年中插班；PN/K1申請每年9月開放（官網）"
   },
   "kindergarten-131440000111": {
     "annualTuitionFee": "參加幼稚園教育計劃；2026/27半日班全年HK$1,200（分10期），全日班HK$14,890（分10期，另膳食費HK$6,000）",
@@ -1645,7 +1720,12 @@
     "admissionRequirements": "所有成功報名幼兒均獲面試機會（2026年11月14日）；K1家長須於2026年9至11月向教育局申請幼稚園入學註冊證；報名費HK$40（校方網站抽取）",
     "tuitionYear": "2026/27",
     "email": "info@ssck.edu.hk",
-    "preNurseryInfo": "設PN；2027/28 PN申請者須於2025年10月31日或之前出生（校方安排，第三方整理）；PN學費未公開"
+    "preNurseryInfo": "設PN；2027/28 PN申請者須於2025年10月31日或之前出生（校方安排，第三方整理）；PN學費未公開",
+    "preNurseryAge": "2-3歲（PN；2027/28申請者須於2025年10月31日或之前出生）",
+    "preNurseryTuitionHalfDay": 54780,
+    "preNurseryTuitionYear": "2026/27",
+    "preNurseryQuota": "2-3歲學額50個（教育局概覽2026/27，第三方整理；非空缺）",
+    "preNurseryAdmissionDate": "2027/28 PN及K1-K3申請：2026年8月5日至11月3日"
   },
   "kindergarten-131466000112": {
     "annualTuitionFee": "參加幼稚園教育計劃；2026/27上午及下午半日班免費",
@@ -1684,7 +1764,8 @@
     "teacherExperienceStats": "4年以下0%、4-7年24%、7年以上76%（2026/27學年教育局幼稚園概覽）",
     "admissionDeadline": "2027/28 K1網上申請2026年9月9日至10月9日午夜截止，不接受逾期申請（校方招生文件）",
     "admissionRequirements": "K1收2023年1月1日至2024年12月31日出生兒童（按校方文件）；申請不設數量上限，約見最多1,000人並按公布準則篩選，11月其中一個星期六面見；須提交註冊證/入學許可書，2027年1月7至9日註冊",
-    "tuitionYear": "2026/27"
+    "tuitionYear": "2026/27",
+    "preNurseryInfo": "不設PN/N班：只設K1-K3上午/下午半日班"
   },
   "kindergarten-210021000112": {
     "annualTuitionFee": "參加幼稚園教育計劃；2026/27幼稚園上午及下午半日班免費",
@@ -1725,7 +1806,8 @@
     "teacherExperienceStats": "4年以下0%、4-7年0%、7年以上100%（2026/27學年教育局幼稚園概覽）",
     "admissionDeadline": "2027/28 K1網上填表2026年9月1日至10月17日，親身遞交2026年10月5至17日截止，不接受郵遞/速遞（校方收生頁）",
     "admissionRequirements": "只收女童，K1須2023年9月1日至2024年12月31日出生；所有申請人獲面試（2026年11月7日，面談及遊戲形式）；須向教育局申請電子註冊證，2027年1月7至9日統一註冊",
-    "tuitionYear": "2026/27"
+    "tuitionYear": "2026/27",
+    "preNurseryInfo": "不設PN/N班：只設K1-K3上午/下午半日班（女校）"
   },
   "kindergarten-322270000113": {
     "annualTuitionFee": "參加幼稚園教育計劃；2026/27上午班免費，全日低班及高班全年HK$24,299（分11期，另膳食費HK$4,510）",
@@ -1767,7 +1849,8 @@
     "admissionDeadline": "2027/28學年申請2026年10月31日截止；逾期遞交視乎學位決定是否安排面見（校方收生通告）",
     "admissionRequirements": "K1於2027年9月1日年滿2歲8個月；2026年11月7日個別面見（家長陪同，廣東話，觀察遊戲表現）；須申請註冊證，2027年1月7至9日統一註冊",
     "openDayDate": "2026年9月24日下午5:30至8:30「愛與希望迎中秋」開放日（家校會開放日資料）",
-    "tuitionYear": "2026/27"
+    "tuitionYear": "2026/27",
+    "preNurseryInfo": "不設PN/N班：只設K1-K3上午/全日班，K1於入學年9月1日滿2歲8個月"
   },
   "kindergarten-513423000113": {
     "annualTuitionFee": "參加幼稚園教育計劃；半日班免費，全日班全年HK$16,220（分10期，另膳食費HK$5,000）",
@@ -1808,7 +1891,8 @@
     "teacherExperienceStats": "4年以下11%、4-7年0%、7年以上89%（2025年9月資料，教育局《幼稚園及幼稚園暨幼兒中心概覽》2026/27）",
     "admissionRequirements": "參加幼稚園教育計劃，須向教育局申請入學註冊證；校方安排所有申請人面見，小組形式、家長陪同（校方收生頁為2026/27安排，2027/28申請表已公布，截止日未核實）",
     "openDayDate": "2026年10月10日「禮賢樂·童·遊」開放日（家校會開放日資料）",
-    "tuitionYear": "2026/27"
+    "tuitionYear": "2026/27",
+    "preNurseryInfo": "不設PN/N班：只設K1-K3上午/全日班；禮賢會旗下其他幼兒園（如樂富、荔景）才提供2-3歲服務"
   },
   "kindergarten-542164000113": {
     "annualTuitionFee": "2026/27半日班：K1全年HK$133,100（分11期）、K2 HK$118,740（分10期）、K3 HK$120,970（分10期）；K3全日班HK$226,540（另膳食費HK$13,010）；不參加幼稚園教育計劃",
@@ -1852,7 +1936,12 @@
     "admissionQuota": "課室總容額300人（概覽口徑，非當屆招生名額；校方未公開對外學額）",
     "admissionRequirements": "每名兒童一份申請表可列最多6個偏好，於第一志願校舍面試；報名費HK$40，須交近照、出生證或護照；首輪及獲邀次輪面試，兄姊曾讀/在讀VEO者免次輪（校方程序，第三方整理）",
     "tuitionYear": "2026/27",
-    "preNurseryInfo": "設PN（寶翠園只收兩歲以上，2027/28出生範圍2024年9月至2025年7月）；2026/27兩歲以上小組班全年HK$145,156（分11期，官網）；概覽PN在讀71人（2025年9月，非名額）"
+    "preNurseryInfo": "設PN（寶翠園只收兩歲以上，2027/28出生範圍2024年9月至2025年7月）；2026/27兩歲以上小組班全年HK$145,156（分11期，官網）；概覽PN在讀71人（2025年9月，非名額）",
+    "preNurseryAge": "兩歲以上（2027/28出生範圍：2024年9月至2025年7月）",
+    "preNurseryTuitionHalfDay": 145156,
+    "preNurseryTuitionYear": "2026/27",
+    "preNurseryQuota": "2-3歲學額76個（教育局概覽2026/27，第三方整理；非空缺）",
+    "preNurseryAdmissionDate": "2027/28 PN申請：2026年9月14日至12月14日下午5時"
   },
   "kindergarten-564648000113": {
     "annualTuitionFee": "參加幼稚園教育計劃；全日班扣減政府資助後全年HK$14,340（分12期，另膳食費HK$5,280，收費證明書2025年9月1日起生效）",
@@ -1893,7 +1982,9 @@
     "admissionDeadline": "全年接受申請（教育局2026/27概覽，新校舍口徑；現有admissionInfo）",
     "admissionRequirements": "為2至6歲幼兒提供全日制教育（校方宗旨，第三方整理）",
     "tuitionYear": "2025/26",
-    "preNurseryInfo": "提供2-3歲幼兒服務（安麗苑新校舍概覽收錄約16人）；PN學費未公開"
+    "preNurseryInfo": "提供2-3歲幼兒服務（安麗苑新校舍概覽收錄約16人）；PN學費未公開",
+    "preNurseryAge": "2-3歲",
+    "preNurseryAdmissionDate": "全年接受申請（教育局2026/27概覽，新校舍口徑）"
   },
   "kindergarten-565954000113": {
     "annualTuitionFee": "參加幼稚園教育計劃；2026/27全日班扣減政府資助後全年HK$18,612（分12期，另膳食費HK$2,844）",
@@ -1935,7 +2026,11 @@
     "admissionDeadline": "全年收生（教育局幼稚園概覽口徑）；每年11月至1月進行新生約見（校方網頁）",
     "admissionRequirements": "收足齡2至6歲，全日服務；申請幼兒入學前須年滿2歲，家長陪同約見，經面見及註冊醫生檢驗證明適合入讀方獲取錄；報名費HK$40",
     "tuitionYear": "2026/27",
-    "preNurseryInfo": "設N1幼初班收2-3歲，2025/26每月學費HK$3,567（校方網頁，9/2025-8/2026）；全校容額120名（2-6歲合計）"
+    "preNurseryInfo": "設N1幼初班收2-3歲，2025/26每月學費HK$3,567（校方網頁，9/2025-8/2026）；全校容額120名（2-6歲合計）",
+    "preNurseryAge": "2-3歲（N1幼初班，入學前須年滿2歲）",
+    "preNurseryTuitionFullDay": 42660,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryAdmissionDate": "全年收生（教育局幼稚園概覽口徑）；每年11月至1月進行新生約見"
   },
   "kindergarten-590673000112": {
     "annualTuitionFee": "教育局資料：半日班全年HK$67,100、全日班全年HK$96,239（包括膳食費）；不參加幼稚園教育計劃",
@@ -1973,7 +2068,13 @@
     "admissionDeadline": "全年接受申請（教育局2026/27概覽；現有admissionInfo）",
     "admissionQuota": "核准容額20人（非當屆招生名額）；附設2-3歲幼兒中心半日名額42個、全日14個",
     "tuitionYear": "2023/24",
-    "preNurseryInfo": "附設2-3歲幼兒服務，概覽收錄約7人；幼兒中心半日全年HK$73,200、全日HK$104,988（2025/26收費證明書）"
+    "preNurseryInfo": "附設2-3歲幼兒服務，概覽收錄約7人；幼兒中心半日全年HK$73,200、全日HK$104,988（2025/26收費證明書）",
+    "preNurseryAge": "2-3歲",
+    "preNurseryTuitionHalfDay": 73200,
+    "preNurseryTuitionFullDay": 104988,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryQuota": "附設2-3歲幼兒中心半日名額42個、全日名額14個",
+    "preNurseryAdmissionDate": "全年接受申請（教育局2026/27概覽，全校口徑）"
   },
   "kindergarten-605026000111": {
     "annualTuitionFee": "半日班全年HK$104,544（分11期，每期HK$9,504）；不參加幼稚園教育計劃",
@@ -2014,7 +2115,12 @@
     "admissionQuota": "課室總容額120人（概覽口徑，非當屆招生名額）",
     "admissionRequirements": "網上申請，報名費HK$40；校方邀請家庭到校參與遊戲環節後才發出學位（現有admissionInfo及校方網站抽取）",
     "tuitionYear": "2024/25",
-    "preNurseryInfo": "附設2-3歲幼兒中心，概覽收錄9人；PN招收2-3歲（2026/27入學須滿2歲才可上課），天后校或PN班學生獲優先學位（校方網站抽取）"
+    "preNurseryInfo": "附設2-3歲幼兒中心，概覽收錄9人；PN招收2-3歲（2026/27入學須滿2歲才可上課），天后校或PN班學生獲優先學位（校方網站抽取）",
+    "preNurseryAge": "2-3歲（PN，入學須滿2歲才可上課）",
+    "preNurseryTuitionHalfDay": 114048,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryQuota": "2-3歲學額/附設幼兒中心名額24個（2025/26收費證明書口徑，第三方整理）",
+    "preNurseryAdmissionDate": "2027/28第二輪申請已開放，PN及K1學位有限（官網現行頁，未列截止日期；現有文字作2026/27第二輪）"
   },
   "kindergarten-132896000111": {
     "officialWebsite": "http://www.ssgc.edu.hk/kg",
@@ -2056,7 +2162,8 @@
     "admissionDeadline": "2027/28學年網上申請2026年10月1日至15日截止（校方入學申請須知）",
     "admissionQuota": "2027/28 K1上、下午班共招收60人（校方入學申請須知）",
     "admissionRequirements": "K1收2024年1月1日至12月31日出生兒童；只接受網上報名，申請名額不設上限；合資格申請人獲小組面見（2026年11月5至7日，一位家長/監護人陪同）；須申請註冊證，2027年1月7至9日統一註冊",
-    "tuitionYear": "2026/27"
+    "tuitionYear": "2026/27",
+    "preNurseryInfo": "不設PN/N班：只設K1-K3上午/下午半日班，無全日班"
   },
   "kindergarten-213632000213": {
     "officialWebsite": "https://www.central-western.stanthonyskg.edu.hk",
@@ -2098,7 +2205,12 @@
     "admissionRequirements": "K1面試為兒童小組遊戲面試加家長與校長面談（2026年11月，第三方整理）；報名費HK$40",
     "tuitionYear": "2026/27",
     "email": "admin@stanthonyskg.edu.hk",
-    "preNurseryInfo": "附設2-3歲幼兒中心，概覽收錄32人；2-3歲半日收費HK$51,732（概覽2026/27表列）"
+    "preNurseryInfo": "附設2-3歲幼兒中心，概覽收錄32人；2-3歲半日收費HK$51,732（概覽2026/27表列）",
+    "preNurseryAge": "2-3歲",
+    "preNurseryTuitionHalfDay": 51732,
+    "preNurseryTuitionYear": "2026/27",
+    "preNurseryQuota": "2-3歲服務學額32個（概覽2026/27）",
+    "preNurseryAdmissionDate": "2027/28 K1及PN申請：2026年7月13日至10月31日（第三方整理校方收生頁）；概覽列全年接受申請"
   },
   "kindergarten-564354000113": {
     "officialWebsite": "http://www.sjsbelcher.org",
@@ -2139,7 +2251,12 @@
     "admissionRequirements": "面見所有K1申請兒童（2026年11月）；收生準則為面試表現、兄姊在讀、全日班家庭需要優先；報名費HK$40，註冊須交電子註冊證/入學許可書（官網收生須知）",
     "tuitionYear": "2026/27",
     "email": "beccc@sjs.org.hk",
-    "preNurseryInfo": "附設2-3歲幼兒中心，全日全年HK$90,828（概覽2026/27表列）"
+    "preNurseryInfo": "附設2-3歲幼兒中心，全日全年HK$90,828（概覽2026/27表列）",
+    "preNurseryAge": "2-3歲",
+    "preNurseryTuitionFullDay": 90828,
+    "preNurseryTuitionYear": "2026/27",
+    "preNurseryQuota": "2-3歲服務學額18個（概覽2026/27）",
+    "preNurseryAdmissionDate": "2027/2028學年入學申請截止日期為2026年10月31日（第三方整理校方資料）"
   },
   "kindergarten-319813000111": {
     "officialWebsite": "https://stmattkg.edu.hk",
@@ -2175,7 +2292,8 @@
     "teacherExperienceStats": "4年以下13%、4-7年0%、7年以上88%（2025年9月資料，教育局《幼稚園及幼稚園暨幼兒中心概覽》2026/27）",
     "admissionDeadline": "2027/28學年首輪面見申請須於2026年10月31日前遞交（校方收生安排；其後申請安排以校方公布為準）",
     "admissionRequirements": "K1收3-4歲，2027/28入讀者須於2024年12月31日或之前出生；所有申請人獲面見（首次2026年11月2日或之後預約）；取錄後於2027年1月7至9日統一註冊，提交註冊證/入學許可書",
-    "tuitionYear": "2026/27"
+    "tuitionYear": "2026/27",
+    "preNurseryInfo": "不設PN/N班：只設K1-K3（3-6歲）上午/全日班"
   },
   "kindergarten-548430000412": {
     "officialWebsite": "https://www.ims.edu.hk",
@@ -2217,7 +2335,9 @@
     "admissionRequirements": "Casa dei Bambini收3-6歲；入學須經學校參觀及按年齡評核（課堂活動觀察），取錄考慮孩子需要、家庭對蒙特梭利教育認同及學位空缺",
     "openDayDate": "2026年10月10日上午9:30至下午12:30開放日（赤柱校舍，校方公布）",
     "tuitionYear": "2026/27",
-    "preNurseryInfo": "設Foundation課程收2-3歲（另有1-2歲First Steps）；學費按課程/校舍而異，須向校方查詢"
+    "preNurseryInfo": "設Foundation課程收2-3歲（另有1-2歲First Steps）；學費按課程/校舍而異，須向校方查詢",
+    "preNurseryAge": "2-3歲（Foundation課程；另有1-2歲First Steps）",
+    "preNurseryAdmissionDate": "全年接受申請（1至14歲），不設固定截止，滾動收生（校方收生頁）"
   },
   "kindergarten-619841000111": {
     "officialWebsite": "https://www.cannan.edu.hk",
@@ -2257,7 +2377,8 @@
     "teacherExperienceStats": "4年以下20%、4-7年20%、7年以上60%（2025年9月資料，教育局《幼稚園及幼稚園暨幼兒中心概覽》2026/27）",
     "admissionDeadline": "2027/28學年網上入學申請2026年9月14日至10月19日（迦南各分校統一日程）",
     "admissionRequirements": "K1須於2024年12月31日或之前出生；同時向教育局申請幼稚園入學註冊證；所有成功遞交申請幼兒獲安排面試（2026年11月上旬），統一註冊2027年1月7至9日提交註冊證正本",
-    "tuitionYear": "2026/27"
+    "tuitionYear": "2026/27",
+    "preNurseryInfo": "中環堅道分校不設PN/N班：只設K1-K3半日班；迦南設PN的分校名單不包括堅道"
   },
   "kindergarten-608319000313": {
     "officialWebsite": "https://iws.edu.hk",
@@ -2295,7 +2416,8 @@
     "throughTrainInfo": "校內設小學及中學階段至八年級；幼稚園生升讀一年級獲優先考慮，但不保證學位（既有核實資料）",
     "teacherQualificationStats": "學位67%、幼兒教育證書或以上67%（2025年9月資料，教育局《幼稚園及幼稚園暨幼兒中心概覽》2026/27；校長及教學人員口徑）",
     "admissionDeadline": "全年接受申請，不設固定截止日期（現有admissionInfo，教育局2026/27概覽口徑）",
-    "tuitionYear": "2026/27"
+    "tuitionYear": "2026/27",
+    "preNurseryInfo": "不設PN/N班：幼稚園收3-6歲；校方另有家長陪同playgroup/試堂（約1.5-3歲），非PN班，學費未核實"
   },
   "kindergarten-565253000113": {
     "officialWebsite": "http://www.hkspc.org",
@@ -2337,7 +2459,12 @@
     "admissionRequirements": "校方按學位空缺及表格編號個別安排面見，面見以廣東話為主，可申請傳譯或翻譯服務（現有admissionInfo）；2027/28 K1面試2026年11月7日（校方網站抽取）",
     "openDayDate": "2026年10月24日（星期六）「快樂童萌」親子體驗日（校方公布，第三方抽取）",
     "tuitionYear": "2026/27",
-    "preNurseryInfo": "附設2-3歲幼兒中心（概覽收錄23人），全日全年HK$46,428（概覽2026/27表列）；滿12個月可申請，入讀時須達適齡（校方網站抽取）"
+    "preNurseryInfo": "附設2-3歲幼兒中心（概覽收錄23人），全日全年HK$46,428（概覽2026/27表列）；滿12個月可申請，入讀時須達適齡（校方網站抽取）",
+    "preNurseryAge": "2-3歲（滿12個月可申請，入讀時須達適齡）",
+    "preNurseryTuitionFullDay": 46428,
+    "preNurseryTuitionYear": "2026/27",
+    "preNurseryQuota": "2-3歲服務學額21個（概覽2026/27）",
+    "preNurseryAdmissionDate": "全年派發及收取申請表（2027/28入學）"
   },
   "kindergarten-588032000111": {
     "officialWebsite": "https://www.montessori-ami.edu.hk",
@@ -2376,7 +2503,13 @@
     "admissionQuota": "2-3歲服務學額15個（教育局幼稚園概覽2026/27登記名額，非空缺）；課室總容額約54-69人（不同年度口徑）",
     "admissionRequirements": "可預約校園參觀及試堂（現有admissionInfo）",
     "tuitionYear": "2026/27",
-    "preNurseryInfo": "設Little Casa約2-3.5歲混齡班及2-3歲幼兒服務（概覽收錄11人）；2-3歲半日收費HK$117,840、全日HK$178,308（概覽2026/27表列，K1-K3為HK$120,780/HK$169,180）"
+    "preNurseryInfo": "設Little Casa約2-3.5歲混齡班及2-3歲幼兒服務（概覽收錄11人）；2-3歲半日收費HK$117,840、全日HK$178,308（概覽2026/27表列，K1-K3為HK$120,780/HK$169,180）",
+    "preNurseryAge": "約2-3.5歲（Little Casa混齡班）；2-3歲幼兒服務",
+    "preNurseryTuitionHalfDay": 117840,
+    "preNurseryTuitionFullDay": 178308,
+    "preNurseryTuitionYear": "2026/27",
+    "preNurseryQuota": "2-3歲服務學額15個（教育局幼稚園概覽2026/27登記名額，非空缺）",
+    "preNurseryAdmissionDate": "全年接受申請（現有admissionInfo，未註學年，全校口徑）"
   },
   "kindergarten-564435000113": {
     "officialWebsite": "http://nsthf.ywca.org.hk",
@@ -2417,7 +2550,12 @@
     "admissionQuota": "核准容額91人（非當屆招生名額）；2-3歲服務學額14個（概覽2026/27），兼收計劃預留學位6個",
     "tuitionYear": "2026/27",
     "email": "nsthf@ywca.org.hk",
-    "preNurseryInfo": "附設2-3歲幼兒中心（概覽收錄28人），全日全年HK$49,080（2025/26收費證明書）"
+    "preNurseryInfo": "附設2-3歲幼兒中心（概覽收錄28人），全日全年HK$49,080（2025/26收費證明書）",
+    "preNurseryAge": "2-3歲",
+    "preNurseryTuitionFullDay": 49080,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryQuota": "2-3歲服務學額14個（概覽2026/27）；兼收計劃預留學位6個",
+    "preNurseryAdmissionDate": "全年接受申請（現有admissionInfo，全校口徑）"
   },
   "kindergarten-613037000111": {
     "officialWebsite": "https://www.malvernpreschool.hk",
@@ -2459,7 +2597,13 @@
     "admissionRequirements": "申請人須與家長參加互動體驗環節（Interactive Experience Session）；無位列輪候名單（官網）",
     "openDayDate": "2026年9月19日（星期六）下午1:00-5:00港島西校開放日（校方收生頁，第三方核對）",
     "tuitionYear": "2026/27",
-    "preNurseryInfo": "設PN（2-3歲，半日）；2027年8月入學出生日期為2024年9月1日至2025年8月31日（官網）；附設幼兒中心半日全年HK$129,408、全日HK$222,144、名額45個（2025/26收費證明書）"
+    "preNurseryInfo": "設PN（2-3歲，半日）；2027年8月入學出生日期為2024年9月1日至2025年8月31日（官網）；附設幼兒中心半日全年HK$129,408、全日HK$222,144、名額45個（2025/26收費證明書）",
+    "preNurseryAge": "2-3歲（PN半日；2027年8月入學出生日期：2024年9月1日至2025年8月31日）",
+    "preNurseryTuitionHalfDay": 129408,
+    "preNurseryTuitionFullDay": 222144,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryQuota": "2-3歲學額40個（教育局概覽2026/27）；附設幼兒中心名額45個（另一口徑）",
+    "preNurseryAdmissionDate": "滾動收生，最早可於入學前一年申請；2026/27及2027/28學年申請已開放（官網）"
   },
   "kindergarten-603724000112": {
     "officialWebsite": "http://www.mansangkg.edu.hk",
@@ -2498,7 +2642,13 @@
     "admissionRequirements": "招收2-6歲；網上填表或郵寄、傳真、電郵、親臨遞交（校方資料，第三方整理）",
     "tuitionYear": "2026/27",
     "email": "western@mansangkg.edu.hk",
-    "preNurseryInfo": "設PN至K3，概覽收錄2-3歲兒童49人；2025/26西區校PN半日每月HK$5,825、全日每月HK$8,090（校方收費頁，第三方整理）"
+    "preNurseryInfo": "設PN至K3，概覽收錄2-3歲兒童49人；2025/26西區校PN半日每月HK$5,825、全日每月HK$8,090（校方收費頁，第三方整理）",
+    "preNurseryAge": "2-3歲（PN；2027/28出生2024年8月至2025年12月，第三方整理）",
+    "preNurseryTuitionHalfDay": 71280,
+    "preNurseryTuitionFullDay": 99000,
+    "preNurseryTuitionYear": "2026/27",
+    "preNurseryQuota": "2-3歲學額35個（教育局概覽2026/27，第三方整理；非空缺）",
+    "preNurseryAdmissionDate": "2027/28 PN申請：2026年9月1日至12月12日（第三方整理校方安排）"
   },
   "kindergarten-536911000113": {
     "officialWebsite": "http://www.truelightk-c.edu.hk",
@@ -2541,7 +2691,8 @@
     "admissionQuota": "2027/28 K1共78人：上午2班、下午1班、全日1班（校方收生頁）",
     "admissionRequirements": "K1收2023年9月1日至2024年12月31日出生兒童；完成申請者獲邀面試（10月中郵寄通知）；取錄後2027年1月7至9日統一註冊，提交註冊證",
     "openDayDate": "2026年9月19日上午9:30至下午1:00開放校舍參觀（與親身交表同日）",
-    "tuitionYear": "2026/27"
+    "tuitionYear": "2026/27",
+    "preNurseryInfo": "不設PN/N班：只設K1-K3上午/下午/全日班"
   },
   "kindergarten-563692000113": {
     "officialWebsite": "http://www.wwcwdkindergarten.org.hk",
@@ -2580,7 +2731,11 @@
     "admissionRequirements": "申請須交出生證明副本、相片及回郵信封，報名費HK$40；面試評估，兄姊在讀及有需要家庭申請全日班獲優先考慮；須向教育局申請註冊證",
     "tuitionYear": "2026/27",
     "email": "wwcwdnhk@gmail.com（校方列作非華語兒童家長查詢電郵）",
-    "preNurseryInfo": "設2至3歲全日幼兒服務，全年學費HK$40,536（2026/27，現有學費資料）"
+    "preNurseryInfo": "設2至3歲全日幼兒服務，全年學費HK$40,536（2026/27，現有學費資料）",
+    "preNurseryAge": "2-3歲（全日幼兒服務）",
+    "preNurseryTuitionFullDay": 40536,
+    "preNurseryTuitionYear": "2026/27",
+    "preNurseryAdmissionDate": "全年接受申請，不設固定截止（校方收生程序頁，全校口徑）"
   },
   "kindergarten-603864000211": {
     "officialWebsite": "http://www.abcpathways.edu.hk",
@@ -2616,7 +2771,12 @@
     "admissionRequirements": "PN招收約2歲幼兒（2026/27適合2024年出生），K1約2.8歲或以上；報名費HK$40（校方入學資料，第三方整理）",
     "tuitionYear": "2026/27",
     "email": "enquiry.wp@ABCpathways.edu.hk",
-    "preNurseryInfo": "設PN至K3，PN約2歲、半日班；2026/27 PN半日全年HK$83,380（分11期）；概覽收錄2-3歲兒童28人"
+    "preNurseryInfo": "設PN至K3，PN約2歲、半日班；2026/27 PN半日全年HK$83,380（分11期）；概覽收錄2-3歲兒童28人",
+    "preNurseryAge": "約2歲（PN半日班）",
+    "preNurseryTuitionHalfDay": 88560,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryQuota": "2-3歲學額26個（教育局概覽2026/27）；附設幼兒中心名額58個（另一口徑）",
+    "preNurseryAdmissionDate": "2026-27及2027-28年度入學申請現正接受報名（校方網站，第三方抽取，未列截止日期）"
   },
   "kindergarten-527882000113": {
     "officialWebsite": "https://www.ais.edu.hk",
@@ -2651,7 +2811,8 @@
     "admissionDeadline": "滾動式收生，全年接受申請；現接受2027/28及2028/29學年申請，2026/27尚餘少量學位（校方收生頁）",
     "admissionRequirements": "Early Childhood 1收3歲兒童（2027/28須2024年出生）；EC至Grade 1 Junior申請人須能以簡單英語句子表達、理解及回應教師指示，校內以遊戲小組評估，不設筆試",
     "openDayDate": "2027年2月17日及4月21日上午8:30網上簡介會（Early Childhood及小學部，校方公布）",
-    "tuitionYear": "2026/27"
+    "tuitionYear": "2026/27",
+    "preNurseryInfo": "不設PN/N班：Early Childhood I收3歲兒童，其後EC II及Grade 1 Junior"
   },
   "kindergarten-593630000112": {
     "officialWebsite": "http://kohitsujiyouchien.com",
@@ -2677,7 +2838,8 @@
     "facilities": "戶外遊戲場地、室內遊戲場地、音樂室",
     "supervisorName": "富田浩志",
     "admissionDeadline": "全年接受申請（現有admissionInfo）",
-    "tuitionYear": "2025/26"
+    "tuitionYear": "2025/26",
+    "preNurseryInfo": "未核實設PN/N班：公開概覽整理指不提供2-3歲服務、只設K1-K3；PN學費/名額/報名日期未核實，留空"
   },
   "kindergarten-215244000212": {
     "officialWebsite": "https://www.kbck.edu.hk",
@@ -2717,7 +2879,8 @@
     "supervisorName": "TANNER JR JAMES CLARK",
     "admissionDeadline": "全年接受申請（教育局幼稚園概覽2026/27：2027/28申請全年接受）",
     "admissionRequirements": "收3-6歲；申請須交出生證明或護照（含香港簽證）、免疫紀錄、相片等，報名費HK$40（校方申請表）",
-    "tuitionYear": "2026/27"
+    "tuitionYear": "2026/27",
+    "preNurseryInfo": "不設PN/N班：收3-6歲，設K1及K2上午/下午半日班"
   },
   "kindergarten-586625000112": {
     "officialWebsite": "http://www.stcatherines.edu.hk",
@@ -2753,7 +2916,12 @@
     "admissionDeadline": "2027/28 PN網上申請：2026年9月18日上午10時至9月29日下午5時（校方安排，第三方整理）",
     "admissionRequirements": "2027/28 PN只接受2024年10月1日至2025年8月31日出生兒童；只接受網上申請，報名費HK$40，須上載近照及出生證明書，非香港出生者另須入境處居留及就學批准（第三方整理校方安排）",
     "tuitionYear": "2026/27",
-    "preNurseryInfo": "海濱南岸校為2-3歲PN校舍，上午/下午半日班；概覽收錄2-3歲兒童382人；2026/27半日全年HK$64,328（分11期，收費證明書）"
+    "preNurseryInfo": "海濱南岸校為2-3歲PN校舍，上午/下午半日班；概覽收錄2-3歲兒童382人；2026/27半日全年HK$64,328（分11期，收費證明書）",
+    "preNurseryAge": "2-3歲（PN上午/下午半日班；2027/28出生2024年10月1日至2025年8月31日）",
+    "preNurseryTuitionHalfDay": 94303,
+    "preNurseryTuitionYear": "2026/27",
+    "preNurseryQuota": "2-3歲學額390個（教育局概覽2026/27）；附設幼兒中心名額230個（另一口徑）",
+    "preNurseryAdmissionDate": "2027/28 PN網上申請：2026年9月18日上午10時至9月29日下午5時"
   },
   "kindergarten-526100000111": {
     "officialWebsite": "http://www.york.edu.hk",
@@ -2791,7 +2959,12 @@
     "admissionQuota": "2-3歲幼兒服務核准名額91個（半日；非當屆空缺）",
     "admissionRequirements": "申請表連報名費HK$40及4個回郵信封交校務處；L2/U3學位有限、無位列輪候，申請者須與校長作非正式會面（現有admissionInfo）",
     "tuitionYear": "2025/26",
-    "preNurseryInfo": "設PN，入讀時須滿2歲；2-3歲半日服務全年HK$120,000、核准名額91個（2025/26收費證明書口徑）"
+    "preNurseryInfo": "設PN，入讀時須滿2歲；2-3歲半日服務全年HK$120,000、核准名額91個（2025/26收費證明書口徑）",
+    "preNurseryAge": "入讀時須滿2歲（2-3歲）",
+    "preNurseryTuitionHalfDay": 120000,
+    "preNurseryTuitionYear": "2025/26",
+    "preNurseryQuota": "2-3歲幼兒服務核准名額91個（半日；非當屆空缺）",
+    "preNurseryAdmissionDate": "全年接受申請（2027/28申請期：2026年1月1日至12月31日，第三方整理校方安排）"
   },
   "primary-114596000123": {
     "socialLinks": [],
@@ -2966,7 +3139,8 @@
     "admissionQuota": "課室容額約162人（概覽口徑，非當屆招生名額）",
     "admissionRequirements": "K1須經面試（2027/28首輪面試11月7日）；報名費HK$40",
     "tuitionYear": "2026/27",
-    "minedAt": "2026-12-19"
+    "minedAt": "2026-12-19",
+    "preNurseryInfo": "不設PN/N班：只設K1-K3上午/下午/全日班（2026/27已遷觀塘宏照道）"
   },
   "kindergarten-615366000113": {
     "socialLinks": [],
@@ -2981,7 +3155,8 @@
     "admissionQuota": "核准容額86人（非當屆招生名額）",
     "admissionRequirements": "招收3歲起幼兒（Nursery至Year 6為3-11歲）；網上申請後面試評估",
     "tuitionYear": "2026/27",
-    "minedAt": "2026-12-19"
+    "minedAt": "2026-12-19",
+    "preNurseryInfo": "不設PN/N班：Kindergarten Year 1-2，招收3歲起幼兒"
   },
   "kindergarten-543861000112": {
     "socialLinks": [],
@@ -2997,7 +3172,8 @@
     "admissionRequirements": "親身遞交申請表、出生證明書核證副本、2個回郵信封及報名費HK$40；收生準則為面試表現（校方網站抽取）",
     "openDayDate": "2026年10月10日（星期六）上午10:00至下午1:00開放日（校方公布）",
     "tuitionYear": "2025/26",
-    "minedAt": "2026-12-19"
+    "minedAt": "2026-12-19",
+    "preNurseryInfo": "不設PN/N班：只設K1-K3上午/下午半日班"
   },
   "kindergarten-230944000112": {
     "socialLinks": [],
@@ -3013,7 +3189,9 @@
     "openDayDate": "2027年2月20日（星期六）上午9:00-11:00幼稚園及Year 1-2開放日（官網）",
     "tuitionYear": "2026/27",
     "preNurseryInfo": "設幼兒班（上午/全日）及下午每星期三天幼兒班全年HK$26,400（分2期，2026/27收費證明書）",
-    "minedAt": "2026-12-19"
+    "minedAt": "2026-12-19",
+    "preNurseryAge": "2歲8個月起（Pre-Nursery，下午每星期三天）",
+    "preNurseryAdmissionDate": "全年接受申請（2027/28入學，教育局幼稚園概覽2026/27，全校口徑）"
   },
   "kindergarten-624918000111": {
     "socialLinks": [],
@@ -3029,6 +3207,7 @@
     "admissionRequirements": "招收3-6歲K1-K3；面見安排於親子體驗課（校方收生頁，第三方整理）",
     "openDayDate": "2026年12月5日（星期六）27/28學年入學簡介會（校方公布，第三方整理）",
     "tuitionYear": "2026/27",
-    "minedAt": "2026-12-19"
+    "minedAt": "2026-12-19",
+    "preNurseryInfo": "不設PN/N班：2026年新成立幼稚園部，招收3-6歲K1-K3半日/全日班"
   }
 }

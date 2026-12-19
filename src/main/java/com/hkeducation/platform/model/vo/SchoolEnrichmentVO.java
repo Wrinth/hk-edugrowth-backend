@@ -47,6 +47,12 @@ import java.util.List;
  * @param tuitionYear 學費所屬學年（如 2025/26）
  * @param openDayDate 開放日／簡介會日期（含學年，如 2026/27 學年 10 月 18 日；可含 YYYY-MM-DD 供前端加入任務）
  * @param preNurseryInfo N 班資料（收生年齡、名額、學費，公開資料）
+ * @param preNurseryAge N 班收生年齡（如滿 2 歲、2 歲至 2 歲 11 個月）
+ * @param preNurseryTuitionHalfDay N 班半日全年學費（港元，與 K1-K3 分開）
+ * @param preNurseryTuitionFullDay N 班全日全年學費（港元，與 K1-K3 分開）
+ * @param preNurseryTuitionYear N 班學費所屬學年（如 2026/27）
+ * @param preNurseryQuota N 班名額（如半日 48 個；在讀人數不作名額）
+ * @param preNurseryAdmissionDate N 班報名日期／時段（含學年）
  * @author hk-education-platform team
  */
 public record SchoolEnrichmentVO(
@@ -91,5 +97,11 @@ public record SchoolEnrichmentVO(
         String admissionRequirements,
         String tuitionYear,
         String openDayDate,
-        String preNurseryInfo) {
+        String preNurseryInfo,
+        String preNurseryAge,
+        Integer preNurseryTuitionHalfDay,
+        Integer preNurseryTuitionFullDay,
+        String preNurseryTuitionYear,
+        String preNurseryQuota,
+        String preNurseryAdmissionDate) {
 }
