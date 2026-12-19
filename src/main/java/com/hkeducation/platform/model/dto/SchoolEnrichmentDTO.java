@@ -53,6 +53,7 @@ import java.util.List;
  * @param preNurseryTuitionFullDay N 班全日全年學費（港元，與 K1-K3 分開）
  * @param preNurseryTuitionYear N 班學費所屬學年（如 2026/27）
  * @param preNurseryQuota N 班名額（如半日 48 個；在讀人數不作名額）
+ * @param campusArea 校舍佔地面積（家校會概覽）
  * @param preNurseryAdmissionDate N 班報名日期／時段（含學年）
  * @author hk-education-platform team
  */
@@ -105,5 +106,6 @@ public record SchoolEnrichmentDTO(
         Integer preNurseryTuitionFullDay,
         String preNurseryTuitionYear,
         String preNurseryQuota,
+        String campusArea,
         String preNurseryAdmissionDate) {
 }

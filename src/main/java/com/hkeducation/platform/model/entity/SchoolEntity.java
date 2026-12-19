@@ -84,6 +84,9 @@ public class SchoolEntity implements Serializable {
     /** 數據來源地址。 */
     private String sourceUrl;
 
+    /** 官方概覽批量欄位（教育局／家校會公開數據，深度種子讀取時覆蓋）。 */
+    private com.hkeducation.platform.model.vo.SchoolEnrichmentVO officialProfile;
+
     /** @return 學校唯一編號 */
     public String getId() {
         return id;
@@ -312,5 +315,16 @@ public class SchoolEntity implements Serializable {
     /** @param sourceUrl 數據來源地址 */
     public void setSourceUrl(String sourceUrl) {
         this.sourceUrl = sourceUrl;
+    }
+
+    /** @return 官方概覽批量欄位 */
+    public com.hkeducation.platform.model.vo.SchoolEnrichmentVO getOfficialProfile() {
+        return officialProfile;
+    }
+
+    /** @param officialProfile 官方概覽批量欄位 */
+    public void setOfficialProfile(
+            com.hkeducation.platform.model.vo.SchoolEnrichmentVO officialProfile) {
+        this.officialProfile = officialProfile;
     }
 }

@@ -90,6 +90,41 @@ public class EnrichmentStore {
     }
 
     /**
+     * 合併官方底層資料與深度種子：種子非空欄位覆蓋官方值，
+     * 官方值填補種子缺口；任一為 null 時回另一方。
+     *
+     * @param official 官方概覽批量欄位（底層）
+     * @param deep     人工挖掘深度種子（覆蓋層）
+     * @return 有效補充數據，兩者皆空回 null
+     */
+    public static SchoolEnrichmentVO mergeProfiles(SchoolEnrichmentVO official,
+                                                   SchoolEnrichmentVO deep) {
+        if (official == null) {
+            return deep;
+        }
+        if (deep == null) {
+            return official;
+        }
+        try {
+            java.lang.reflect.RecordComponent[] components =
+                    SchoolEnrichmentVO.class.getRecordComponents();
+            Class<?>[] types = new Class<?>[components.length];
+            Object[] args = new Object[components.length];
+            for (int i = 0; i < components.length; i++) {
+                types[i] = components[i].getType();
+                Object deepValue = components[i].getAccessor().invoke(deep);
+                boolean empty = deepValue == null
+                        || (deepValue instanceof java.util.Collection<?> collection
+                        && collection.isEmpty());
+                args[i] = empty ? components[i].getAccessor().invoke(official) : deepValue;
+            }
+            return SchoolEnrichmentVO.class.getDeclaredConstructor(types).newInstance(args);
+        } catch (ReflectiveOperationException exception) {
+            throw new IllegalStateException("profile merge failed", exception);
+        }
+    }
+
+    /**
      * 批量冪等合併學校補充數據並持久化。
      *
      * @param items 更新項清單
@@ -146,6 +181,7 @@ public class EnrichmentStore {
                     pick(item.preNurseryTuitionFullDay(), old == null ? null : old.preNurseryTuitionFullDay()),
                     pick(item.preNurseryTuitionYear(), old == null ? null : old.preNurseryTuitionYear()),
                     pick(item.preNurseryQuota(), old == null ? null : old.preNurseryQuota()),
+                    pick(item.campusArea(), old == null ? null : old.campusArea()),
                     pick(item.preNurseryAdmissionDate(), old == null ? null : old.preNurseryAdmissionDate())));
         }
         persist(Path.of(properties.getDataSync().getSchoolEnrichmentPath()), schools);
