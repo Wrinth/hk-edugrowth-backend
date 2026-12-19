@@ -110,6 +110,19 @@ public class TutoringController {
                 "items", items));
     }
 
+    /**
+     * 按編號查詢單間持牌補習社（分享直達詳情用）。
+     *
+     * @param id 補習社編號
+     * @return 補習社資料；不存在時 data 為 null
+     */
+    @GetMapping("/{id}")
+    public Result<TutoringVO> getTutoring(@PathVariable String id) {
+        return Result.success(store.currentTutoring().stream()
+                .filter(entity -> entity.getId().equals(id))
+                .findFirst().map(this::toVo).orElse(null));
+    }
+
     private TutoringVO toVo(TutoringEntity entity) {
         TutoringVO vo = new TutoringVO();
         vo.setId(entity.getId());

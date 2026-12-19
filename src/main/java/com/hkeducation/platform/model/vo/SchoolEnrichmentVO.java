@@ -41,6 +41,10 @@ import java.util.List;
  * @param teacherExperienceStats 師資年資百分比（格式「0-4年53%、5-9年17%、10年以上30%」）
  * @param fax 傳真（公開資料）
  * @param supervisorName 校監/校管會主席（公開資料）
+ * @param admissionDeadline 報名／面試截止日期（含學年，如 2026/27 學年 10 月 31 日截止）
+ * @param admissionQuota 收生名額（如小一 150 個學額、中一自行分配約 40 個）
+ * @param admissionRequirements 收生要求（年齡、文件、面試準則等公開資料）
+ * @param tuitionYear 學費所屬學年（如 2025/26）
  * @author hk-education-platform team
  */
 public record SchoolEnrichmentVO(
@@ -79,5 +83,9 @@ public record SchoolEnrichmentVO(
         String teacherQualificationStats,
         String teacherExperienceStats,
         String fax,
-        String supervisorName) {
+        String supervisorName,
+        String admissionDeadline,
+        String admissionQuota,
+        String admissionRequirements,
+        String tuitionYear) {
 }
