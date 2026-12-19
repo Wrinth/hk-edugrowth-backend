@@ -22,6 +22,8 @@ app:
     # 成本控制：單 IP 每分鐘請求上限 + 輸入總字數上限
     rate-limit-per-minute: ${AI_RATE_LIMIT_PER_MINUTE:5}
     max-input-chars: ${AI_MAX_INPUT_CHARS:4000}
+    daily-limit: ${AI_DAILY_LIMIT:30}
+    portfolio-enabled: ${AI_PORTFOLIO_ENABLED:true}
     trust-forwarded-for: ${AI_TRUST_FORWARDED_FOR:false}
   data-sync:
     enabled: ${DATA_SYNC_ENABLED:false}
@@ -42,7 +44,6 @@ app:
     tutoring-feedback-path: ${TUTORING_FEEDBACK_PATH:./data/public/tutoring-feedback.json}
     school-enrichment-path: ${SCHOOL_ENRICHMENT_PATH:./data/public/school-enrichment.json}
     tutoring-enrichment-path: ${TUTORING_ENRICHMENT_PATH:./data/public/tutoring-enrichment.json}
-    enrichment-api-key: ${ENRICHMENT_API_KEY:}
     max-consecutive-failures: ${DATA_SYNC_MAX_FAILURES:3}
     circuit-open-minutes: ${DATA_SYNC_CIRCUIT_MINUTES:60}
 

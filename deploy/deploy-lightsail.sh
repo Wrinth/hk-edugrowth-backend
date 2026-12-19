@@ -48,8 +48,7 @@ aws lightsail push-container-image \
   --label backend \
   --image "$SERVICE:latest"
 
-# 組裝部署用的 containers JSON：保留既有 GROK_API_KEY 與
-# ENRICHMENT_API_KEY（主控台加入的 key 唔會被重新部署清走），
+# 組裝部署用的 containers JSON：保留既有 GROK_API_KEY（主控台加入的 key 唔會被重新部署清走），
 # 本地有 export 則以本地為準。含 key 的暫存檔
 # 權限 600、用完即刪，key 永不打印、永不寫入版本庫檔案。
 CONTAINERS_JSON=$(mktemp)
@@ -61,26 +60,18 @@ EXISTING_KEY=$(aws lightsail get-container-service-deployments \
   --output text 2>/dev/null || echo "")
 [ "$EXISTING_KEY" = "None" ] && EXISTING_KEY=""
 GROK_API_KEY="${GROK_API_KEY:-$EXISTING_KEY}"
-EXISTING_ENRICHMENT_KEY=$(aws lightsail get-container-service-deployments \
-  --region "$REGION" --service-name "$SERVICE" \
-  --query "deployments[0].containers.backend.environment.ENRICHMENT_API_KEY" \
-  --output text 2>/dev/null || echo "")
-[ "$EXISTING_ENRICHMENT_KEY" = "None" ] && EXISTING_ENRICHMENT_KEY=""
-ENRICHMENT_API_KEY="${ENRICHMENT_API_KEY:-$EXISTING_ENRICHMENT_KEY}"
-export ENRICHMENT_API_KEY GROK_API_KEY
+export GROK_API_KEY
 python3 - "$CONTAINERS_JSON" <<'PY'
 import json, os, sys
 with open("deploy/lightsail-containers.json", encoding="utf-8") as f:
     containers = json.load(f)
-for name in ("GROK_API_KEY", "ENRICHMENT_API_KEY"):
+for name in ("GROK_API_KEY",):
     value = os.environ.get(name, "")
     if value:
         containers["backend"]["environment"][name] = value
         print(f"    {name} 已注入部署（不打印內容）")
     elif name == "GROK_API_KEY":
         print("    未設 GROK_API_KEY：AI 網關將自動降級，之後可在主控台或 export 後重跑腳本加入")
-    else:
-        print("    未設 ENRICHMENT_API_KEY：補充數據寫入接口將拒絕寫入，之後可在主控台或 export 後重跑腳本加入")
 with open(sys.argv[1], "w", encoding="utf-8") as f:
     json.dump(containers, f)
 PY

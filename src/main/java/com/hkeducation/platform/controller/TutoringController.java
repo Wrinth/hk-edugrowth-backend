@@ -110,43 +110,6 @@ public class TutoringController {
                 "items", items));
     }
 
-    /**
-     * 提交匿名結構化回報（學費區間 + 教學標籤）。
-     *
-     * @param id      補習社 id
-     * @param dto     回報選項
-     * @param request HTTP 請求（取客戶端 IP 限流）
-     * @return 更新後的回報統計
-     */
-    @PostMapping("/{id}/feedback")
-    public Result<Map<String, Object>> submitFeedback(
-            @PathVariable String id,
-            @Valid @RequestBody TutoringFeedbackDTO dto,
-            HttpServletRequest request) {
-        if (!ipRateLimiter.tryAcquire(resolveClientIp(request))) {
-            throw new BusinessException(ResultCode.RATE_LIMITED);
-        }
-        boolean exists = store.currentTutoring().stream()
-                .anyMatch(entity -> entity.getId().equals(id));
-        if (!exists) {
-            throw new BusinessException(ResultCode.PARAM_INVALID);
-        }
-        if (FeeRangeEnum.fromCode(dto.getFeeRange()) == null) {
-            throw new BusinessException(ResultCode.PARAM_INVALID);
-        }
-        List<String> tags = dto.getTags() == null ? List.of() : dto.getTags();
-        for (String tag : tags) {
-            if (TeachingTagEnum.fromCode(tag) == null) {
-                throw new BusinessException(ResultCode.PARAM_INVALID);
-            }
-        }
-        store.recordFeedback(id, dto.getFeeRange(), tags);
-        return Result.success(Map.of(
-                "feeRangeVotes", store.feedbackVotes(id, "fee:"),
-                "tagVotes", store.feedbackVotes(id, "tag:"),
-                "feedbackCount", store.feedbackCount(id)));
-    }
-
     private TutoringVO toVo(TutoringEntity entity) {
         TutoringVO vo = new TutoringVO();
         vo.setId(entity.getId());

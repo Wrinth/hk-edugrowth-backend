@@ -18,6 +18,10 @@ import org.springframework.stereotype.Service;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.stream.Collectors;
+import java.time.LocalDate;
+import java.time.ZoneId;
+import java.util.concurrent.atomic.AtomicInteger;
+import java.util.concurrent.atomic.AtomicReference;
 
 /**
  * 無狀態 AI 履歷服務實現：組裝香港升學專用中英雙語提示詞，調用 Grok 2.5 Flash。
@@ -40,6 +44,16 @@ public class AiPortfolioServiceImpl implements AiPortfolioService {
 
     /** 推薦標籤最大數量。 */
     private static final int MAX_TAG_COUNT = 5;
+
+    /** 香港時區（每日上限重置基準）。 */
+    private static final ZoneId HK_ZONE = ZoneId.of("Asia/Hong_Kong");
+
+    /** 當日已用 AI 調用次數（只記計數，不記內容）。 */
+    private final AtomicInteger dailyUsed = new AtomicInteger();
+
+    /** 計數所屬日期。 */
+    private final AtomicReference<LocalDate> counterDate =
+            new AtomicReference<>(LocalDate.now(HK_ZONE));
 
     /** 應用配置。 */
     private final AppProperties properties;
@@ -70,6 +84,10 @@ public class AiPortfolioServiceImpl implements AiPortfolioService {
         if (profileJson.length() > properties.getAi().getMaxInputChars()) {
             throw new BusinessException(ResultCode.INPUT_TOO_LARGE);
         }
+        if (!properties.getAi().isPortfolioEnabled() || !tryAcquireDailyQuota()) {
+            LOGGER.info("AI portfolio degraded by cost guard, used={}", dailyUsed.get());
+            return PortfolioResultVO.degradedFallback();
+        }
         try {
             String modelText = grokClient.generateText(buildPrompt(profile, profileJson));
             return parseModelResult(modelText);
@@ -78,6 +96,19 @@ public class AiPortfolioServiceImpl implements AiPortfolioService {
                     exception.getClass().getSimpleName());
             return PortfolioResultVO.degradedFallback();
         }
+    }
+
+    /**
+     * 全域每日配額：香港時間跨日自動重置，超額返回 false 觸發降級。
+     *
+     * @return 是否取得本次調用配額
+     */
+    private boolean tryAcquireDailyQuota() {
+        LocalDate today = LocalDate.now(HK_ZONE);
+        if (!today.equals(counterDate.get()) && counterDate.compareAndSet(counterDate.get(), today)) {
+            dailyUsed.set(0);
+        }
+        return dailyUsed.incrementAndGet() <= properties.getAi().getDailyLimit();
     }
 
     private String serializeProfile(AnonymousProfileDTO profile) {
