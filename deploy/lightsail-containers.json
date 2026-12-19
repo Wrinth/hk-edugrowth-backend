@@ -1,1 +1,1 @@
-{"backend":{"environment":{"AI_TRUST_FORWARDED_FOR":"true","CORS_ALLOWED_ORIGINS":"https://*.pages.dev","DATA_SYNC_ENABLED":"true","PORT":"8080"},"image":":hk-education-backend.backend.latest","ports":{"8080":"HTTP"}}}
+{"backend": {"environment": {"AI_TRUST_FORWARDED_FOR": "true", "CORS_ALLOWED_ORIGINS": "https://*.pages.dev,https://hkedugrowth.com,https://www.hkedugrowth.com", "DATA_SYNC_ENABLED": "true", "PORT": "8080"}, "image": ":hk-education-backend.backend.latest", "ports": {"8080": "HTTP"}}}
