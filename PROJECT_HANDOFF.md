@@ -174,3 +174,8 @@ hk-education-platform/
 - Lai 批准追平 schooland 圖表資訊量（只參考欄位結構，不抄內容/圖片）。後端 schema 新增可選欄位（舊種子兼容、null 不覆蓋）：學校 classCounts（格式「中一4、中二4、中三4、中四5、中五5、中六5」；小學「小一5…」；幼稚園「K1…」，前端解析成班級結構表）、classCountsYear（學年）、teacherCountNum（Integer 教師人數數字，規模百分位用，原 teacherCount 文字保留）、teacherQualificationStats（格式「教育文憑58%、學士100%、學士以上38%、特殊教育培訓30%」）、teacherExperienceStats（格式「0-4年53%、5-9年17%、10年以上30%」）、fax、supervisorName（校監/校管會主席）；補習新增 fax。
 - 前端詳情面板新增：班級結構表、師資學歷/年資橫條圖（連已收錄學校全港平均對比，樣本<10 不顯示平均）、規模比較百分位（同級別已收錄學校，樣本<10 不顯示，附「規模與質素無直接關係」免責）、OpenStreetMap 嵌入地圖（SchoolVO 經緯度，lazy iframe）+ Google Maps 連結、相關新聞/YouTube 搜尋連結 chips、基本資料傳真/校監。徽章 v2.1。
 - 每日挖掘須按上述格式約定填寫新欄位（家校會概覽有班級結構與師資百分比），未核實留空。
+
+## v2.2 止血與信任基礎（2026-12-19）
+- 後端 SchoolEnrichment 新增可選欄位：admissionDeadline（報名／面試截止日期，須含學年）、admissionQuota（收生名額）、admissionRequirements（收生要求）、tuitionYear（學費所屬學年）。舊種子缺欄位兼容為 null，EnrichmentStore 冪等合併同步擴充。
+- 每日挖掘必須盡量填：電話、電郵、報名／面試／截止日期、名額、收生要求、學費＋學費年份；未核實留空，前端會標「待更新」＋最後核實日期（minedAt），唔好用估算填數。
+- 前端：hash 獨立網址（#/school/{id}、#/tutoring/{id}、主要視圖）、分享複製連結、返回鍵處理；學費異常顯示層清洗、特殊學校標示、刪除模板式口碑段；指南／關鍵日期附來源與官方連結；術語 ? 註釋；頁腳營運者／隱私／數據來源；篩選收合與 0 結果診斷。徽章 v2.2。

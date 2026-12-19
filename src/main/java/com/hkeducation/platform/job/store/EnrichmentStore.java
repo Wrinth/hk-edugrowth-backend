@@ -134,7 +134,11 @@ public class EnrichmentStore {
                     pick(item.teacherQualificationStats(), old == null ? null : old.teacherQualificationStats()),
                     pick(item.teacherExperienceStats(), old == null ? null : old.teacherExperienceStats()),
                     pick(item.fax(), old == null ? null : old.fax()),
-                    pick(item.supervisorName(), old == null ? null : old.supervisorName())));
+                    pick(item.supervisorName(), old == null ? null : old.supervisorName()),
+                    pick(item.admissionDeadline(), old == null ? null : old.admissionDeadline()),
+                    pick(item.admissionQuota(), old == null ? null : old.admissionQuota()),
+                    pick(item.admissionRequirements(), old == null ? null : old.admissionRequirements()),
+                    pick(item.tuitionYear(), old == null ? null : old.tuitionYear())));
         }
         persist(Path.of(properties.getDataSync().getSchoolEnrichmentPath()), schools);
         return items.size();
