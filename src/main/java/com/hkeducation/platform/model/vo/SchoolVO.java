@@ -84,8 +84,11 @@ public class SchoolVO implements Serializable {
     /** 數據來源地址。 */
     private String sourceUrl;
 
-    /** 深度補充數據（可選，無則 null）。 */
+    /** 有效補充數據：官方概覽批量欄位為底，深度種子覆蓋（無則 null）。 */
     private SchoolEnrichmentVO enrichment;
+
+    /** 是否已有人工挖掘深度資料（種子）。 */
+    private Boolean deepData;
 
     /**
      * 由 Entity 轉換為 VO（轉換集中管理，禁止 Entity 直接出接口）。
@@ -370,5 +373,15 @@ public class SchoolVO implements Serializable {
     @Override
     public String toString() {
         return "SchoolVO[id=" + id + ", nameZh=" + nameZh + ", level=" + level + "]";
+    }
+
+    /** @return 是否已有人工挖掘深度資料 */
+    public Boolean getDeepData() {
+        return deepData;
+    }
+
+    /** @param deepData 是否已有人工挖掘深度資料 */
+    public void setDeepData(Boolean deepData) {
+        this.deepData = deepData;
     }
 }

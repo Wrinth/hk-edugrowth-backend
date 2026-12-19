@@ -65,6 +65,11 @@ public class SchoolDataMergeService {
         if (target.getStudentTeacherRatio() == null) {
             target.setStudentTeacherRatio(enrichment.getStudentTeacherRatio());
         }
+        target.setOfficialProfile(com.hkeducation.platform.job.store.EnrichmentStore
+                .mergeProfiles(target.getOfficialProfile(), enrichment.getOfficialProfile()));
+        if (target.getWebsite() == null) {
+            target.setWebsite(enrichment.getWebsite());
+        }
         if (target.getJoinsKindergartenEducationScheme() == null) {
             target.setJoinsKindergartenEducationScheme(
                     enrichment.getJoinsKindergartenEducationScheme());
@@ -81,6 +86,9 @@ public class SchoolDataMergeService {
         if (name == null) {
             return "";
         }
-        return name.replaceAll("[\\s　（）()\\-·・]", "");
+        return name.replaceAll("[(（](本地課程|非本地課程)[)）]", "")
+                .replaceAll("[(（]舊校名稱[:：][^)）]*[)）]", "")
+                .replace("衞", "衛").replace("温", "溫")
+                .replaceAll("[\\s　（）()\\-·・]", "");
     }
 }

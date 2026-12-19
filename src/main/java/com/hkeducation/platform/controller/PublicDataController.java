@@ -50,7 +50,10 @@ public class PublicDataController {
 
     private SchoolVO toVo(com.hkeducation.platform.model.entity.SchoolEntity entity) {
         SchoolVO vo = SchoolVO.fromEntity(entity);
-        vo.setEnrichment(enrichmentStore.schoolEnrichment(entity.getId()));
+        com.hkeducation.platform.model.vo.SchoolEnrichmentVO deep =
+                enrichmentStore.schoolEnrichment(entity.getId());
+        vo.setDeepData(deep != null);
+        vo.setEnrichment(EnrichmentStore.mergeProfiles(entity.getOfficialProfile(), deep));
         return vo;
     }
 

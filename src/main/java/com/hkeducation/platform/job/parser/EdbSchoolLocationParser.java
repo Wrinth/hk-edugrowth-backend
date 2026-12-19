@@ -111,6 +111,8 @@ public class EdbSchoolLocationParser implements DataParserStrategy {
         if (existing.getFundingType() == null) {
             existing.setFundingType(duplicate.getFundingType());
         }
+        existing.setOfficialProfile(com.hkeducation.platform.job.store.EnrichmentStore
+                .mergeProfiles(existing.getOfficialProfile(), duplicate.getOfficialProfile()));
     }
 
     private SchoolEntity parseRow(Map<String, String> row) {
@@ -139,6 +141,10 @@ public class EdbSchoolLocationParser implements DataParserStrategy {
         String funding = CsvSupport.blankToNull(row.get("資助種類"));
         school.setFundingType(funding == null ? null
                 : FUNDING_MAPPING.getOrDefault(funding, "other"));
+        java.util.Map<String, Object> profile = ProfileSupport.collector();
+        ProfileSupport.put(profile, "phone", row.get("聯絡電話"));
+        ProfileSupport.put(profile, "fax", row.get("傳真號碼"));
+        school.setOfficialProfile(ProfileSupport.build(profile));
         school.setSource(DataSourceEnum.EDB.getCode());
         school.setUpdatedAt(LocalDate.now().toString());
         return school;
