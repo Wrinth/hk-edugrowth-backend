@@ -24,6 +24,7 @@ import java.util.List;
  * @param trialLessonInfo 試堂安排
  * @param facilities 校舍/中心設施
  * @param admissionInfo 報名安排
+ * @param fax 傳真（公開資料）
  * @author hk-education-platform team
  */
 public record TutoringEnrichmentVO(
@@ -45,5 +46,6 @@ public record TutoringEnrichmentVO(
         String classSize,
         String trialLessonInfo,
         String facilities,
-        String admissionInfo) {
+        String admissionInfo,
+        String fax) {
 }

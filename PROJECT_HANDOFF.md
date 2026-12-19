@@ -169,3 +169,8 @@ hk-education-platform/
 - 後端 schema 擴充（全部可選 String、未核實留空、舊種子 JSON 缺欄位兼容為 null）：學校新增 motto、mission、sponsoringBody、foundedYear、phone、email、principalName、teacherCount、classStructure、studentCount、mediumOfInstruction、languagePolicy、bandReference（須帶參考字眼，前端附非官方免責）、admissionInfo、facilities、extracurricularActivities、schoolBusInfo、lunchInfo、throughTrainInfo；補習新增 foundedYear、phone、email、branchInfo、courseDetails、classSize、trialLessonInfo、facilities、admissionInfo。VO/DTO/EnrichmentStore 冪等合併（null 不覆蓋）同步擴充，mvn verify BUILD SUCCESS。
 - 前端：詳情面板分段卡片（基本資料/辦學宗旨與校訓/創校歷史/教學情況/教學語言/學費連同學段百分位條/收生安排/升學去向/校園生活/校風與口碑；補習對應分段），只顯示有數據段落，未挖掘顯示官方基本資料+「深度資料整理中，每日更新」；追蹤/對比/分享按鈕在面板頂部；✕/backdrop/ESC 關閉並恢復背景捲動。對比矩陣 enrichment 行不變。徽章 v1.9。
 - 每日挖掘（50 校+50 補習）自此須按新 schema 盡量填滿上述欄位，多來源交叉核實，未核實不寫。
+
+## v2.1 詳情面板圖表+地圖+新聞（2026-12-19）
+- Lai 批准追平 schooland 圖表資訊量（只參考欄位結構，不抄內容/圖片）。後端 schema 新增可選欄位（舊種子兼容、null 不覆蓋）：學校 classCounts（格式「中一4、中二4、中三4、中四5、中五5、中六5」；小學「小一5…」；幼稚園「K1…」，前端解析成班級結構表）、classCountsYear（學年）、teacherCountNum（Integer 教師人數數字，規模百分位用，原 teacherCount 文字保留）、teacherQualificationStats（格式「教育文憑58%、學士100%、學士以上38%、特殊教育培訓30%」）、teacherExperienceStats（格式「0-4年53%、5-9年17%、10年以上30%」）、fax、supervisorName（校監/校管會主席）；補習新增 fax。
+- 前端詳情面板新增：班級結構表、師資學歷/年資橫條圖（連已收錄學校全港平均對比，樣本<10 不顯示平均）、規模比較百分位（同級別已收錄學校，樣本<10 不顯示，附「規模與質素無直接關係」免責）、OpenStreetMap 嵌入地圖（SchoolVO 經緯度，lazy iframe）+ Google Maps 連結、相關新聞/YouTube 搜尋連結 chips、基本資料傳真/校監。徽章 v2.1。
+- 每日挖掘須按上述格式約定填寫新欄位（家校會概覽有班級結構與師資百分比），未核實留空。

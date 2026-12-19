@@ -35,6 +35,13 @@ import java.util.List;
  * @param schoolBusInfo 校車安排
  * @param lunchInfo 午膳安排
  * @param throughTrainInfo 結龍/一條龍/直屬關係
+ * @param classCounts 各級班數（格式「中一4、中二4…」，前端解析成表）
+ * @param classCountsYear 班數所屬學年（如 2025/26）
+ * @param teacherCountNum 教師人數數字（規模百分位計算用）
+ * @param teacherQualificationStats 師資學歷百分比（格式「教育文憑58%、學士100%…」）
+ * @param teacherExperienceStats 師資年資百分比（格式「0-4年53%、5-9年17%、10年以上30%」）
+ * @param fax 傳真（公開資料）
+ * @param supervisorName 校監/校管會主席（公開資料）
  * @author hk-education-platform team
  */
 public record SchoolEnrichmentDTO(
@@ -67,5 +74,12 @@ public record SchoolEnrichmentDTO(
         String extracurricularActivities,
         String schoolBusInfo,
         String lunchInfo,
-        String throughTrainInfo) {
+        String throughTrainInfo,
+        String classCounts,
+        String classCountsYear,
+        Integer teacherCountNum,
+        String teacherQualificationStats,
+        String teacherExperienceStats,
+        String fax,
+        String supervisorName) {
 }
