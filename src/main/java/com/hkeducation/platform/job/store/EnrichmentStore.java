@@ -127,7 +127,14 @@ public class EnrichmentStore {
                     pick(item.extracurricularActivities(), old == null ? null : old.extracurricularActivities()),
                     pick(item.schoolBusInfo(), old == null ? null : old.schoolBusInfo()),
                     pick(item.lunchInfo(), old == null ? null : old.lunchInfo()),
-                    pick(item.throughTrainInfo(), old == null ? null : old.throughTrainInfo())));
+                    pick(item.throughTrainInfo(), old == null ? null : old.throughTrainInfo()),
+                    pick(item.classCounts(), old == null ? null : old.classCounts()),
+                    pick(item.classCountsYear(), old == null ? null : old.classCountsYear()),
+                    pick(item.teacherCountNum(), old == null ? null : old.teacherCountNum()),
+                    pick(item.teacherQualificationStats(), old == null ? null : old.teacherQualificationStats()),
+                    pick(item.teacherExperienceStats(), old == null ? null : old.teacherExperienceStats()),
+                    pick(item.fax(), old == null ? null : old.fax()),
+                    pick(item.supervisorName(), old == null ? null : old.supervisorName())));
         }
         persist(Path.of(properties.getDataSync().getSchoolEnrichmentPath()), schools);
         return items.size();
@@ -161,7 +168,8 @@ public class EnrichmentStore {
                     pick(item.classSize(), old == null ? null : old.classSize()),
                     pick(item.trialLessonInfo(), old == null ? null : old.trialLessonInfo()),
                     pick(item.facilities(), old == null ? null : old.facilities()),
-                    pick(item.admissionInfo(), old == null ? null : old.admissionInfo())));
+                    pick(item.admissionInfo(), old == null ? null : old.admissionInfo()),
+                    pick(item.fax(), old == null ? null : old.fax())));
         }
         persist(Path.of(properties.getDataSync().getTutoringEnrichmentPath()), tutoring);
         return items.size();
