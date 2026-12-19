@@ -3,7 +3,7 @@ package com.hkeducation.platform.model.vo;
 import java.util.List;
 
 /**
- * 學校深度補充數據（全部可選，有數據才展示）。
+ * 學校深度補充數據（全部可選，有數據才展示；v1.9 詳情面板欄位，未核實留空）。
  *
  * @param officialWebsite 官網 URL
  * @param socialLinks 官方社群連結（YouTube/IG/Facebook）
@@ -13,6 +13,27 @@ import java.util.List;
  * @param feederSchoolsOrAchievements 升學去向/結龍/DSE 戰績
  * @param parentReviewSummary 校風與面試特色中立摘要
  * @param parentReviewTags 中性口碑標籤（3-5 個）
+ * @param minedAt 深度資料挖掘日期（YYYY-MM-DD）
+ * @param status 狀態（active/closed）
+ * @param motto 校訓
+ * @param mission 辦學宗旨
+ * @param sponsoringBody 辦學團體
+ * @param foundedYear 創校年份
+ * @param phone 聯絡電話（公開資料）
+ * @param email 聯絡電郵（公開資料）
+ * @param principalName 校長姓名（公開資料）
+ * @param teacherCount 教師人數
+ * @param classStructure 班級結構
+ * @param studentCount 學生人數
+ * @param mediumOfInstruction 授課語言（英中/中中/三語等）
+ * @param languagePolicy 語文政策
+ * @param bandReference Band 參考（非官方，須帶參考字眼）
+ * @param admissionInfo 收生安排/申請日期
+ * @param facilities 校舍設施
+ * @param extracurricularActivities 課外活動
+ * @param schoolBusInfo 校車安排
+ * @param lunchInfo 午膳安排
+ * @param throughTrainInfo 結龍/一條龍/直屬關係
  * @author hk-education-platform team
  */
 public record SchoolEnrichmentVO(
@@ -25,5 +46,24 @@ public record SchoolEnrichmentVO(
         String parentReviewSummary,
         List<String> parentReviewTags,
         String minedAt,
-        String status) {
+        String status,
+        String motto,
+        String mission,
+        String sponsoringBody,
+        String foundedYear,
+        String phone,
+        String email,
+        String principalName,
+        String teacherCount,
+        String classStructure,
+        String studentCount,
+        String mediumOfInstruction,
+        String languagePolicy,
+        String bandReference,
+        String admissionInfo,
+        String facilities,
+        String extracurricularActivities,
+        String schoolBusInfo,
+        String lunchInfo,
+        String throughTrainInfo) {
 }

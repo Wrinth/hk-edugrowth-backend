@@ -163,3 +163,9 @@ hk-education-platform/
 - deploy script 保留/注入 ENRICHMENT_API_KEY（與 GROK 同模式）。
 - 種子備份：data/enrichment/*.json（倉庫備份）同步至 src/main/resources/enrichment/ 打包入 JAR，容器啟動先載入種子再以運行期檔案覆蓋，防重置遺失。每日挖掘後將更新 JSON 提交回 develop（同步兩處）並調用線上 Batch API。
 - 每日挖掘：30 間熱門學校 + 20 間知名持牌補習社，官方/公開來源，口碑只收中性標籤+客觀摘要；密鑰經安全渠道提供，嚴禁聊天明文傳送。
+
+## v1.9 學校/補習詳情面板（2026-12-19）
+- Lai 要求：已挖掘卡片不再攤開 enrichment，與未挖掘一樣簡潔（只加「深度資料」標籤），所有卡片加「查看」按鈕，點擊開大型詳情面板（手機全屏、桌面寬面板），內容豐富度對標 schooland 學校頁欄位結構（只參考欄位、不抄內容），排版用本站設計系統。
+- 後端 schema 擴充（全部可選 String、未核實留空、舊種子 JSON 缺欄位兼容為 null）：學校新增 motto、mission、sponsoringBody、foundedYear、phone、email、principalName、teacherCount、classStructure、studentCount、mediumOfInstruction、languagePolicy、bandReference（須帶參考字眼，前端附非官方免責）、admissionInfo、facilities、extracurricularActivities、schoolBusInfo、lunchInfo、throughTrainInfo；補習新增 foundedYear、phone、email、branchInfo、courseDetails、classSize、trialLessonInfo、facilities、admissionInfo。VO/DTO/EnrichmentStore 冪等合併（null 不覆蓋）同步擴充，mvn verify BUILD SUCCESS。
+- 前端：詳情面板分段卡片（基本資料/辦學宗旨與校訓/創校歷史/教學情況/教學語言/學費連同學段百分位條/收生安排/升學去向/校園生活/校風與口碑；補習對應分段），只顯示有數據段落，未挖掘顯示官方基本資料+「深度資料整理中，每日更新」；追蹤/對比/分享按鈕在面板頂部；✕/backdrop/ESC 關閉並恢復背景捲動。對比矩陣 enrichment 行不變。徽章 v1.9。
+- 每日挖掘（50 校+50 補習）自此須按新 schema 盡量填滿上述欄位，多來源交叉核實，未核實不寫。

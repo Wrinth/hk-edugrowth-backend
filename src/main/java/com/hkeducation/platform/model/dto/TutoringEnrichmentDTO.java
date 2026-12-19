@@ -14,6 +14,17 @@ import java.util.List;
  * @param referenceFeeRange 公開參考收費區間
  * @param studentReviewSummary 教學風格客觀短評
  * @param studentReviewTags 教學風格標籤
+ * @param minedAt 深度資料挖掘日期（YYYY-MM-DD）
+ * @param status 狀態（active/closed）
+ * @param foundedYear 創辦年份
+ * @param phone 聯絡電話（公開資料）
+ * @param email 聯絡電郵（公開資料）
+ * @param branchInfo 分校資訊
+ * @param courseDetails 課程詳情
+ * @param classSize 班級人數/形式細節
+ * @param trialLessonInfo 試堂安排
+ * @param facilities 校舍/中心設施
+ * @param admissionInfo 報名安排
  * @author hk-education-platform team
  */
 public record TutoringEnrichmentDTO(
@@ -27,5 +38,14 @@ public record TutoringEnrichmentDTO(
         String studentReviewSummary,
         List<String> studentReviewTags,
         String minedAt,
-        String status) {
+        String status,
+        String foundedYear,
+        String phone,
+        String email,
+        String branchInfo,
+        String courseDetails,
+        String classSize,
+        String trialLessonInfo,
+        String facilities,
+        String admissionInfo) {
 }
