@@ -199,7 +199,8 @@ public class EnrichmentStore {
                     pick(item.preNurseryQuota(), old == null ? null : old.preNurseryQuota()),
                     pick(item.campusArea(), old == null ? null : old.campusArea()),
                     pick(item.preNurseryAdmissionDate(), old == null ? null : old.preNurseryAdmissionDate()),
-                    pick(item.genericFields(), old == null ? null : old.genericFields())));
+                    pick(item.genericFields(), old == null ? null : old.genericFields()),
+                    pick(item.preNurseryTuitionMonthly(), old == null ? null : old.preNurseryTuitionMonthly())));
         }
         persist(Path.of(properties.getDataSync().getSchoolEnrichmentPath()), schools);
         return items.size();
