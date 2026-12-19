@@ -6,6 +6,7 @@ import com.hkeducation.platform.common.result.Result;
 import com.hkeducation.platform.job.store.EnrichmentStore;
 import com.hkeducation.platform.job.store.PublicDataStore;
 import com.hkeducation.platform.model.vo.SchoolVO;
+import org.springframework.http.CacheControl;
 import org.springframework.http.HttpHeaders;
 import org.springframework.http.MediaType;
 import org.springframework.http.ResponseEntity;
@@ -63,11 +64,17 @@ public class PublicDataController {
      * @return 統一響應體，數據為學校 VO 清單
      */
     @GetMapping("/schools")
-    public Result<List<SchoolVO>> listSchools() {
+    public ResponseEntity<Result<List<SchoolVO>>> listSchools() {
         List<SchoolVO> schools = publicDataStore.currentSchools().stream()
                 .map(this::toVo)
                 .toList();
-        return Result.success(schools);
+        // 公共數據每日同步一次：容許瀏覽器/CDN 短暫快取＋背景更新，
+        // 配合前端 IndexedDB stale-while-revalidate 減少冷啟動等待。
+        return ResponseEntity.ok()
+                .cacheControl(CacheControl.maxAge(300, java.util.concurrent.TimeUnit.SECONDS)
+                        .staleWhileRevalidate(86400, java.util.concurrent.TimeUnit.SECONDS)
+                        .cachePublic())
+                .body(Result.success(schools));
     }
 
     /**
